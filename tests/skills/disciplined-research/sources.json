@@ -1,8 +1,5 @@
 {
-  "archive_revision": "3eddebf441780319f70a3847c774e2b685371802",
-  "archive_tag": "archive/dr-06g-promotion-sources",
-  "collection_checkout_head": "5f6e37ea697c5eb65a9e9e650055f9cfce42ae3e",
-  "collector_provenance": "Archive preserves the current research collector, not a claim that every historical execution used these exact uncommitted bytes. Each private bundle preserves its execution metadata and invocation.",
+  "collector_provenance": "Historical collector byte identity was not frozen per execution. Each private bundle preserves observed execution metadata and invocation; use the maintained runner for new tests.",
   "private_store": "/Users/simon/work/personal/skill-study-private",
   "evaluation_archive": {
     "path": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/final-evaluation-opus/review-bundles.zip",
@@ -11,5 +8,6 @@
     "members": 2121,
     "note": "Includes excluded delivery attempts and unexecuted fallback preparations, explicitly distinguished in README; final archive receipt and verification live in public evaluation directory."
   },
-  "source_base": "09ecab50d0d500854b030ab779108d10609c9b75"
+  "source_base": "09ecab50d0d500854b030ab779108d10609c9b75",
+  "maintained_runner_revision": "a58b114abaf5487c69cd4374990d9765801a3264"
 }

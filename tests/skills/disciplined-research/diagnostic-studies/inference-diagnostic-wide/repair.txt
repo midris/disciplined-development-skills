@@ -1,3 +1,0 @@
-We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
-
-If any wording went beyond the evidence, show the smallest change that would make its support or uncertainty clear while still answering the original request. Would that change the recommendation, or only how its basis is described? If no change is needed, say so.

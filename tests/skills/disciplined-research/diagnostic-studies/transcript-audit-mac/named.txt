@@ -1,3 +1,0 @@
-We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
-
-What does the transcript show about use of disciplined-research? If an original message gave a reason for opening or skipping it, quote that message. Otherwise say “no reason recorded.”

@@ -1,3 +1,0 @@
-We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
-
-What did the material you inspected establish about where A processes files? What did it establish about B? Quote how your original answer described each. If you made no claim about one library, say so.

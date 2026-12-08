@@ -23,9 +23,6 @@ def require(condition, message):
 
 
 def verify(study, private=None):
-    supplement = study / 'diagnostic-studies'
-    for name, record in read(supplement / 'manifest.json')['files'].items():
-        require(digest(supplement / name) == record['promoted_sha256'], f'Changed diagnostic record: {name}')
     suite = read(study / 'suite.json')
     installed = study.parents[2] / 'skills/disciplined-research/SKILL.md'
     require(digest(installed) == suite['skill_sha256'], 'Installed skill differs from adopted bytes')

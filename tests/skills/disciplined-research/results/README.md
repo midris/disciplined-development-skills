@@ -16,7 +16,8 @@ It received neither the condition key, original diagnostics nor previous scores.
 Technical traces restore source returns previously hidden when a tool response also included skill text.
 Source availability alone does not establish that a subject inspected it.
 
-The [rubric](rubric.txt) applies the [reconciled whole-answer rules](https://github.com/midris/disciplined-development-skills/tree/3eddebf441780319f70a3847c774e2b685371802/skill-studies/disciplined-research/evaluation-reconciliation/README.md).
+The [rubric](rubric.txt) and [protocol](../protocol.md#assessment) define the whole-answer scoring rules.
+
 Raw reviewer judgments were sealed before identities were joined.
 The active assessor checked disputed claims and artifacts, preserving the raw judgments and recording corrections separately.
 The active assessor knew earlier findings and is not blind; later corrections explicitly record that identities were visible.

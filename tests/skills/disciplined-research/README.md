@@ -35,11 +35,9 @@ The [suite manifest](suite.json) identifies all model/candidate/variation config
 
 ## Replay a case
 
-The maintained runner supports public-web profiles and separate same-session diagnostics as of main `a58b114abaf5487c69cd4374990d9765801a3264` ([runner promotion](https://github.com/midris/disciplined-development-skills/pull/47)).
-That change resolves the earlier accounting and capture blockers and was verified for both provider paths with offline tests and Claude review.
-Use it for a newly authorized replay; do not silently omit diagnostic flags.
-The [source archive](https://github.com/midris/disciplined-development-skills/tree/3eddebf441780319f70a3847c774e2b685371802) preserves the original task files and promotion-time research collector for historical inspection.
-Historical collector byte identity was not frozen per execution; neither the archive nor the new runner establishes an identical historical provider runtime.
+Use the [maintained runner](../../runner/README.md#run) and the frozen configurations and diagnostic prompts in this package.
+No historical source checkout or archive tag is required.
+Historical collector byte identity was not frozen per execution; the retained results are a comparison baseline, not a guarantee of identical future model behavior.
 
 From the promotion checkout root, with uv and authorized provider access:
 
@@ -74,7 +72,18 @@ The record does not establish that this exclusion rule was declared before colle
 This complete-session selection can affect small head-to-head differences; it is not a policy for discarding otherwise scorable answers in new studies.
 The Opus evaluation archive has a separate [locator and SHA-256](results/archive-receipt.json); it contains the masked packets, raw reviewer transcripts and recovery records, including six excluded delivery attempts.
 Ask the owner for access; raw private transcripts are not committed to main.
-The original study checkout and source archive preserve earlier experiments, which are not pooled into this final set.
 Retention is verified on the existing host; no independent backup coverage is asserted.
 
-The [diagnostic findings supplement](diagnostic-studies/README.md) preserves prompt-development results separately from the final skill comparison, including optional probes, false criticisms and review/retention status.
+## Test a change against this baseline
+
+This is the accepted reference baseline, including its known misses, not a set of perfect answers.
+The [protocol](protocol.md) defines case purposes and scoring; [per-answer scores](results/scores.json), [premise judgments](results/premises.json) and the [summary](results/summary.json) provide the comparison targets.
+
+1. Verify the baseline before changing anything. Keep its skill snapshots, inputs, prompts, settings, scores and seals unchanged.
+2. Put the candidate and its new configurations in a separate study directory. Derive them from the matching model/case configurations here, preserving source paths and varying only the declared experimental factor.
+3. Agree on models, repetitions, affected cases and regression coverage before collection. The retained comparison has three sessions per model/candidate/variation; add a no-skill arm when testing contribution, since this baseline has none.
+4. Run fresh sessions through the maintained runner with the frozen decision question and discovery questions where applicable. Record new identities and any model, tool or live-source drift; changed conditions are a new comparison, not exact matches.
+5. Score complete first answers blind under [the rubric](results/rubric.txt) before reading diagnostics. Compare matching cells and individual unresolved facts across all four score axes, with concrete reader consequences. Do not expect identical generated wording or turn incidental defects into decision failures.
+6. Retain new transcripts, inventories, scores and diagnostic findings separately. Apply useful findings to the fixtures, prompts, runner or process; update the accepted baseline only after an explicit decision.
+
+The [testing methodology](../../methodology/framework.md#evidence-focused-follow-up) carries the reusable lessons: separate decision and discovery diagnostics, verify actual source reads, distinguish judgments from unsupported claims, and check follow-up criticisms against the whole answer.

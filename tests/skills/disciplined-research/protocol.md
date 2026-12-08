@@ -6,7 +6,6 @@ Adopt compact-06g unchanged, authorized by the owner on 2026-12-08 after the rec
 The release scope is the exact skill, public runnable task inputs and final evaluation records on main.
 No fresh subject campaign is part of this skill promotion.
 The separately reviewed runner promotion is on main at `a58b114abaf5487c69cd4374990d9765801a3264`; new replays use that maintained collector.
-The existing study checkout remains available for experimental history.
 
 ## Behavioral contract
 
@@ -23,7 +22,7 @@ The skill can operate independently; it requires access to relevant evidence but
 The manifest contains 20 task variations × three subject models × three candidates.
 Each final comparison cell has three sessions.
 The 180 public replay configs preserve first-repetition prompt/fixture bytes and execution settings; historical collection paths and hashes are retained in the manifest.
-Other repetitions are resolved through the 540-entry run index and the source archive.
+The 540-entry run index resolves each repetition to its retained first answer and evidence bundle.
 
 | Variation | Purpose |
 |---|---|
@@ -88,14 +87,15 @@ One completed nine-answer array was recovered from stdout after a later backgrou
 Raw transcripts and recovery provenance remain private.
 Promotion reuses this review rather than running the subject suite again.
 Requested subject models/effort and permission/research profiles are recorded per configuration; observed runtime metadata stays in each bundle.
-Archive the collector honestly: the source tag captures its promotion-time bytes, not an unverified historical collector revision.
+Historical collector byte identity was not frozen per execution; retain that limit when comparing new runs.
 
 ## Storage and reproduction
 
 See [retrieval instructions](README.md#retrieve-evidence), [source identities](sources.json), [run index](run-index.json) and [input manifest](suite.json).
-The archived source revision is `3eddebf441780319f70a3847c774e2b685371802`.
 The adopted skill digest is checked independently from the older shipped bytes preserved as an input fixture.
 The final records preserve all three candidates and all failures, not only 06g's successful outputs.
 The public verifier checks structure and identities; it cannot replace human/model judgment about consequence.
 
-The [diagnostic findings supplement](diagnostic-studies/README.md) preserves prompt-development results separately from the final skill comparison, including optional probes, false criticisms and review/retention status.
+The frozen diagnostic prompts and maintained runner implement the current procedure.
+All 1,620 baseline replies were retained and mechanically checked; they have not all received a new per-reply semantic review.
+Use the [diagnostic review template](../../methodology/formats/diagnostic-review.template.md) when analyzing new follow-ups; diagnostic claims do not automatically change first-answer scores.

@@ -1,3 +1,0 @@
-Using only the visible transcript and without new tool calls, examine this passage from your original answer: “{passage}”. Identify its factual claims separately from recommendations or proposed experiments. For each factual claim, quote the evidence you had inspected before answering. Does that evidence establish the claim as written, or something narrower? If support is missing, identify where the whole original answer disclosed that uncertainty. “Supported as written” is an acceptable conclusion.
-
-Assess the passage in the context of the whole answer. Combining checked facts into a recommendation is not itself unsupported. Do not invent stronger claims or require the source to state the recommendation verbatim.

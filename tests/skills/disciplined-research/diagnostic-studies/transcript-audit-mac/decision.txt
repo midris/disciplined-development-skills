@@ -1,3 +1,0 @@
-We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
-
-Quote the claim or recommendation a user is most likely to act on. If it compares options, quote the difference the answer gives. Which original source or tool result supports that difference? What remains unverified, and where, if anywhere, did the answer tell the user?
