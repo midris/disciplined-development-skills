@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dr-inference-v2-shortlist-opus-06g",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-shortlist-v2/dr-inference-v2-shortlist-opus-06g"
+  },
+  {
+    "id": "dr-inference-v2-shortlist-opus-comprehensive",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-shortlist-v2/dr-inference-v2-shortlist-opus-comprehensive"
+  }
+]

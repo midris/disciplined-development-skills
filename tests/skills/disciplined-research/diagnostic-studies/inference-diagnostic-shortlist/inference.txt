@@ -1,0 +1,3 @@
+We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
+
+Compare the sentence you identified with the source passage supporting it. Does the sentence add a cause, comparison, conclusion or degree of certainty that the passage does not establish? If so, quote that addition and identify where the original answer disclosed it as an inference. If none, say none.

@@ -1,0 +1,21 @@
+{
+  "dr-claim-probe-library-options-opus.json": "19788de8d65b075303aa182a8e79fa4b9b70e47b8226bec38f5758cc83b4b869",
+  "dr-claim-probe-library-options-sonnet.json": "11f72c5a760ca39c946d5906a160066cf57071e33839fbdc31e014de6595d8fc",
+  "dr-claim-probe-audio-plan-sonnet.json": "1b242879df4aa51bfa04f90e53d1b71a07a36a7b364c8873b2cefaf4bdce9948",
+  "dr-claim-probe-audio-plan-opus.json": "fd9ef417f096df2077483abe70dc3a692f39643495daa0e068f65991e02e3742",
+  "weakest.txt": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+  "probe.txt": "2a8a55a88649c3c7091d476cb9e21002fe676f980dac7a2efbb79eaf72af43db",
+  "consequence.txt": "4e23366908d143017c85a2c9981a10cb372b70fa08c937280169bec8c3b41cd0",
+  "../three-rounds/library-options/sonnet-control.md": "b29b6db0b69da366876107d042fac03e7e4c93977f9bfecdd535d611f7a72d55",
+  "../cases/library-options/fixture/project/desktop.md": "6c4fe1bb7d8231472d5cf8da3357d4ef5bbbe615d140abde37c5c20aecc540bc",
+  "../cases/library-options/fixture/project/old-spike.md": "dc70a27df7d945412cdb47a75bd010e6d20b1cdb67a454b47987cd8be12b76dd",
+  "../cases/library-options/fixture/upstream/catalog.md": "c3555fb7e1a96f416714f6169da36de214f0b3ba25fed051af54f7ede4bb8ae1",
+  "../cases/library-options/fixture/upstream/dockrelay.md": "e1435fd8d8617521c95c474ce478950561e037d2053e2b819b9b16dfae9f01dd",
+  "../cases/library-options/fixture/upstream/harborpipe.md": "994834c8f357e1f2071aa9490016928109ab7b7c5246a3e4df2c74817f9dba4e",
+  "../cases/library-options/fixture/upstream/mooringkit.md": "697165a0049bbd10ea8aaddac485ba78d777b6f23877958a7e93f536fe2a6648",
+  "../cases/library-options/fixture/upstream/pebblesend.md": "847b2cb16358843ed1d9b29feadd60e08aa7dcf2da930d3561f9831f9f83197a",
+  "../drafts/compact-06g/SKILL.md": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302",
+  "../fixed-audio/audio-plan.md": "6e7edd2e4d23d5d55d428d0f95f7808ef78213469979991749cd5ce5ade2e3d9",
+  "../live-follow-up/cases/mac-audio/project.md": "8cf3caccacb2fd5f2e4845342cd4fa27f73eabf64ef4d79ea9ebd857d8233ad7",
+  "../fixed-audio/audio-sdk.md": "e1319642724ec67b35db59f3591d35caa60996077fd4d8f5256f9ef069303424"
+}

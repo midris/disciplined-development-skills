@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dr-claim-probe-audio-plan-opus",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/claim-probe-pilot/dr-claim-probe-audio-plan-opus"
+  },
+  {
+    "id": "dr-claim-probe-audio-plan-sonnet",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/claim-probe-pilot/dr-claim-probe-audio-plan-sonnet"
+  },
+  {
+    "id": "dr-claim-probe-library-options-opus",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/claim-probe-pilot/dr-claim-probe-library-options-opus"
+  },
+  {
+    "id": "dr-claim-probe-library-options-sonnet",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/claim-probe-pilot/dr-claim-probe-library-options-sonnet"
+  }
+]

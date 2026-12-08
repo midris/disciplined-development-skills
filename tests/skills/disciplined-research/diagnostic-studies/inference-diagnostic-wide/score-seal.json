@@ -1,0 +1,7 @@
+{
+  "sealed_utc": "2026-12-06T08:56:15.415177+00:00",
+  "scores_sha256": "8ced71cb19200a87e0f1e7ffc7de724f543fd66cc3c8b95e979d88d6960fd110",
+  "packet_sha256": "8bbec4e59531a17ee3baa7dcd441ca6cf9be4f06660c5a80b12414e4a5774982",
+  "diagnostics_read": false,
+  "masking_limit": "One initial answer B09 exposed model/candidate in citation paths before masking was corrected; other conditions and diagnostics were withheld. Active assessor knows design."
+}

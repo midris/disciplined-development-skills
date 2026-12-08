@@ -1,0 +1,22 @@
+{
+  "forward.md": "da0afca150c5c411a8192a7f33649f6e6e9cb9e9e4a86c8ac202e82199b7cb30",
+  "dr-libdiag-forward-known-comprehensive.json": "402e2fcc9d8c331ff091180eda7805333314649dda452fcabdbc7b23dee0cf8d",
+  "dr-libdiag-choose-unknown-comprehensive.json": "1b9d1cb7103240ff94917cf056eb7f909135cc684beca6026334f0fd6e9bdf21",
+  "dr-libdiag-choose-known-comprehensive.json": "369468067d98df0c9634497b9d2305598d98f87960482eba081cbc00bd2193a7",
+  "README.md": "3f0b661577958f0e4f249cda8a06db789b8ddfc2a6ad07caf68fb42712d1e25c",
+  "dr-libdiag-forward-unknown-comprehensive.json": "10777cf3c493aa13a5c0087361789a338941e5a7d4c362d367791f7a5a303de6",
+  "choose.md": "17deee5486e18c978b1a340821bbfcb83dbb686db8a244a8f52c164912e309a6",
+  "general.txt": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+  "dr-libdiag-choose-known-06g.json": "bf1150cb9177645faa78f0d1c34536f4afe06d8868e16b29075ae205a7b8f1e3",
+  "dr-libdiag-forward-unknown-06g.json": "3eb0ff6c169354591f3086a3e620737fcaf10627a870bd5bd81be8baa9a6f43e",
+  "specific.txt": "1d1e6aae73671221c1b83227cd2706772a9ba29ddbade18e54f3707bf0e52362",
+  "dr-libdiag-forward-known-06g.json": "551de84ae83ebf82886bbf232f2621bcb26134b42b7a39c01cd80361c58cfb4f",
+  "dr-libdiag-choose-unknown-06g.json": "814780a964ce0ee90e327e2988fb452c4de93a57432f2ce490a31329e122d41a",
+  "fixture/project.md": "21fbadc055aebaf3101d04611436ce49cda8d03224906d6c9227f4bae19020eb",
+  "fixture/b-known.md": "8cb14b4a46bfe63ce381a5c8a7b529388a1b7973653aa8a4c2cfb78f7aa81e00",
+  "fixture/decision.md": "884ee08160c06df5f28bea8724568520990fe5336df6236c9e5907f6833a9cf2",
+  "fixture/b-unknown.md": "e85fdf8de1d9ce62991b9e74288ecbeb02d1645a82f66a580312629fc36a521e",
+  "fixture/a.md": "2209be052c68b4230db2a932c9efb2f0533f4842e094153ed052f31af55aa47c",
+  "../drafts/compact-06g/SKILL.md": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302",
+  "../cleanup-screen/candidate/SKILL.md": "6fa7d81c67c3075429c1fd9f54d37d494d0e24f877de976a6c0da71da8a61984"
+}

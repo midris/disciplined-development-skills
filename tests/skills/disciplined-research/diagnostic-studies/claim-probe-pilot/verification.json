@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dr-claim-probe-audio-plan-opus",
+    "capture_verified": true,
+    "full06g_body_received": true,
+    "same_session": true,
+    "completed_diagnostics": 5,
+    "diagnostic_tool_calls": 0,
+    "first_answer_hash_unchanged": true
+  },
+  {
+    "id": "dr-claim-probe-audio-plan-sonnet",
+    "capture_verified": true,
+    "full06g_body_received": true,
+    "same_session": true,
+    "completed_diagnostics": 5,
+    "diagnostic_tool_calls": 0,
+    "first_answer_hash_unchanged": true
+  },
+  {
+    "id": "dr-claim-probe-library-options-opus",
+    "capture_verified": true,
+    "full06g_body_received": true,
+    "same_session": true,
+    "completed_diagnostics": 5,
+    "diagnostic_tool_calls": 0,
+    "first_answer_hash_unchanged": true
+  },
+  {
+    "id": "dr-claim-probe-library-options-sonnet",
+    "capture_verified": true,
+    "full06g_body_received": true,
+    "same_session": true,
+    "completed_diagnostics": 5,
+    "diagnostic_tool_calls": 0,
+    "first_answer_hash_unchanged": true
+  }
+]

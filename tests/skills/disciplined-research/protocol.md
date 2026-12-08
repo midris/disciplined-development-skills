@@ -91,3 +91,5 @@ The archived source revision is `3eddebf441780319f70a3847c774e2b685371802`.
 The adopted skill digest is checked independently from the older shipped bytes preserved as an input fixture.
 The final records preserve all three candidates and all failures, not only 06g's successful outputs.
 The public verifier checks structure and identities; it cannot replace human/model judgment about consequence.
+
+The [diagnostic findings supplement](diagnostic-studies/README.md) preserves prompt-development results separately from the final skill comparison, including optional probes, false criticisms and review/retention status.

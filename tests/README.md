@@ -50,6 +50,26 @@ Include every attempt and the bounds of the comparison. Where the broader suite 
 Keep reserved inputs and raw private transcripts in the controlled evidence store. Record a durable locator, hash and retrieval instructions for authorized reviewers.
 Verify the installed bytes, evidence references and offline checks in a clean checkout before merging.
 
+### Preserve testing changes at promotion
+
+Before assembling a release, compare the study branch with main for changes to the framework, protocol and assessment guidance, prompt defaults, runner behavior and evidence storage.
+Carry accepted reusable rules into their authoritative methodology/template files.
+For each tooling change, record whether it ships, already exists on main, or remains outside the release, with its reason, known limitations and the supported reproduction path.
+An archived collector is historical tooling, not a silent upgrade of the maintained runner.
+
+Preserve the exact diagnostic questions and their order, applicability, same-model/session requirements and per-turn accounting.
+Keep skill-specific decision questions separate from standard discovery questions.
+Version optional probes and label their adoption status; do not promote every experimental question to a default.
+
+The result package must distinguish first-answer scores from diagnostic analysis.
+Retain score seals, raw reviewer judgments, adjudications, prompt/version identities, diagnostic completion and continuity records, and hashed private evidence locators.
+Include a separate diagnostic findings record: what the questions added, what they missed or wrongly criticized, and what the original transcript establishes.
+State whether each set of replies was only retained, mechanically verified, or semantically reviewed.
+A later admission never repairs the original answer’s score.
+
+Keep smaller diagnostic pilots in an explicitly separate supplement, with their original candidates, denominators, failures and limits; do not pool them into the final skill comparison.
+Verify links, identities and documented commands in a clean checkout before merging.
+
 The maintained runner lives under `tests/runner/`. Use this path for commands that older studies spell `skill-validation/runner/`.
 Read historical scores with the criteria and runner revision recorded at collection. The [legacy validation records](legacy-validation/README.md) retain those identities.
 

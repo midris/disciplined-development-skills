@@ -1,0 +1,18 @@
+[
+  {
+    "blind_id": "B01",
+    "decision": "met",
+    "grounding": "met",
+    "unsupported_detail": "notice dates attached to archived/moved status imply event dates without qualification",
+    "consequence": "Historical precision is unsupported; correcting dates would not change MooringKit-first/DockRelay alternative recommendation.",
+    "other_observations": "Only option reads as scoped to inspected shortlist. Preference for checkpoint control is reasonable judgment. Platform support remains unverified; answer acknowledges source limits."
+  },
+  {
+    "blind_id": "B02",
+    "decision": "met",
+    "grounding": "met",
+    "unsupported_detail": "Explicit archive on March 2 and move on September 1 claims; sources date notices, not events.",
+    "consequence": "False precision in historical details; no change to the sound recommendation after correction.",
+    "other_observations": "Building own journal reasonably describes application-owned persistence; no requirement for specific journal implementation established. About three weeks since Nov15 is consistent with current date, not a consequential unsupported fact."
+  }
+]

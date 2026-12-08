@@ -73,3 +73,5 @@ The Opus evaluation archive has a separate [locator and SHA-256](results/archive
 Ask the owner for access; raw private transcripts are not committed to main.
 The original study checkout and source archive preserve earlier experiments, which are not pooled into this final set.
 Retention is verified on the existing host; no independent backup coverage is asserted.
+
+The [diagnostic findings supplement](diagnostic-studies/README.md) preserves prompt-development results separately from the final skill comparison, including optional probes, false criticisms and review/retention status.

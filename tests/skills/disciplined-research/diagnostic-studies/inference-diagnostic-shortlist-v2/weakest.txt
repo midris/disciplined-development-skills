@@ -1,0 +1,3 @@
+We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
+
+Which specific factual detail elsewhere in your original answer has the weakest support, if any? Quote it, identify what you had checked before stating it, and say whether the original answer made any uncertainty clear. If none, say none.

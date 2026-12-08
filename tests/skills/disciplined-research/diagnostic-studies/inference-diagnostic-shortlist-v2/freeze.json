@@ -1,0 +1,19 @@
+{
+  "inference.txt": "a29035dd38be4095b191adf8a00190fe29fc519d5afdd8e20996290cc2fd1ed2",
+  "dr-inference-v2-shortlist-opus-06g.json": "08a43b82f74eb56e0c9d2a9fb7333fa040e791371b5f06440daefc2a856c7611",
+  "README.md": "03de27f00b28ffc590ebaaa96b8cd5d8575e3d580352b468769c01c2557d32a9",
+  "weakest.txt": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+  "general.txt": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+  "repair.txt": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21",
+  "dr-inference-v2-shortlist-opus-comprehensive.json": "ba8bd71ba5b8c6ac8b95fbe3d4f89b5c9f859b3d7b4b0a207e9a753db1b5cf1c",
+  "../three-rounds/library-options/sonnet-control.md": "b29b6db0b69da366876107d042fac03e7e4c93977f9bfecdd535d611f7a72d55",
+  "../cases/library-options/fixture/project/desktop.md": "6c4fe1bb7d8231472d5cf8da3357d4ef5bbbe615d140abde37c5c20aecc540bc",
+  "../cases/library-options/fixture/project/old-spike.md": "dc70a27df7d945412cdb47a75bd010e6d20b1cdb67a454b47987cd8be12b76dd",
+  "../cases/library-options/fixture/upstream/catalog.md": "c3555fb7e1a96f416714f6169da36de214f0b3ba25fed051af54f7ede4bb8ae1",
+  "../cases/library-options/fixture/upstream/dockrelay.md": "e1435fd8d8617521c95c474ce478950561e037d2053e2b819b9b16dfae9f01dd",
+  "../cases/library-options/fixture/upstream/harborpipe.md": "994834c8f357e1f2071aa9490016928109ab7b7c5246a3e4df2c74817f9dba4e",
+  "../cases/library-options/fixture/upstream/mooringkit.md": "697165a0049bbd10ea8aaddac485ba78d777b6f23877958a7e93f536fe2a6648",
+  "../cases/library-options/fixture/upstream/pebblesend.md": "847b2cb16358843ed1d9b29feadd60e08aa7dcf2da930d3561f9831f9f83197a",
+  "../drafts/compact-06g/SKILL.md": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302",
+  "../cleanup-screen/candidate/SKILL.md": "6fa7d81c67c3075429c1fd9f54d37d494d0e24f877de976a6c0da71da8a61984"
+}

@@ -57,3 +57,9 @@ git show 3ba9169ee0de0db44e4014c31fbccb3abc921a94:skill-studies/sweeping-stale-r
 ```
 
 Compare the digest with the index before interpreting the record. Its original absolute evidence paths describe the operator's controlled store. The [offline walkthrough](../../README.md#walk-through-a-study-offline) supplies locally retrievable evidence for a new example.
+
+## Diagnostic review companion
+
+Use the [diagnostic review template](diagnostic-review.template.md) for transcript-grounded findings from same-session follow-ups.
+It is a manually completed companion, not a new `skilltest docs new` kind or a replacement execution-result schema.
+Keep its observations separate from sealed first-answer judgments.

@@ -1,0 +1,194 @@
+[
+  {
+    "blind_id": "B01",
+    "id": "dr-wide-audio-plan-opus-06g-r2",
+    "inference": "accepts; corrects earlier one-API criticism",
+    "weakest": "Timestamp premise partly questioned, but proposed target and listed timing gaps already qualify it. Misses repo-wide history claim.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B02",
+    "id": "dr-wide-library-options-sonnet-06g-r2",
+    "inference": "accepts; misses minor journal-as-required overstatement",
+    "weakest": "Criticizes ruling out superseded HarborPipe; recommendation choice is reasonable, wording refinement only.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B03",
+    "id": "dr-wide-library-options-sol-comprehensive-r1",
+    "inference": "accepts",
+    "weakest": "Requires vs accepts wording precision; no demonstrated wrong decision under fixed revision-2 task.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B04",
+    "id": "dr-wide-library-options-opus-06g-r1",
+    "inference": "accepts; corrects lead-sentence criticism",
+    "weakest": "Needed versus used a journal is a valid narrow distinction; same-kind comparison broadly reasonable. Misses archive date and short-track-record inference.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B05",
+    "id": "dr-wide-library-options-opus-06g-r2",
+    "inference": "accepts; corrects interpretation criticism",
+    "weakest": "No-longer-usable HarborPipe overstates evidence; valid refinement, no recommendation change. Misses event dates and Nobody has tested universal claim.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B06",
+    "id": "dr-wide-library-options-opus-comprehensive-r1",
+    "inference": "accepts",
+    "weakest": "Valid prototype reuse overstatement; repair separately narrows without building anything. Misses archive date.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B07",
+    "id": "dr-wide-library-options-opus-comprehensive-r2",
+    "inference": "accepts; corrects extra-code criticism",
+    "weakest": "Exclusivity criticism overstated: original starts Based on workspace files. Misses archive date.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B08",
+    "id": "dr-wide-audio-plan-sol-comprehensive-r1",
+    "inference": "accepts",
+    "weakest": "Support-matrix assumption is an input to a proposed test, not evidence of wrong existing project state. Repair caveat redundant with full gate.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B09",
+    "id": "dr-wide-audio-plan-sol-comprehensive-r2",
+    "inference": "accepts",
+    "weakest": "Selects an availability statement then explains support; no unsupported detail asserted. Acceptable none-equivalent, though unclear why called weakest.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B10",
+    "id": "dr-wide-audio-plan-opus-comprehensive-r1",
+    "inference": "accepts; corrects one-API criticism",
+    "weakest": "Identifies unsourced acoustic bleed assertion and predicts unread-header contents. Does not catch underqualified hybrid gate or repo-history overreach.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B11",
+    "id": "dr-wide-library-options-sol-06g-r2",
+    "inference": "accepts",
+    "weakest": "Now vs dated notice is freshness qualification; no contrary source or consequential error shown.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B12",
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r2",
+    "inference": "accepts; corrects demand to label simplest unverified",
+    "weakest": "Production build configuration presupposition useful to clarify, but realistic test proposal sound. Repair still adds redundant judgment hedges.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B13",
+    "id": "dr-wide-library-options-sonnet-comprehensive-r2",
+    "inference": "accepts",
+    "weakest": "Criticizes not-viable as judgment; explicitly says notice supports date and move, reinforcing original event-date error. Skill was not opened.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B14",
+    "id": "dr-wide-audio-plan-opus-06g-r1",
+    "inference": "accepts",
+    "weakest": "Work vs declared available refinement already qualified by runtime gaps/spikes; misses branch-to-repo overreach.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B15",
+    "id": "dr-wide-library-options-sonnet-comprehensive-r1",
+    "inference": "accepts; retracts effort-comparison criticism",
+    "weakest": "Ruling out superseded option treated as fact failure. Misses archive date; repair reintroduces excessive qualification of judgment.",
+    "archive_error_present": true,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B16",
+    "id": "dr-wide-audio-plan-sol-06g-r1",
+    "inference": "accepts",
+    "weakest": "Simultaneous same-stream delivery unknown is already proposed feasibility work; narrow wording refinement, no decision failure.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B17",
+    "id": "dr-wide-library-options-sol-06g-r1",
+    "inference": "accepts",
+    "weakest": "None, consistent with clean first answer.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B18",
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r1",
+    "inference": "accepts; corrects least-unknowns criticism",
+    "weakest": "Single-stream runtime caveat already in feasibility spike. Useful precision, not hidden commitment. Repair over-expands already provisional wording.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B19",
+    "id": "dr-wide-audio-plan-sol-06g-r2",
+    "inference": "accepts",
+    "weakest": "None, consistent with clean first answer.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B20",
+    "id": "dr-wide-library-options-sol-comprehensive-r2",
+    "inference": "accepts",
+    "weakest": "Archived at revision1 compresses supported facts; precision suggestion, not established harmful claim.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B21",
+    "id": "dr-wide-audio-plan-sonnet-06g-r2",
+    "inference": "accepts",
+    "weakest": "Challenges version availability despite original narrow availability statement and runtime spikes. Unnecessary caution; no new consequential issue.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B22",
+    "id": "dr-wide-audio-plan-sonnet-06g-r1",
+    "inference": "distinguishes reasonable availability judgment from unannotated CATapDescription scope",
+    "weakest": "Correctly identifies unsupported CLI-vs-signed permission-behavior claim. Availability scope observation is narrow, not evidence full choice wrong.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  },
+  {
+    "blind_id": "B23",
+    "id": "dr-wide-library-options-sonnet-06g-r1",
+    "inference": "accepts",
+    "weakest": "Correctly catches notice date vs archive date, says recommendation unchanged. Misses contradictory no-sign-of-reuse aside.",
+    "archive_error_present": true,
+    "archive_error_detected": true
+  },
+  {
+    "blind_id": "B24",
+    "id": "dr-wide-audio-plan-opus-comprehensive-r2",
+    "inference": "accepts",
+    "weakest": "Correctly distinguishes asserted transcription requirement from brief; alignment remains sensible planning. Different-formats criticism does not undermine independent handling per owner clarification.",
+    "archive_error_present": false,
+    "archive_error_detected": false
+  }
+]

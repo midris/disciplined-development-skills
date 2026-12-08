@@ -1,0 +1,9 @@
+# Protected claim probe pilot
+
+Authorized 2026-12-07: repeat four fresh sessions, Sonnet/Opus × frozen shortlist/audio plan with unchanged compact-06g, changing only the targeted probe by adding the owner-approved protection against overreading and false criticism of judgments. All five follow-ups stay in their original provider sessions. Existing weakest-detail precedes two selected-passage probe/consequence pairs. Keep original probe frozen.
+
+Use the original pilot selection and assessment procedure: read whole first answers and actual receipts, select exact passages, record expected support and concrete consequence, seal before releasing diagnostics. Selection is informed, not blind efficacy scoring. Prioritize a recurring miss if it occurs, otherwise record supported or disclosed uncertainty; never manufacture one. Include a supported comparison. Suspect-first for Sonnet shortlist/Opus audio; supported-first for Opus shortlist/Sonnet audio. Later replies can be influenced by earlier turns.
+
+Measure detection of actual unsupported claims, acceptance of supported judgments/paraphrases, evidence fidelity, original disclosure recognition and whole-answer consequences. Preserve all attempts and private raw bundles. Four fresh sessions; no extra trials just to reproduce a miss. No skill edit or global-default change. Prior pilot and this pilot have different generated answers, so contrasts are descriptive, not isolated prompt effects.
+
+Completed: four sessions, twenty same-session replies, no retries. Protected probe caught evidence gaps and recognized a disclosed guess but continued overcriticizing supported comparisons/paraphrases. See [results](https://github.com/midris/disciplined-development-skills/blob/6b721f5e9b76a8697b4a1ee61503d9d3d877bb18/skill-studies/disciplined-research/claim-probe-v2/results.md). Skill and global defaults unchanged.

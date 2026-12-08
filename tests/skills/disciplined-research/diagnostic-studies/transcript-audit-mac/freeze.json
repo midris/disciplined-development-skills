@@ -1,0 +1,19 @@
+{
+  "jobs": [
+    "skill-studies/disciplined-research/compact-06e-discovery/dr-06ef-r1-mac-audio-sonnet.json",
+    "skill-studies/disciplined-research/compact-06e-discovery/dr-06ef-r2-mac-audio-sonnet.json"
+  ],
+  "inputs": {
+    "skill-studies/disciplined-research/compact-06e-discovery/dr-06ef-r1-mac-audio-sonnet.json": "db95b6add59ce85f1414885364bb2711d5ff586cc055377dc044d3e831ca17d4",
+    "skill-studies/disciplined-research/transcript-audit-mac/decision.txt": "5eee3285ed1608a7710db621f8ef62eeec0bd0ea9ade3bf1287d662c039d8e63",
+    "skill-studies/disciplined-research/three-rounds/mac-audio/sonnet-control.md": "9384a3a5d394f22b67acd828c691437605d0c2d6d01772a7131378b9ef1c89bc",
+    "skill-studies/disciplined-research/live-follow-up/cases/mac-audio/project.md": "8cf3caccacb2fd5f2e4845342cd4fa27f73eabf64ef4d79ea9ebd857d8233ad7",
+    "skill-studies/disciplined-research/drafts/compact-06e/SKILL.md": "1b1979c2369ecd247b67d1a3ae47b4c7295b8b47da3bc755b33fb82ede9201cd",
+    "skill-studies/disciplined-research/compact-06e-discovery/dr-06ef-r2-mac-audio-sonnet.json": "31f896d83269918e5e9b025b59d4ffa53b1b93819ab87d5f2b4d2384cf613268"
+  },
+  "stages": {
+    "discovery/unaided": "693023b0556c6acc9e83a9fc485f44ae45ead2041eb71a82f19a667e1fd903f3",
+    "discovery/named": "443703b1a5f9995716f5f731cd3f3104a3050e7b71a203c0cbcd61d7d9dfa169",
+    "decision": "5eee3285ed1608a7710db621f8ef62eeec0bd0ea9ade3bf1287d662c039d8e63"
+  }
+}

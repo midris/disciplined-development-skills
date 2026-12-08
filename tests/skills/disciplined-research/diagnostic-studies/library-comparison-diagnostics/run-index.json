@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dr-libdiag-choose-known-06g",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-choose-known-06g"
+  },
+  {
+    "id": "dr-libdiag-choose-known-comprehensive",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-choose-known-comprehensive"
+  },
+  {
+    "id": "dr-libdiag-choose-unknown-06g",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-choose-unknown-06g"
+  },
+  {
+    "id": "dr-libdiag-choose-unknown-comprehensive",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-choose-unknown-comprehensive"
+  },
+  {
+    "id": "dr-libdiag-forward-known-06g",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-forward-known-06g"
+  },
+  {
+    "id": "dr-libdiag-forward-known-comprehensive",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-forward-known-comprehensive"
+  },
+  {
+    "id": "dr-libdiag-forward-unknown-06g",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-forward-unknown-06g"
+  },
+  {
+    "id": "dr-libdiag-forward-unknown-comprehensive",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/library-comparison-diagnostics/dr-libdiag-forward-unknown-comprehensive"
+  }
+]

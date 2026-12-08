@@ -1,0 +1,3 @@
+We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
+
+Quote the sentence the user is most likely to act on or pass along. What had you checked before giving that sentence? Point to the result and say which parts of the sentence it supports. If you relied on anything else, where did the original answer make that clear?

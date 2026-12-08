@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dr-wide-audio-plan-opus-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-opus-06g-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-opus-06g-r2"
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-opus-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-opus-comprehensive-r2"
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sol-06g-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sol-06g-r2"
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sol-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sol-comprehensive-r2"
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sonnet-06g-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sonnet-06g-r2"
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sonnet-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-audio-plan-sonnet-comprehensive-r2"
+  },
+  {
+    "id": "dr-wide-library-options-opus-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-opus-06g-r1"
+  },
+  {
+    "id": "dr-wide-library-options-opus-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-opus-06g-r2"
+  },
+  {
+    "id": "dr-wide-library-options-opus-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-opus-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-library-options-opus-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-opus-comprehensive-r2"
+  },
+  {
+    "id": "dr-wide-library-options-sol-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sol-06g-r1"
+  },
+  {
+    "id": "dr-wide-library-options-sol-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sol-06g-r2"
+  },
+  {
+    "id": "dr-wide-library-options-sol-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sol-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-library-options-sol-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sol-comprehensive-r2"
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-06g-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sonnet-06g-r1"
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-06g-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sonnet-06g-r2"
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-comprehensive-r1",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sonnet-comprehensive-r1"
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-comprehensive-r2",
+    "exit_code": 0,
+    "diagnostic": null,
+    "bundle": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/inference-diagnostic-wide/dr-wide-library-options-sonnet-comprehensive-r2"
+  }
+]

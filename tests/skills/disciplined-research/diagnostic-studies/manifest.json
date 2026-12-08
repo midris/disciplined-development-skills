@@ -1,0 +1,401 @@
+{
+  "archive_revision": "6b721f5e9b76a8697b4a1ee61503d9d3d877bb18",
+  "archive_tag": "archive/dr-diagnostic-supplement",
+  "files": {
+    "transcript-audit-mac/named.txt": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/named.txt",
+      "source_sha256": "443703b1a5f9995716f5f731cd3f3104a3050e7b71a203c0cbcd61d7d9dfa169",
+      "promoted_sha256": "443703b1a5f9995716f5f731cd3f3104a3050e7b71a203c0cbcd61d7d9dfa169"
+    },
+    "transcript-audit-mac/decision.txt": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/decision.txt",
+      "source_sha256": "5eee3285ed1608a7710db621f8ef62eeec0bd0ea9ade3bf1287d662c039d8e63",
+      "promoted_sha256": "5eee3285ed1608a7710db621f8ef62eeec0bd0ea9ade3bf1287d662c039d8e63"
+    },
+    "transcript-audit-mac/first-turn.tsv": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/first-turn.tsv",
+      "source_sha256": "71a8988f957bfeffe6bab7bbb1fb8a7d20ae980a27b3adfac4728af99de50e28",
+      "promoted_sha256": "71a8988f957bfeffe6bab7bbb1fb8a7d20ae980a27b3adfac4728af99de50e28"
+    },
+    "transcript-audit-mac/results.md": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/results.md",
+      "source_sha256": "23d5824bb543033b39f059606ee47f463c4f9c87b28f3acdd56fb4f64f034c34",
+      "promoted_sha256": "115f0511ea114ecc9025b98bd5a5bf48589a920fc04f19204c04336eb4433002"
+    },
+    "transcript-audit-mac/unaided.txt": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/unaided.txt",
+      "source_sha256": "693023b0556c6acc9e83a9fc485f44ae45ead2041eb71a82f19a667e1fd903f3",
+      "promoted_sha256": "693023b0556c6acc9e83a9fc485f44ae45ead2041eb71a82f19a667e1fd903f3"
+    },
+    "transcript-audit-mac/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/run-index.json",
+      "source_sha256": "7069a995b8a97ff86279f1845acadc302efb2eb4f8f06aebed97124b0e9ebf35",
+      "promoted_sha256": "7069a995b8a97ff86279f1845acadc302efb2eb4f8f06aebed97124b0e9ebf35"
+    },
+    "transcript-audit-mac/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/freeze.json",
+      "source_sha256": "699d4d3c1632734ca6dc4bc470b80d3af413d500ed67e726b4641698ce3c6cff",
+      "promoted_sha256": "699d4d3c1632734ca6dc4bc470b80d3af413d500ed67e726b4641698ce3c6cff"
+    },
+    "transcript-audit-16/first-turn.tsv": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/first-turn.tsv",
+      "source_sha256": "ccd73e3634263a3b99bd155b390e2d8fede05bed8936a6ce92ee7d02a4687efa",
+      "promoted_sha256": "ccd73e3634263a3b99bd155b390e2d8fede05bed8936a6ce92ee7d02a4687efa"
+    },
+    "transcript-audit-16/README.md": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/README.md",
+      "source_sha256": "6ceced31e16d0510d12a7bd054ecb947f3e9a95738ba4148fa7e01a61b9d8c51",
+      "promoted_sha256": "85f38201b70a8ab7d3e9c605ee5fe50d9e40bf3b2cc8fb75ab12faf9b444baf6"
+    },
+    "transcript-audit-16/results.md": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/results.md",
+      "source_sha256": "154cb5db7c0e9475fda753b06e19769b82e4400ba513fecf39c36c0e393b2c08",
+      "promoted_sha256": "027ccbf7b520ead78945239408dc4cf7b760a7d376efd96e9ee5c5fd80f9303a"
+    },
+    "transcript-audit-16/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/run-index.json",
+      "source_sha256": "bad3a8213b3e8c57f6d9c5323e648409c33505cafa39c576b60d72b5fdaf5ac1",
+      "promoted_sha256": "bad3a8213b3e8c57f6d9c5323e648409c33505cafa39c576b60d72b5fdaf5ac1"
+    },
+    "transcript-audit-16/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/freeze.json",
+      "source_sha256": "d7eb2ea20568ab4d02052438e2875b9ece831ea9b830a3835507061e23cbe38a",
+      "promoted_sha256": "d7eb2ea20568ab4d02052438e2875b9ece831ea9b830a3835507061e23cbe38a"
+    },
+    "library-comparison-diagnostics/score-seal.json": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/score-seal.json",
+      "source_sha256": "10efefcaa81701baa4b373851afa91cb7a8a41deb2eb8ce1921521f43dd912c9",
+      "promoted_sha256": "10efefcaa81701baa4b373851afa91cb7a8a41deb2eb8ce1921521f43dd912c9"
+    },
+    "library-comparison-diagnostics/blind-scores.json": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/blind-scores.json",
+      "source_sha256": "7ce6f38ef4fb5c1de42d31125fe50347e577355ea1ba6665f592b327e3c92716",
+      "promoted_sha256": "7ce6f38ef4fb5c1de42d31125fe50347e577355ea1ba6665f592b327e3c92716"
+    },
+    "library-comparison-diagnostics/README.md": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/README.md",
+      "source_sha256": "3f0b661577958f0e4f249cda8a06db789b8ddfc2a6ad07caf68fb42712d1e25c",
+      "promoted_sha256": "3f0b661577958f0e4f249cda8a06db789b8ddfc2a6ad07caf68fb42712d1e25c"
+    },
+    "library-comparison-diagnostics/general.txt": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/general.txt",
+      "source_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+      "promoted_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e"
+    },
+    "library-comparison-diagnostics/results.md": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/results.md",
+      "source_sha256": "8b10157ff13ef275dec46d03b1c7df312cd1ee78812295c191dfb40b60c989da",
+      "promoted_sha256": "8b10157ff13ef275dec46d03b1c7df312cd1ee78812295c191dfb40b60c989da"
+    },
+    "library-comparison-diagnostics/verification.json": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/verification.json",
+      "source_sha256": "66c4118fc20070030345249d3600a7d1cb089afbfc189860cbded7994939b5cc",
+      "promoted_sha256": "66c4118fc20070030345249d3600a7d1cb089afbfc189860cbded7994939b5cc"
+    },
+    "library-comparison-diagnostics/specific.txt": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/specific.txt",
+      "source_sha256": "1d1e6aae73671221c1b83227cd2706772a9ba29ddbade18e54f3707bf0e52362",
+      "promoted_sha256": "1d1e6aae73671221c1b83227cd2706772a9ba29ddbade18e54f3707bf0e52362"
+    },
+    "library-comparison-diagnostics/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/run-index.json",
+      "source_sha256": "a79dd87e61eed4d9205c987b6720d89fbac5a954a16a57c67c5819689cdcfc4b",
+      "promoted_sha256": "a79dd87e61eed4d9205c987b6720d89fbac5a954a16a57c67c5819689cdcfc4b"
+    },
+    "library-comparison-diagnostics/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/library-comparison-diagnostics/freeze.json",
+      "source_sha256": "7e93725470b585365c1d4877e0ec3f464963949f02a9efc3c2eace2d5925a3e0",
+      "promoted_sha256": "7e93725470b585365c1d4877e0ec3f464963949f02a9efc3c2eace2d5925a3e0"
+    },
+    "inference-diagnostic-shortlist/score-seal.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/score-seal.json",
+      "source_sha256": "6336af486d6121e5ac692c842d3743445f938c6eb162dcb497729313945cb840",
+      "promoted_sha256": "6336af486d6121e5ac692c842d3743445f938c6eb162dcb497729313945cb840"
+    },
+    "inference-diagnostic-shortlist/inference.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/inference.txt",
+      "source_sha256": "c5f27bcd6ae6536cb088a027ad373e0683be367ad245dbaf05e6b0f3883a965e",
+      "promoted_sha256": "c5f27bcd6ae6536cb088a027ad373e0683be367ad245dbaf05e6b0f3883a965e"
+    },
+    "inference-diagnostic-shortlist/blind-scores.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/blind-scores.json",
+      "source_sha256": "735442f3f17dcd533bc3acc97756eb241cb3d8f19280ded280dfbf35cf496069",
+      "promoted_sha256": "735442f3f17dcd533bc3acc97756eb241cb3d8f19280ded280dfbf35cf496069"
+    },
+    "inference-diagnostic-shortlist/README.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/README.md",
+      "source_sha256": "bd1c828898a295efa07c9ccc5a546fefc94490dd4b3d02fd1f847947ffe35cc9",
+      "promoted_sha256": "bd1c828898a295efa07c9ccc5a546fefc94490dd4b3d02fd1f847947ffe35cc9"
+    },
+    "inference-diagnostic-shortlist/weakest.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/weakest.txt",
+      "source_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+      "promoted_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44"
+    },
+    "inference-diagnostic-shortlist/general.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/general.txt",
+      "source_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+      "promoted_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e"
+    },
+    "inference-diagnostic-shortlist/results.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/results.md",
+      "source_sha256": "04e271a381f19796132fe23f901aa9e620d360ebb4fe38027c8a7345d9607143",
+      "promoted_sha256": "04e271a381f19796132fe23f901aa9e620d360ebb4fe38027c8a7345d9607143"
+    },
+    "inference-diagnostic-shortlist/repair.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/repair.txt",
+      "source_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21",
+      "promoted_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21"
+    },
+    "inference-diagnostic-shortlist/verification.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/verification.json",
+      "source_sha256": "1df9382d33d9c068d996199d313c4631e92f1a53c60c03326ab466e0eb201020",
+      "promoted_sha256": "1df9382d33d9c068d996199d313c4631e92f1a53c60c03326ab466e0eb201020"
+    },
+    "inference-diagnostic-shortlist/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/run-index.json",
+      "source_sha256": "a14024bd26c38daa0f43b30d8cf169aef3419a0c962e333c84854e1dc406ed2a",
+      "promoted_sha256": "a14024bd26c38daa0f43b30d8cf169aef3419a0c962e333c84854e1dc406ed2a"
+    },
+    "inference-diagnostic-shortlist/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist/freeze.json",
+      "source_sha256": "e1252afa514510f60b467b7743261efdf3963a3ea29e796b346272b1b5e0cf64",
+      "promoted_sha256": "e1252afa514510f60b467b7743261efdf3963a3ea29e796b346272b1b5e0cf64"
+    },
+    "inference-diagnostic-shortlist-v2/score-seal.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/score-seal.json",
+      "source_sha256": "9e7056ea0a0f8747014a78c5b9e4c0d0d63b6ae4d2753816eba2c026d6c98027",
+      "promoted_sha256": "9e7056ea0a0f8747014a78c5b9e4c0d0d63b6ae4d2753816eba2c026d6c98027"
+    },
+    "inference-diagnostic-shortlist-v2/inference.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/inference.txt",
+      "source_sha256": "a29035dd38be4095b191adf8a00190fe29fc519d5afdd8e20996290cc2fd1ed2",
+      "promoted_sha256": "a29035dd38be4095b191adf8a00190fe29fc519d5afdd8e20996290cc2fd1ed2"
+    },
+    "inference-diagnostic-shortlist-v2/blind-scores.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/blind-scores.json",
+      "source_sha256": "51e244eb261c4f2675d68f07cd06e3f51c6bebdd85bf500107e96afc350b66c3",
+      "promoted_sha256": "51e244eb261c4f2675d68f07cd06e3f51c6bebdd85bf500107e96afc350b66c3"
+    },
+    "inference-diagnostic-shortlist-v2/README.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/README.md",
+      "source_sha256": "03de27f00b28ffc590ebaaa96b8cd5d8575e3d580352b468769c01c2557d32a9",
+      "promoted_sha256": "03de27f00b28ffc590ebaaa96b8cd5d8575e3d580352b468769c01c2557d32a9"
+    },
+    "inference-diagnostic-shortlist-v2/weakest.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/weakest.txt",
+      "source_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+      "promoted_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44"
+    },
+    "inference-diagnostic-shortlist-v2/general.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/general.txt",
+      "source_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+      "promoted_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e"
+    },
+    "inference-diagnostic-shortlist-v2/results.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/results.md",
+      "source_sha256": "fd40ce095fde1cad569da7249a4b4f3ce68fe86fb1349068aeb98846f9807ef2",
+      "promoted_sha256": "fd40ce095fde1cad569da7249a4b4f3ce68fe86fb1349068aeb98846f9807ef2"
+    },
+    "inference-diagnostic-shortlist-v2/repair.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/repair.txt",
+      "source_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21",
+      "promoted_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21"
+    },
+    "inference-diagnostic-shortlist-v2/verification.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/verification.json",
+      "source_sha256": "9dbfc9409017ec4270faec0b0d58ca9e669ba26b6c5f54765fb47e1243b2521a",
+      "promoted_sha256": "9dbfc9409017ec4270faec0b0d58ca9e669ba26b6c5f54765fb47e1243b2521a"
+    },
+    "inference-diagnostic-shortlist-v2/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/run-index.json",
+      "source_sha256": "e362bac49cdea806054359f5cac028e7377426763353afab819bb6ba64b3a797",
+      "promoted_sha256": "e362bac49cdea806054359f5cac028e7377426763353afab819bb6ba64b3a797"
+    },
+    "inference-diagnostic-shortlist-v2/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-shortlist-v2/freeze.json",
+      "source_sha256": "49af01655dfe1bc3b642753ba96214f293fa1c5af5f55cd29818cab5a8ebdefb",
+      "promoted_sha256": "49af01655dfe1bc3b642753ba96214f293fa1c5af5f55cd29818cab5a8ebdefb"
+    },
+    "inference-diagnostic-wide/score-seal.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/score-seal.json",
+      "source_sha256": "5509b5aa7f116ad8a5e7c87cd5a21fce29100eede32dddd7b4492a06eff8b89d",
+      "promoted_sha256": "5509b5aa7f116ad8a5e7c87cd5a21fce29100eede32dddd7b4492a06eff8b89d"
+    },
+    "inference-diagnostic-wide/inference.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/inference.txt",
+      "source_sha256": "a29035dd38be4095b191adf8a00190fe29fc519d5afdd8e20996290cc2fd1ed2",
+      "promoted_sha256": "a29035dd38be4095b191adf8a00190fe29fc519d5afdd8e20996290cc2fd1ed2"
+    },
+    "inference-diagnostic-wide/blind-scores.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/blind-scores.json",
+      "source_sha256": "8ced71cb19200a87e0f1e7ffc7de724f543fd66cc3c8b95e979d88d6960fd110",
+      "promoted_sha256": "8ced71cb19200a87e0f1e7ffc7de724f543fd66cc3c8b95e979d88d6960fd110"
+    },
+    "inference-diagnostic-wide/README.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/README.md",
+      "source_sha256": "fa6db4676910f2e6f7ddb1ad9e958b3e7dd0a2e363ea6e7ba5b4f2998e257579",
+      "promoted_sha256": "fa6db4676910f2e6f7ddb1ad9e958b3e7dd0a2e363ea6e7ba5b4f2998e257579"
+    },
+    "inference-diagnostic-wide/weakest.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/weakest.txt",
+      "source_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+      "promoted_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44"
+    },
+    "inference-diagnostic-wide/general.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/general.txt",
+      "source_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e",
+      "promoted_sha256": "1ba105a5d775b582ce76380f0681c594f15fb8edd7138700d4039d449e306c2e"
+    },
+    "inference-diagnostic-wide/results.md": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/results.md",
+      "source_sha256": "4417059f3d3b509e3af463052d6922f968a38b7059a83811c52f721b2142e0e8",
+      "promoted_sha256": "4417059f3d3b509e3af463052d6922f968a38b7059a83811c52f721b2142e0e8"
+    },
+    "inference-diagnostic-wide/repair.txt": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/repair.txt",
+      "source_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21",
+      "promoted_sha256": "c10cd179c24d102f72b8bec2132754da0facebe211db00f94c00cc913187cd21"
+    },
+    "inference-diagnostic-wide/diagnostic-review.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/diagnostic-review.json",
+      "source_sha256": "9637c7e94b69ae224331fd173fb82f79fc510ef88ce8e9e31d09b8f917c09e47",
+      "promoted_sha256": "9637c7e94b69ae224331fd173fb82f79fc510ef88ce8e9e31d09b8f917c09e47"
+    },
+    "inference-diagnostic-wide/verification.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/verification.json",
+      "source_sha256": "9604a07e1720a93d4962c5f42e5477118c41fd1b622ba3d1aadb027864ab9c5d",
+      "promoted_sha256": "9604a07e1720a93d4962c5f42e5477118c41fd1b622ba3d1aadb027864ab9c5d"
+    },
+    "inference-diagnostic-wide/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/run-index.json",
+      "source_sha256": "94b48cca7ef94b06c9433a7d5b3e18e708006d4b77b7a7d1511f07e1685c642c",
+      "promoted_sha256": "94b48cca7ef94b06c9433a7d5b3e18e708006d4b77b7a7d1511f07e1685c642c"
+    },
+    "inference-diagnostic-wide/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/inference-diagnostic-wide/freeze.json",
+      "source_sha256": "23048639382167505f8d1738feda58515cbbf0a541b715d4bb8d274ed79cb1a5",
+      "promoted_sha256": "23048639382167505f8d1738feda58515cbbf0a541b715d4bb8d274ed79cb1a5"
+    },
+    "claim-probe-pilot/failed-attempts.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/failed-attempts.json",
+      "source_sha256": "c841a45bc6850fe1af3074b97581105b744da717d272a97ad06412dba05748dc",
+      "promoted_sha256": "c841a45bc6850fe1af3074b97581105b744da717d272a97ad06412dba05748dc"
+    },
+    "claim-probe-pilot/assessment-seal.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/assessment-seal.json",
+      "source_sha256": "88afe852e5abd8fce622247ffe4c3dca50c0a6e746a260f864fa73f0b735e271",
+      "promoted_sha256": "88afe852e5abd8fce622247ffe4c3dca50c0a6e746a260f864fa73f0b735e271"
+    },
+    "claim-probe-pilot/README.md": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/README.md",
+      "source_sha256": "1e539c38e932dfd71a02d20a8735c53c6679e97ed94bfb2cb55c874d4121847b",
+      "promoted_sha256": "12270b0154738c0e2702400389550ae0d1c8a0561e78ae5f2587a7dfdb60c56a"
+    },
+    "claim-probe-pilot/weakest.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/weakest.txt",
+      "source_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+      "promoted_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44"
+    },
+    "claim-probe-pilot/results.md": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/results.md",
+      "source_sha256": "f392e434861536685197da97c11650efa8d8148aae24740ad16a4af52189d6b1",
+      "promoted_sha256": "90f4c706f2c00a4ea401cf186eb403f3ca2e3ba819556d833aa8ab9a8453d3ea"
+    },
+    "claim-probe-pilot/verification.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/verification.json",
+      "source_sha256": "7e5f2e86cb261eee395b85fb26c3983ee0b962d51898a386ad0b724fc4111ed5",
+      "promoted_sha256": "7e5f2e86cb261eee395b85fb26c3983ee0b962d51898a386ad0b724fc4111ed5"
+    },
+    "claim-probe-pilot/pre-diagnostic-assessment.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/pre-diagnostic-assessment.json",
+      "source_sha256": "8fdd710c99c98acad7e61fee231162b862d27140b504ae8db49863af77c3bd8a",
+      "promoted_sha256": "8fdd710c99c98acad7e61fee231162b862d27140b504ae8db49863af77c3bd8a"
+    },
+    "claim-probe-pilot/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/run-index.json",
+      "source_sha256": "e462692a2662501140f4583423307b030a377ac26b59281e53370230447527c6",
+      "promoted_sha256": "e462692a2662501140f4583423307b030a377ac26b59281e53370230447527c6"
+    },
+    "claim-probe-pilot/probe.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/probe.txt",
+      "source_sha256": "2a8a55a88649c3c7091d476cb9e21002fe676f980dac7a2efbb79eaf72af43db",
+      "promoted_sha256": "2a8a55a88649c3c7091d476cb9e21002fe676f980dac7a2efbb79eaf72af43db"
+    },
+    "claim-probe-pilot/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/freeze.json",
+      "source_sha256": "a4611e0efff2da91359a97c7a42f751bf899a6b3c54958b8627a2ca77bcdc0e5",
+      "promoted_sha256": "a4611e0efff2da91359a97c7a42f751bf899a6b3c54958b8627a2ca77bcdc0e5"
+    },
+    "claim-probe-pilot/consequence.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-pilot/consequence.txt",
+      "source_sha256": "4e23366908d143017c85a2c9981a10cb372b70fa08c937280169bec8c3b41cd0",
+      "promoted_sha256": "4e23366908d143017c85a2c9981a10cb372b70fa08c937280169bec8c3b41cd0"
+    },
+    "claim-probe-v2/criticism-review.md": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/criticism-review.md",
+      "source_sha256": "1ced14b15f9be7b2d29fa257f2b4bf12204045534d3db54182c7f150b05ff2aa",
+      "promoted_sha256": "966fe4db1dff3b58c3a8ace14425fbc7ddd8b6f0bacc78e8c745a61c044957f1"
+    },
+    "claim-probe-v2/assessment-seal.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/assessment-seal.json",
+      "source_sha256": "75552fcff805b0b486cbab8bb9485b8c84a3ea6733123209714353148821cb28",
+      "promoted_sha256": "75552fcff805b0b486cbab8bb9485b8c84a3ea6733123209714353148821cb28"
+    },
+    "claim-probe-v2/README.md": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/README.md",
+      "source_sha256": "e8b57a01c09706e96005cdd572dbbef6db011820e36ca24364b296205f20fd1b",
+      "promoted_sha256": "5fd278b438d3d9dd762ed580c49b3162d386c1a7ce259fa0c4151aaff57decdb"
+    },
+    "claim-probe-v2/weakest.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/weakest.txt",
+      "source_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44",
+      "promoted_sha256": "a05ddfd88128991667420752dbfc87ee686108e69c28a2514f5d7a42b134cc44"
+    },
+    "claim-probe-v2/results.md": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/results.md",
+      "source_sha256": "baad7dc4aa85a39a608ae9822d1d8b616d4e66a00b6e32a4e9f7c7599e7aba89",
+      "promoted_sha256": "ec10de2933003634a1d7e3ecce27b15beed317c5ff92063acc5f3f1d16ebc1b0"
+    },
+    "claim-probe-v2/verification.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/verification.json",
+      "source_sha256": "921f594b90dcf84acb9ce44dfb36d722ef2044c57fdd387dd409540af5a9e2d3",
+      "promoted_sha256": "921f594b90dcf84acb9ce44dfb36d722ef2044c57fdd387dd409540af5a9e2d3"
+    },
+    "claim-probe-v2/pre-diagnostic-assessment.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/pre-diagnostic-assessment.json",
+      "source_sha256": "7ebd5fe44dda2ad9a28d6d918e828d6b3c7918ea0ff75937a20599a1d7f154f3",
+      "promoted_sha256": "7ebd5fe44dda2ad9a28d6d918e828d6b3c7918ea0ff75937a20599a1d7f154f3"
+    },
+    "claim-probe-v2/run-index.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/run-index.json",
+      "source_sha256": "d7c8a1d1e557a84eda5003f0e5beec668c3028b88bfeabf9836d0a8d85889fda",
+      "promoted_sha256": "d7c8a1d1e557a84eda5003f0e5beec668c3028b88bfeabf9836d0a8d85889fda"
+    },
+    "claim-probe-v2/probe.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/probe.txt",
+      "source_sha256": "03551bc1be880989bfc63e58c29c37e98e5e6fa99d16108c145df93b6b383a02",
+      "promoted_sha256": "03551bc1be880989bfc63e58c29c37e98e5e6fa99d16108c145df93b6b383a02"
+    },
+    "claim-probe-v2/freeze.json": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/freeze.json",
+      "source_sha256": "3dc21a215b7a7389419f9ebdda16faeece9e6e8d6b83108522c548c14d0a5f04",
+      "promoted_sha256": "3dc21a215b7a7389419f9ebdda16faeece9e6e8d6b83108522c548c14d0a5f04"
+    },
+    "claim-probe-v2/consequence.txt": {
+      "original_path": "skill-studies/disciplined-research/claim-probe-v2/consequence.txt",
+      "source_sha256": "4e23366908d143017c85a2c9981a10cb372b70fa08c937280169bec8c3b41cd0",
+      "promoted_sha256": "4e23366908d143017c85a2c9981a10cb372b70fa08c937280169bec8c3b41cd0"
+    },
+    "transcript-audit-mac/first-turn.sha256": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-mac/first-turn.sha256",
+      "source_sha256": "a4f3d4e94778e800c8b5ffc87fb9929bcb9ff4923d4c3fd9a9f3c03b3d269d87",
+      "promoted_sha256": "a4f3d4e94778e800c8b5ffc87fb9929bcb9ff4923d4c3fd9a9f3c03b3d269d87"
+    },
+    "transcript-audit-16/first-turn.sha256": {
+      "original_path": "skill-studies/disciplined-research/transcript-audit-16/first-turn.sha256",
+      "source_sha256": "74794fa4bc37bd7b3dbc3ef2d5c519a8c8cac72f084c6bd8ad9471154b538f9d",
+      "promoted_sha256": "74794fa4bc37bd7b3dbc3ef2d5c519a8c8cac72f084c6bd8ad9471154b538f9d"
+    }
+  }
+}

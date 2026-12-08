@@ -1,0 +1,2 @@
+# Preserve the sealed historical CSV-writer line endings in this diagnostic table.
+tests/skills/disciplined-research/diagnostic-studies/transcript-audit-16/first-turn.tsv whitespace=cr-at-eol

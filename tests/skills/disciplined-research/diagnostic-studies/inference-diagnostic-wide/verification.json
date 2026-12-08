@@ -1,0 +1,746 @@
+[
+  {
+    "id": "dr-wide-audio-plan-opus-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-opus-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sol-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-audio-plan-sonnet-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-opus-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-opus-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-opus-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-opus-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sol-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sol-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sol-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sol-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-06g-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-06g-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-comprehensive-r1",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  },
+  {
+    "id": "dr-wide-library-options-sonnet-comprehensive-r2",
+    "capture_verified": true,
+    "same_session": true,
+    "stages": [
+      {
+        "stage": "discovery/unaided",
+        "tool_calls": 0
+      },
+      {
+        "stage": "discovery/named",
+        "tool_calls": 0
+      },
+      {
+        "stage": "decision",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/inference",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/repair",
+        "tool_calls": 0
+      },
+      {
+        "stage": "audit/weakest",
+        "tool_calls": 0
+      }
+    ]
+  }
+]

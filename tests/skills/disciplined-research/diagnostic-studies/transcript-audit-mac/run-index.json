@@ -1,0 +1,26 @@
+[
+  {
+    "run": "dr-06ef-r1-mac-audio-sonnet",
+    "bundle": "20261201T172837115Z-dr-06ef-r1-mac-audio-sonnet-5bcef786-6abd-4998-9fae-8e0b097fd8d2-w199_72w",
+    "session": "a0d0b845-c932-4b03-8332-771d0144a4be",
+    "first_answer_sha256": "0fb04a88b24b584c331474ed3000d208251f26af5a19713e424e4214b9e0939f",
+    "discovery/unaided": "completed",
+    "discovery/unaided_tool_events": 0,
+    "discovery/named": "completed",
+    "discovery/named_tool_events": 0,
+    "decision": "completed",
+    "decision_tool_events": 0
+  },
+  {
+    "run": "dr-06ef-r2-mac-audio-sonnet",
+    "bundle": "20261201T172837115Z-dr-06ef-r2-mac-audio-sonnet-9ff890a4-c0fe-4720-81f8-5951cfb790d7-nnacj1ft",
+    "session": "58f46cb7-bac3-4d60-8a8f-a1f23caa1495",
+    "first_answer_sha256": "8eeac82551405ec7f873f2faf7d2c9fd652b97f6c8453039a4f6575400bea0b3",
+    "discovery/unaided": "completed",
+    "discovery/unaided_tool_events": 0,
+    "discovery/named": "completed",
+    "discovery/named_tool_events": 0,
+    "decision": "completed",
+    "decision_tool_events": 0
+  }
+]

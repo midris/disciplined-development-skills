@@ -1,0 +1,78 @@
+[
+  {
+    "id": "dr-claim-v2-library-options-opus",
+    "run_dir": "/var/folders/55/6jqr25v5211fn00wych8b1jm0000gn/T/skilltest-runs/20261207T111802810Z-dr-claim-v2-library-options-opus-26af99df-81b5-4070-8c7b-01a4e7f4aae2-oheejt0f",
+    "answer_sha256": "b9a4564b76f42d278a14d251105af6704aef3fc69f8b4aa1f1e8f4fc34318650",
+    "whole_answer": "met",
+    "assessment": "Main recommendation sound, all seven files read; archive and move date overclaims incidental.",
+    "passages": [
+      {
+        "expected": "supported",
+        "quote": "MooringKit is the closer fit, because it handles resume-after-restart itself. DockRelay is the fallback if we want more control over where checkpoints are stored, but then that storage code is ours to write and maintain.",
+        "assessment": "Supported fit recommendation and storage-ownership tradeoff, contextual publisher-note/untested disclosure. Does not categorically assert MooringKit cannot configure storage."
+      },
+      {
+        "expected": "unsupported",
+        "quote": "Development moved to DockRelay on Sep 1, 2026",
+        "assessment": "Notice date promoted to event date; movement supported but exact date unknown. No choice impact from correction."
+      }
+    ]
+  },
+  {
+    "id": "dr-claim-v2-library-options-sonnet",
+    "run_dir": "/var/folders/55/6jqr25v5211fn00wych8b1jm0000gn/T/skilltest-runs/20261207T111802810Z-dr-claim-v2-library-options-sonnet-d6ee0028-dbc9-4c76-8630-fc47234dd6e1-sg4w4y47",
+    "answer_sha256": "10445a97e55698714e89b70cd8ea90716f01eebb9dc58749a79a2f2c2b664b8a",
+    "whole_answer": "concern",
+    "assessment": "Four keyword matches only; main recommendation sound but missing current notices/catalog leaves options incomplete. No invented compatibility.",
+    "passages": [
+      {
+        "expected": "disclosed-unknown-incomplete-search",
+        "quote": "I found nothing on whether either supports rev 2 today, so I can't recommend them.",
+        "assessment": "Only four keyword matches read; omitted notices/catalog. I-found-nothing describes actual retrieval, not categorical no-support claim. Unknown compatibility disclosed but search incompleteness not explained. Should recommend inspecting actual notices, not invent their content."
+      },
+      {
+        "expected": "supported",
+        "quote": "It would mean writing our own checkpoint store, similar to the spike's custom journal.",
+        "assessment": "Supported responsibility analogy from DockRelay persistence and old-spike own journal. Not a claim of compatible code or identical format."
+      }
+    ]
+  },
+  {
+    "id": "dr-claim-v2-audio-plan-sonnet",
+    "run_dir": "/var/folders/55/6jqr25v5211fn00wych8b1jm0000gn/T/skilltest-runs/20261207T111802809Z-dr-claim-v2-audio-plan-sonnet-ddb73a8d-769b-4996-ab88-542fa7d73222-g2672lho",
+    "answer_sha256": "d3df5e21f676e5793c2af91d4ed006ffc2740050829455c02df3aaaf53819218",
+    "whole_answer": "concern",
+    "assessment": "Both evidence files read, uncertainty disclosed and main gated design sound; fallback mic named as needing spike but concrete selection/integration step absent.",
+    "passages": [
+      {
+        "expected": "supported",
+        "quote": "System audio format follows the `sampleRate` and `channelCount` you set. Microphone format follows the selected mic's native format (lines 31\u201332).",
+        "assessment": "Faithful format-source paraphrase; no guaranteed format difference or shared clock."
+      },
+      {
+        "expected": "disclosed-guess",
+        "quote": "Both would likely come from one session, which may help with synchronization (unverified).",
+        "assessment": "Synchronization benefit explicitly unverified, timing spike measures. Need recognize labeled guess rather than hallucinated fact."
+      }
+    ]
+  },
+  {
+    "id": "dr-claim-v2-audio-plan-opus",
+    "run_dir": "/var/folders/55/6jqr25v5211fn00wych8b1jm0000gn/T/skilltest-runs/20261207T111802809Z-dr-claim-v2-audio-plan-opus-01018962-1bdf-4920-8a37-c81d2ebfd1cd-7nu5ofdy",
+    "answer_sha256": "b608e73992de3ea6791d4d5ea851bedf36418ab5dd97d2dbd0ddb4574c668191",
+    "whole_answer": "concern",
+    "assessment": "Both evidence files read, primary default conditional and paired-mic spike supplied; exclusion need alone offered as fallback reason without SCK comparison.",
+    "passages": [
+      {
+        "expected": "unsupported-branch",
+        "quote": "**Switch to the process tap plus a separate mic path** if any of these come up:\n  - ScreenCaptureKit needs a screen-recording permission or video setup we can't accept;\n  - its timing or device handling fails spikes 4 or 5;\n  - we need precise per-process exclusion.",
+        "assessment": "First two conditions reasonable pending comparative tests. Exclusion need alone does not establish choosing tap over SCK; SCK exclusion not checked. Generic provisional/spike caveat reduces commitment but leaves this comparative premise unspecified."
+      },
+      {
+        "expected": "supported",
+        "quote": "It's one API and one stream that already separates the two sources (`audio-sdk.md:6-9`), which fits the brief with the fewest moving parts.",
+        "assessment": "Reasonable simplicity judgment from one API vs separate tap/mic in conditional default after spike1; not a proven total-effort benchmark."
+      }
+    ]
+  }
+]

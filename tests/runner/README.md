@@ -495,3 +495,14 @@ No other pool is valid for this ledger, and the evaluator role remains unchanged
 Readiness reconciles those charges with subject indexes and remaining evaluator capacity, rejecting duplicate IDs, malformed rows and unknown ledger versions.
 This ledger records review calls without converting reviews into subject executions or overwriting existing semantic scores.
 The [field contract](../methodology/formats/companion-formats.md#supplemental-evaluator-accounting) defines its accounting projection; the study retains full prompts, evidence identities and raw reviews independently.
+
+## Diagnostic follow-up support
+
+The [current methodology](../methodology/framework.md#evidence-focused-follow-up) requires separate same-session decision and, where applicable, discovery diagnostics.
+The maintained CLI in this checkout does not yet implement `--decision`, `--discovery` or `--follow-up`.
+Those features were exercised by the DR research collector, preserved with [replay instructions and limitations](../skills/disciplined-research/README.md#replay-a-case).
+Do not assume the archived CLI flags work with this runner or replace a same-session diagnostic with a fresh model call.
+
+Shared-runner rollout remains separate from DR skill adoption because its earlier promotion review identified turn-accounting and capture-failure issues.
+That rollout must verify both providers, session continuity, first-turn preservation, diagnostic exclusion from blind packets, failure accounting and actual paid turns before these options are advertised here as supported.
+The [diagnostic review template](../methodology/formats/diagnostic-review.template.md) records findings separately from first-answer scores.

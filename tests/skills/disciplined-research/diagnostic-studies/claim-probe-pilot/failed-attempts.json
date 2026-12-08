@@ -1,0 +1,5 @@
+{
+  "reason": "Study-local iterable lacked __len__; failed before first diagnostic send. Provider runtimes cleaned up, so same-session continuation unavailable. Four first answers preserved, excluded from completed pilot.",
+  "archive": "/Users/simon/work/personal/skill-study-private/disciplined-research/development/live-follow-up/claim-probe-pilot/adapter-failed-attempts",
+  "replacement_sessions": 4
+}

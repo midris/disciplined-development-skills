@@ -1,0 +1,1 @@
+Taking the original answer as a whole, would narrowing or qualifying the passage just examined change what the user should do, or only make the explanation more precise? Explain the concrete difference, if any. If no correction is needed, say so. Use only the visible transcript, without new tool calls.
