@@ -10,7 +10,7 @@ Verified 2026-12-09 against the main-based promotion checkout.
 - All 180 configurations load under the maintained runner without invoking providers.
 - Installer smoke passes for `.claude` and `.agents`, with byte-identical 06g delivery.
 - Hook suite: 271 passed, 3 skipped.
-- Top-level suite: 69 passed, 6 subtests passed.
+- Top-level suite: 74 passed, 6 subtests passed.
 - Maintained runner suite: 522 passed after merging PR #47 (`a58b114a`).
 - Local documentation links resolve; `git diff --check` passes.
 
@@ -31,3 +31,6 @@ All 180 replay configurations load under that runner without a model call.
 
 Public verification now pins all three diagnostic prompts and the maintained prompt-definition source; the runner-generated prompts were checked byte-for-byte.
 Excluded-attempt accounting was reconciled to eight started turns from private stage statuses.
+
+The [Claude release review](promotion-review.md) passed after record and replay-preflight corrections.
+Five replay-integrity checks pass, including unchanged-checkout acceptance.

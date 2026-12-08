@@ -8,7 +8,7 @@ Keep the study checkout and older promotion worktree intact.
 - [x] Separate raw Opus judgments, active adjudications and private transcript locators.
 - [x] Verify input identities, evidence inventories, aggregate counts and replay setup offline.
 - [x] Run repository checks and installer smoke checks against the promoted bytes.
-- [ ] Complete whole-repository self-review and independent read-only review; resolve blockers.
+- [x] Complete whole-repository self-review and independent read-only review; resolve blockers.
 - [ ] Merge the reviewed promotion to main and verify the merged skill and result set.
 
 The earlier 06b combined promotion was blocked on shared-runner accounting/capture defects.
@@ -25,7 +25,7 @@ The owner asked to carry testing improvements into promotion, not only the selec
 - [x] Verify the expanded documents, template, links and supplemental identities.
 
 The maintained runner now supports the diagnostic flags and per-turn accounting.
-The owner authorized Claude to review the promotion process and expanded package; that review is in progress.
+The owner authorized Claude to review the promotion process and expanded package; that review passed after the corrections recorded below.
 
 ## Claude process review
 
@@ -35,9 +35,12 @@ The three excluded Claude diagnostics reported connection resets; they were not 
 Private stage receipts establish eight started turns across excluded attempts.
 The standalone verifier pins all three prompts and the runner source whose generated prompts were checked for byte equality.
 Four regression checks reject prompt or collector drift.
-The same Claude reviewer will recheck the corrected package before release.
+The same Claude reviewer rechecked the corrected package; the final third-cycle verdict is PASS.
 
 Before the third review cycle, the shared pattern is executable handoff assurance, not skill effectiveness: the first review found missing public prompt identities and tooling/selection records; the second confirmed those corrections but found the drift tests lacked a passing-current-checkout assertion.
 The class sweep now covers current-artifact CI, changed-artifact rejection and the documented replay entry point.
 The current-checkout test and replay preflight are wired explicitly into the study workflow; diagnostic data changes trigger that workflow too.
 A comparison-report note also points directly to the complete-session selection limitation.
+
+Archive-tag publication is pending: automatic approval review blocked sending their 187 earlier study commits to GitHub.
+The reviewed feature branch can be pushed; resolve whether to publish those tags or retain private archives before merging links that depend on them.

@@ -44,6 +44,8 @@ Historical collector byte identity was not frozen per execution; neither the arc
 From the promotion checkout root, with uv and authorized provider access:
 
 ```sh
+(
+set -e
 python3 tests/skills/disciplined-research/verify.py
 promotion_root=$PWD
 cd tests/runner
@@ -53,6 +55,7 @@ uv run --locked skilltest run \
   "$promotion_root/tests/skills/disciplined-research/configs/sonnet/library-bounded/06g.json" \
   --discovery disciplined-research \
   --decision "$promotion_root/tests/skills/disciplined-research/diagnostics/decision.txt"
+)
 ```
 
 Use another manifest configuration to select the model, candidate or variation.
