@@ -10,6 +10,11 @@ ROOT = Path(__file__).resolve().parents[1]
 STUDY = Path("tests/skills/disciplined-research")
 
 
+def test_dr_verifier_accepts_current_checkout():
+    result = subprocess.run([sys.executable, str(ROOT / STUDY / "verify.py")], capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+
+
 @pytest.mark.parametrize("changed", [
     "diagnostics/decision.txt", "diagnostics/discovery-unaided.txt",
     "diagnostics/discovery-named.txt", "runner",

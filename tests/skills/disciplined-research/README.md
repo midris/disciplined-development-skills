@@ -44,6 +44,7 @@ Historical collector byte identity was not frozen per execution; neither the arc
 From the promotion checkout root, with uv and authorized provider access:
 
 ```sh
+python3 tests/skills/disciplined-research/verify.py
 promotion_root=$PWD
 cd tests/runner
 uv sync --locked

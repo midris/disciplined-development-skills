@@ -81,3 +81,6 @@ The evaluation recommended unchanged 06g; the owner subsequently authorized adop
 The reconciled evidence does not establish a meaningful overall advantage for the longer comprehensive body, and 06g is substantially smaller and more frequently read than shipped in this collection.
 Retain its known limitations: scope transfer between sources and the user's situation, precise dates inferred from notices, and incidental technical elaboration.
 Three repetitions per cell and a fixed development suite do not establish general reliability; the narrow differences should not drive another speculative wording change.
+
+The comparison uses complete sessions: three completed first answers whose diagnostics hit connection resets and one first-turn timeout were replaced and excluded from these scores.
+That inclusion rule was not established as prospective; the [collection record](../protocol.md#collection-and-accounting) identifies the retained exclusions and the possibility of effects on small candidate differences.

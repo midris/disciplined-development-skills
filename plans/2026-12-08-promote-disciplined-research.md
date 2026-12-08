@@ -36,3 +36,8 @@ Private stage receipts establish eight started turns across excluded attempts.
 The standalone verifier pins all three prompts and the runner source whose generated prompts were checked for byte equality.
 Four regression checks reject prompt or collector drift.
 The same Claude reviewer will recheck the corrected package before release.
+
+Before the third review cycle, the shared pattern is executable handoff assurance, not skill effectiveness: the first review found missing public prompt identities and tooling/selection records; the second confirmed those corrections but found the drift tests lacked a passing-current-checkout assertion.
+The class sweep now covers current-artifact CI, changed-artifact rejection and the documented replay entry point.
+The current-checkout test and replay preflight are wired explicitly into the study workflow; diagnostic data changes trigger that workflow too.
+A comparison-report note also points directly to the complete-session selection limitation.
