@@ -145,12 +145,12 @@ def index(value, path, ctx):
                         "Invocation charge cannot be verified without runner invocation_started",
                         "incomplete",
                     )
-                elif a["allocation"]["charge"] != int(invoked):
+                elif a["allocation"]["charge"] != mechanical["execution"].get("invocation_count", int(invoked)):
                     ctx.error(
                         path,
                         loc,
                         "allocation",
-                        "Charge differs from runner invocation_started",
+                        "Charge differs from runner started-turn count",
                     )
             except (OSError, ValueError, KeyError, TypeError) as error:
                 ctx.error(path, loc, "reference", str(error))
@@ -995,7 +995,7 @@ def accounting(raw, path, ctx):
                 seen.add(identity)
                 charge = a["allocation"]["charge"]
                 pool = a["allocation"]["pool"]
-                if type(charge) is not int or charge not in {0, 1} or pool not in pools:
+                if type(charge) is not int or charge < 0 or pool not in pools:
                     ctx.error(
                         target,
                         "allocation",
