@@ -41,6 +41,7 @@
         "executable": {"enum": ["codex", "claude"]},
         "timeout_seconds": {"const": 900},
         "invocation_started": {"type": "boolean"},
+        "invocation_count": {"type": "integer", "minimum": 0},
         "timed_out": {"type": "boolean"},
         "exit_code": {"type": ["integer", "null"]},
         "cleanup_error": {"type": ["string", "null"], "minLength": 1}

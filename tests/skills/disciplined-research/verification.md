@@ -19,9 +19,12 @@ Six runner isolation tests initially failed because the outer sandbox denied nes
 Neither issue required a repository code change or live model call.
 
 Whole-repository self-review covered skill identity, scope/discovery claims, all comparison conditions, failed-attempt accounting, evidence retention, replay limitations and reference updates.
-No blocking findings remained after correcting case descriptions against the original prompts and documenting the shared-runner exclusion.
+No blocking findings remained after correcting case descriptions against the original prompts and documenting the separate runner promotion and historical collector limits.
 The frozen skill was reviewed as an adoption artifact, without speculative wording edits.
 Independent release review and remote CI results are recorded with the promotion PR.
 
 The 2026-12-09 process handoff additionally verified all 79 diagnostic supplement files against their archive identities, checked local and archive-backed links, reran the final comparison verifier, and passed all nine methodology-format tests.
 The adopted skill and sealed first-answer scores remain unchanged.
+
+The runner is now maintained on main through PR #47; the supported replay commands use its named diagnostics.
+All 180 replay configurations load under that runner without a model call.

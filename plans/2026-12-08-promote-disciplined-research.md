@@ -12,8 +12,8 @@ Keep the study checkout and older promotion worktree intact.
 - [ ] Merge the reviewed promotion to main and verify the merged skill and result set.
 
 The earlier 06b combined promotion was blocked on shared-runner accounting/capture defects.
-This release does not ship that runner work; it retains the research collector in a separate source archive with explicit replay and provenance limits.
-This scope keeps adoption of the tested text independent of a new shared-runner implementation.
+The shared runner was subsequently promoted separately in PR #47, main `a58b114abaf5487c69cd4374990d9765801a3264`, with those blockers fixed.
+The source archive retains the historical research collector with explicit provenance limits.
 The [adoption record](../tests/skills/disciplined-research/README.md) is the decision and evidence entry point.
 
 ## Testing-process handoff (2026-12-09)
@@ -24,5 +24,5 @@ The owner asked to carry testing improvements into promotion, not only the selec
 - [x] Preserve eight diagnostic studies as a separate supplement, with exact prompt/score identities and private evidence links.
 - [x] Verify the expanded documents, template, links and supplemental identities.
 
-The maintained runner still lacks diagnostic flags; the research collector remains archived, with the known shared-runner issues explicitly deferred.
-The independent release review remains pending explicit destination authorization; the expanded package must be included in that review.
+The maintained runner now supports the diagnostic flags and per-turn accounting.
+The owner authorized Claude to review the promotion process and expanded package; that review is in progress.

@@ -4,7 +4,8 @@
 
 Adopt compact-06g unchanged, authorized by the owner on 2026-12-08 after the reconciled comparison and Opus review.
 The release scope is the exact skill, public runnable task inputs and final evaluation records on main.
-No fresh subject campaign or shared-runner change is part of promotion.
+No fresh subject campaign is part of this skill promotion.
+The separately reviewed runner promotion is on main at `a58b114abaf5487c69cd4374990d9765801a3264`; new replays use that maintained collector.
 The existing study checkout remains available for experimental history.
 
 ## Behavioral contract

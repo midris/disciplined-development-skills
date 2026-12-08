@@ -158,7 +158,7 @@ def retain(args):
                 selector=f"Batch: {args.batch}; order {args.order}",
             ),
             run_id=source.name,
-            allocation=dict(pool="subject", charge=int(invoked)),
+            allocation=dict(pool="subject", charge=mechanical["execution"].get("invocation_count", int(invoked))),
             limitations=[f"Runner status: {mechanical['status']}; assessment pending."],
             bundle=dict(path=str(dest), inventory=None, verified=True),
             result=None,

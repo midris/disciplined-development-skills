@@ -138,7 +138,7 @@ def schema(kind, draft=False, version="1"):
         value = _shape(parse_json(template(kind)))
         if kind == "index":
             value["properties"]["attempts"]["items"]["properties"]["allocation"]["properties"]["charge"] = {
-                "enum": [0, 1, None]
+                "type": ["integer", "null"], "minimum": 0
             }
         if kind == "manifest":
             for key in ["conditions", "subject_sources"]:

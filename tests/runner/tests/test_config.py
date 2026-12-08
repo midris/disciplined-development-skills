@@ -231,3 +231,26 @@ def test_execution_permissions_reject_invalid_values(tmp_path, permissions):
     _save(path, value)
     with pytest.raises(ConfigError, match='permissions'):
         load_config(path)
+
+
+def test_public_web_tools_require_read_only_mode(tmp_path):
+    path, value = _valid_config(tmp_path)
+    value["execution"]["research_tools"] = "public-web"
+    _reject(path, value)
+    value["execution"]["permissions"] = "read-only"
+    _save(path, value)
+    assert load_config(path).execution.research_tools == "public-web"
+    value["execution"]["research_tools"] = "anything"
+    _reject(path, value)
+
+
+def test_native_skill_with_web_requires_read_only_claude(tmp_path):
+    path, value = _valid_config(tmp_path)
+    execution = value["execution"]
+    execution.update(provider="claude", research_tools="public-web-with-skill")
+    _reject(path, value)
+    execution["permissions"] = "read-only"
+    _save(path, value)
+    assert load_config(path).execution.research_tools == "public-web-with-skill"
+    execution["provider"] = "codex"
+    _reject(path, value)

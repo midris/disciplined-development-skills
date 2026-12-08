@@ -35,21 +35,17 @@ The [suite manifest](suite.json) identifies all model/candidate/variation config
 
 ## Replay a case
 
-The frozen research collector supports public-web access and the three separate same-session diagnostics; the maintained runner on main at promotion base `09ecab50` does not.
-This promotion intentionally leaves the shared runner unchanged: the earlier 06b promotion found accounting and capture issues that need their own implementation review.
-Use the archived research environment for a historical replay, not the maintained runner with flags silently omitted.
-Treat it as study tooling: count each paid turn, verify first-answer capture and preserve failures separately.
-The [source archive](https://github.com/midris/disciplined-development-skills/tree/3eddebf441780319f70a3847c774e2b685371802) preserves the exact task files and current research collector, while individual bundles identify their observed invocation settings.
-Historical collector byte identity was not frozen per execution; do not equate this archive with a fully reproducible provider runtime.
+The maintained runner supports public-web profiles and separate same-session diagnostics as of main `a58b114abaf5487c69cd4374990d9765801a3264` ([runner promotion](https://github.com/midris/disciplined-development-skills/pull/47)).
+That change resolves the earlier accounting and capture blockers and was verified for both provider paths with offline tests and Claude review.
+Use it for a newly authorized replay; do not silently omit diagnostic flags.
+The [source archive](https://github.com/midris/disciplined-development-skills/tree/3eddebf441780319f70a3847c774e2b685371802) preserves the original task files and promotion-time research collector for historical inspection.
+Historical collector byte identity was not frozen per execution; neither the archive nor the new runner establishes an identical historical provider runtime.
 
-From the promotion checkout root, with Git, uv and authorized provider access:
+From the promotion checkout root, with uv and authorized provider access:
 
 ```sh
 promotion_root=$PWD
-git fetch origin tag archive/dr-06g-promotion-sources
-replay_root=$(mktemp -d)/source
-git worktree add --detach "$replay_root" archive/dr-06g-promotion-sources
-cd "$replay_root/skill-validation/runner"
+cd tests/runner
 uv sync --locked
 # One first answer plus three same-session diagnostics: four paid turns.
 uv run --locked skilltest run \

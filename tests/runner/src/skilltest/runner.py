@@ -10,6 +10,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from time import monotonic
 
+from skilltest.follow_up import StudyDiagnostics
 from skilltest.claude_output import final_answer
 from skilltest.runtime import PreparationError, check_inputs
 from skilltest.config import ConfigError, TestConfig, load_config
@@ -25,7 +26,7 @@ class RunOutcome:
     diagnostic: str | None
 
 
-def run_once(config_path: Path) -> RunOutcome:
+def run_once(config_path: Path, *, follow_up: bytes | tuple[bytes, ...] | StudyDiagnostics | None = None) -> RunOutcome:
     """Load, allocate, prepare, invoke once, retain outputs, and publish one result."""
     try:
         config = load_config(config_path)
@@ -55,7 +56,7 @@ def run_once(config_path: Path) -> RunOutcome:
     request = ProviderRequest(
         prepared.workspace_dir, prepared.prompt_bytes, prepared.final_output_path,
         config.execution.provider, config.execution.model, config.execution.effort,
-        config.execution.permissions,
+        config.execution.permissions, config.execution.research_tools, follow_up,
     )
 
     def log_provider(message: str) -> None:
@@ -80,7 +81,18 @@ def run_once(config_path: Path) -> RunOutcome:
         else:
             final_error = _log_error(context, "Claude final answer unavailable; inspect raw trace before scoring", "ARTIFACT_WRITE_FAILED")
     error = provider_error or log_error or artifact_error or final_error
-    return _finish(context, config, result, error, started)
+    outcome = _finish(context, config, result, error, started)
+    if follow_up is not None and outcome.exit_code == 0:
+        folder = "diagnostics" if isinstance(follow_up, StudyDiagnostics) else "follow-up"
+        try:
+            status = json.loads((context.run_dir / folder / "status.json").read_text())
+            if not isinstance(status, dict) or "status" not in status:
+                raise ValueError("missing diagnostic status")
+        except (OSError, ValueError) as error:
+            return RunOutcome(1, context.run_dir, f"first trial retained; diagnostic status unavailable: {error}")
+        if status["status"] != "completed":
+            return RunOutcome(1, context.run_dir, f"first trial retained; diagnostic {status['status']}: {status.get('reason', 'see trace')}")
+    return outcome
 
 
 def _provider_error(result: ProviderResult) -> tuple[str, str] | None:

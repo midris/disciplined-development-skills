@@ -38,11 +38,36 @@ Conversely, mocks cannot prove actual OS cleanup or CLI wiring: preserve the tar
 ## Run
 
 ```text
-skilltest run CONFIG
+skilltest run CONFIG --decision QUESTION_FILE [--discovery SKILL]
+skilltest run CONFIG [--follow-up [QUESTION_FILE]]...
 ```
 
-`CONFIG` is the path to one configuration JSON file.
 The final standard-output line is the owned absolute bundle path.
+Without diagnostic flags, the runner collects one answer.
+Use `--decision FILE` for frozen study-specific questions.
+Add `--discovery SKILL` to ask the standard visible-transcript questions first: which skills were opened or explicitly skipped, then what the original transcript records about the named skill.
+The unaided question does not name the target.
+Each prompt, response, raw trace and status is stored separately under `diagnostics/discovery/unaided/`, `diagnostics/discovery/named/` and `diagnostics/decision/` as applicable.
+
+For generic or historical protocols, `--follow-up` asks the evidence and weakest-supported-detail question; supply a UTF-8 file to replace it.
+Repeat the flag for separate turns, stored under `follow-up/`, `follow-up/turn-2/` and so on.
+Do not mix this flag with named diagnostics.
+
+All questions continue with the original model and session: Claude uses the same streaming process; Codex resumes the explicit thread in its private runtime.
+The runner verifies the session identity before proceeding to another question.
+It preserves the original answer, raw trace, Codex rollout and workspace before diagnostics, then restores the first-turn workspace.
+Build blind scoring packets from those original inputs and exclude the entire diagnostic directory until whole-answer scores are sealed.
+Follow-up admissions do not repair an original answer or establish hidden reasoning.
+
+A failed diagnostic produces a nonzero CLI exit and a separate failed diagnostic status; the preserved first answer can remain `COMPLETED` and scorable.
+Inspect the diagnostic status rather than counting a completed first answer as a completed interview.
+If later Codex rollout capture fails, the status includes the retained private runtime location for manual recovery.
+Process cleanup failures still invalidate the mechanical run.
+
+Budget one provider turn per question, including the original: decision-only costs up to two turns; discovery plus decision costs up to four.
+`execution.invocation_count` records started turns conservatively, including failed diagnostics, rather than a billing receipt or token count.
+Retention and readiness use this count for subject charges; legacy one-turn records fall back to `invocation_started`.
+Do not use that fallback to certify historical multi-turn collections: reconcile their separate call ledgers before approving a new budget.
 
 ## Study documents
 
@@ -103,7 +128,7 @@ A freeze rejects working inputs that differ from the selected revision; neither 
 All generated files require an existing parent directory and a new output path.
 
 Wait for the runner to exit before `retain`.
-It selects one initial attempt from the committed protocol, verifies the frozen configuration, accepts terminal runner result version 0.5 (or a completed 0.4 result), and derives the subject charge from `invocation_started` even after failure.
+It selects one initial attempt from the committed protocol, verifies the frozen configuration, accepts terminal runner result version 0.5 (or a completed 0.4 result), and derives the subject charge from `invocation_count` (or legacy `invocation_started`) even after failure.
 The store must be outside the repository and disjoint from the source.
 The command first checks the runner schema and recorded file/directory capture against the current bundle, including legitimately absent artifacts.
 It then copies hidden files, directories and symlinks without following links, verifies modes/bytes/hashes/targets and source stability, and registers the verified inventory.
@@ -455,6 +480,7 @@ The runner never evaluates evidence or assigns a behavioral verdict.
     "executable": "claude",
     "timeout_seconds": 900,
     "invocation_started": true,
+    "invocation_count": 1,
     "timed_out": false,
     "cleanup_error": null,
     "exit_code": 0
@@ -496,13 +522,13 @@ Readiness reconciles those charges with subject indexes and remaining evaluator 
 This ledger records review calls without converting reviews into subject executions or overwriting existing semantic scores.
 The [field contract](../methodology/formats/companion-formats.md#supplemental-evaluator-accounting) defines its accounting projection; the study retains full prompts, evidence identities and raw reviews independently.
 
-## Diagnostic follow-up support
+### Public web research
 
-The [current methodology](../methodology/framework.md#evidence-focused-follow-up) requires separate same-session decision and, where applicable, discovery diagnostics.
-The maintained CLI in this checkout does not yet implement `--decision`, `--discovery` or `--follow-up`.
-Those features were exercised by the DR research collector, preserved with [replay instructions and limitations](../skills/disciplined-research/README.md#replay-a-case).
-Do not assume the archived CLI flags work with this runner or replace a same-session diagnostic with a fresh model call.
+A read-only configuration may set `execution.research_tools` to `public-web`.
+Codex receives `--search` while shell networking stays disabled.
+Claude receives Read, Glob, Grep, WebSearch and WebFetch.
+For Claude discovery trials, `public-web-with-skill` also exposes Skill; mount the candidate under `.claude/skills/<name>/SKILL.md` in the fixture.
+Check catalog exposure, actual skill reads, queries and returned source material independently in the trace.
+Omitting the field preserves the normal provider tool policy.
 
-Shared-runner rollout remains separate from DR skill adoption because its earlier promotion review identified turn-accounting and capture-failure issues.
-That rollout must verify both providers, session continuity, first-turn preservation, diagnostic exclusion from blind packets, failure accounting and actual paid turns before these options are advertised here as supported.
-The [diagnostic review template](../methodology/formats/diagnostic-review.template.md) records findings separately from first-answer scores.
+The [diagnostic review template](../methodology/formats/diagnostic-review.template.md) records diagnostic findings separately from first-answer scores.
