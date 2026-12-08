@@ -37,3 +37,13 @@ A prior authentication-preparation failure did not invoke a model; three prepare
 Private inputs, raw transcripts, the identity map, recovery records and operator scripts are retained in the sibling private archive identified by [archive receipt](archive-receipt.json).
 Interrupted initial attempts have partial receipts, not claimed complete transcripts.
 [Input audit](input-audit.json), [technical audit](technical-review-audit.json), [raw seal](opus-seal.json), [adjudication seal](adjudicated-seal.json) and [verification](verification.json) support the collection record.
+
+## Evaluation tooling disposition
+
+The one-off evaluation operator scripts remain in the private archive rather than shipping as maintained runner commands.
+They are coupled to these masked packets, mappings and paths and have not been qualified as a reusable blinding or evaluation service.
+The [archive receipt](archive-receipt.json) identifies the exact ZIP and hash; authorized reviewers can extract its `operator-scripts/` directory alongside the retained packet inputs and recovery records.
+`prepare_dr_final.py` builds the packets, `run_dr_final.py` dispatches reviews, `collect_dr_final.py` and `audit_dr_review.py` collect judgments and audit delivery/read receipts, and the remaining adjudication/finalization/document/archive scripts assemble this record.
+Inspect and adapt those scripts against the archived paths before any separately authorized replay; do not run them blindly or claim they certify arbitrary new studies.
+For a new study, construct and inspect the first-turn-only packet, mask identifiers including embedded paths, and verify the reviewer's actual evidence reads under the [current framework](../../../methodology/framework.md#evidence-focused-follow-up).
+The public verifier checks retained identities and aggregate arithmetic; it neither rebuilds private blind packets nor validates masking or semantic judgments.

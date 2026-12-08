@@ -1960,5 +1960,16 @@
   "candidate": "compact-06g",
   "replicates": 3,
   "subjects": 540,
-  "variations": 20
+  "variations": 20,
+  "diagnostic_prompts": {
+    "diagnostics/decision.txt": "5eee3285ed1608a7710db621f8ef62eeec0bd0ea9ade3bf1287d662c039d8e63",
+    "diagnostics/discovery-named.txt": "443703b1a5f9995716f5f731cd3f3104a3050e7b71a203c0cbcd61d7d9dfa169",
+    "diagnostics/discovery-unaided.txt": "693023b0556c6acc9e83a9fc485f44ae45ead2041eb71a82f19a667e1fd903f3"
+  },
+  "diagnostic_runner_comparison": {
+    "path": "tests/runner/src/skilltest/follow_up.py",
+    "sha256": "7ded2586c7c4b9396b087b1e614d374c7cb0b4a760fe59936e9c8ab33c1aad31",
+    "revision": "a58b114abaf5487c69cd4374990d9765801a3264",
+    "result": "StudyDiagnostics(decision, disciplined-research) produces the three byte-identical frozen prompts."
+  }
 }

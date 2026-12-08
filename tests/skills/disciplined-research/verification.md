@@ -1,17 +1,17 @@
 # Promotion verification
 
-Verified 2026-12-08 against the main-based promotion checkout.
+Verified 2026-12-09 against the main-based promotion checkout.
 
 - Exact adopted skill bytes and all 180 replay configurations pass the offline verifier.
 - All 540 first-answer templates match replay inputs; 503 original freeze hashes still match their sources.
 - All 544 private subject-attempt inventories and the Opus evaluation archive match their recorded hashes.
 - Aggregates recompute from the 540 adjudicated answers; raw and adjudication seals match.
 - Negative checks reject changed installed skill bytes and an incorrect aggregate count.
-- All 180 configurations load under the research collector without invoking providers.
+- All 180 configurations load under the maintained runner without invoking providers.
 - Installer smoke passes for `.claude` and `.agents`, with byte-identical 06g delivery.
 - Hook suite: 271 passed, 3 skipped.
 - Top-level suite: 69 passed, 6 subtests passed.
-- Maintained runner suite: 495 passed.
+- Maintained runner suite: 522 passed after merging PR #47 (`a58b114a`).
 - Local documentation links resolve; `git diff --check` passes.
 
 The host's system Python 3.9 initially caused seven SSR fixture failures; setting the project Python environment on PATH resolved them.
@@ -28,3 +28,6 @@ The adopted skill and sealed first-answer scores remain unchanged.
 
 The runner is now maintained on main through PR #47; the supported replay commands use its named diagnostics.
 All 180 replay configurations load under that runner without a model call.
+
+Public verification now pins all three diagnostic prompts and the maintained prompt-definition source; the runner-generated prompts were checked byte-for-byte.
+Excluded-attempt accounting was reconciled to eight started turns from private stage statuses.

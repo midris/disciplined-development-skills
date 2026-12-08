@@ -64,7 +64,10 @@ Live Mac audio and Sass retrieval can change with time.
 
 Resolve each [run-index](run-index.json) `bundle` relative to the authorized `skill-study-private` root.
 The adjacent `<bundle>.inventory.json` hash is recorded; it inventories the raw first answer, technical trace, artifacts and separate diagnostics.
-Four interrupted attempts are [excluded](excluded-attempts.json), not discarded or scored as complete observations.
+Four attempts are [excluded](excluded-attempts.json): three completed first answers whose diagnostics hit connection resets, and one first-turn infrastructure failure.
+The historical collection replaced each with a complete session; the three excluded first answers are retained but absent from the final blind packets and 540-answer scores.
+The record does not establish that this exclusion rule was declared before collection.
+This complete-session selection can affect small head-to-head differences; it is not a policy for discarding otherwise scorable answers in new studies.
 The Opus evaluation archive has a separate [locator and SHA-256](results/archive-receipt.json); it contains the masked packets, raw reviewer transcripts and recovery records, including six excluded delivery attempts.
 Ask the owner for access; raw private transcripts are not committed to main.
 The original study checkout and source archive preserve earlier experiments, which are not pooled into this final set.

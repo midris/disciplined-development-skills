@@ -73,9 +73,14 @@ An unsupported aside may fail factual support while leaving the whole recommenda
 
 The final set has 540 completed subject sessions: 420 new and 120 exact reused 06g sessions, with 1,620 completed same-session diagnostic replies.
 Each has an unaided discovery audit, named discovery audit and claim-to-source question, in that order and separate turns.
-First answers were assessed before those diagnostics; reused answers and the active assessor's prior exposure are disclosed.
-Four additional interrupted attempts are retained outside the scored set; their complete replacements are included.
-Thus 544 subject attempts belong to this comparison lineage; completed subject sessions alone account for 2,160 paid turns, with additional failed-attempt turns not rolled into that number.
+The blind Opus first-answer judgments were sealed in [opus-seal.json](results/opus-seal.json) before diagnostic inspection; diagnostics had already been collected in the original sessions.
+The active assessor had prior exposure to study findings and diagnostics and is not blind; the pre-join snapshot and later identity-visible adjudications remain separate in the [evaluation method](results/README.md#method-and-limitations).
+Four additional attempts are retained outside the scored set: three completed first answers followed by diagnostic connection resets, and one first-turn timeout.
+The collection replaced them with complete sessions; those three completed answers are absent from the final blind packets and scores.
+The retained record documents replacement during collection but does not establish a prospectively declared exclusion rule.
+This is a complete-session cohort, not every scorable first answer, and selection could affect small candidate differences.
+There are 544 subject attempts: 2,160 started turns in the completed cohort plus eight in excluded attempts (2, 3, 1 and 2 in index order).
+These are started provider turns for accounting, not a claim about actual billing; the private verifier checks the excluded counts against stage statuses.
 Do not treat a session as one paid invocation when budgeting a replay.
 
 The final output review launched 67 Opus calls: six excluded initial delivery attempts, 60 corrected packets and one missing-answer supplement.

@@ -31,6 +31,14 @@ def verify(study, private=None):
     require(digest(installed) == suite['skill_sha256'], 'Installed skill differs from adopted bytes')
     for name, record in suite['inputs'].items():
         require(digest(study / name) == record['sha256'], f'Changed input: {name}')
+    require(set(suite['diagnostic_prompts']) == {
+        'diagnostics/decision.txt', 'diagnostics/discovery-unaided.txt', 'diagnostics/discovery-named.txt'
+    }, 'Expected three frozen diagnostic prompts')
+    for name, expected in suite['diagnostic_prompts'].items():
+        require(digest(study / name) == expected, f'Changed diagnostic prompt: {name}')
+    runner = suite['diagnostic_runner_comparison']
+    require(digest(study.parents[2] / runner['path']) == runner['sha256'],
+            'Maintained diagnostic source changed; recheck frozen prompt equality before replay')
     configs = suite['configs']
     require(len(configs) == 180, 'Expected 180 replay configurations')
     require(len({(r['model'], r['case'], r['candidate']) for r in configs}) == 180, 'Duplicate replay condition')
@@ -94,6 +102,11 @@ def verify(study, private=None):
                 if entry['type'] == 'file':
                     require(digest(bundle / entry['path']) == entry['sha256'], f'Changed evidence: {bundle}/{entry["path"]}')
             if row in excluded:
+                started = int(read(bundle / 'result.json')['execution']['invocation_started'])
+                for stage in ('discovery/unaided', 'discovery/named', 'decision'):
+                    if read(bundle / 'diagnostics' / stage / 'status.json')['status'] != 'not-started':
+                        started += 1
+                require(started == row['started_turns'], f'Wrong excluded turn count: {bundle}')
                 continue
             require(digest(bundle / 'final.txt') == row['answer_sha256'], f'Changed answer: {bundle}')
             for stage in ('discovery/unaided', 'discovery/named', 'decision'):

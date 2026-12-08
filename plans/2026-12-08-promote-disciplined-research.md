@@ -26,3 +26,13 @@ The owner asked to carry testing improvements into promotion, not only the selec
 
 The maintained runner now supports the diagnostic flags and per-turn accounting.
 The owner authorized Claude to review the promotion process and expanded package; that review is in progress.
+
+## Claude process review
+
+The first process review found four record-level gaps: excluded scorable answers, unpinned diagnostic prompts, a stale runner anchor and unrecorded evaluation-tool disposition.
+All four are corrected without changing adopted bytes or sealed scores.
+The three excluded Claude diagnostics reported connection resets; they were not policy refusals.
+Private stage receipts establish eight started turns across excluded attempts.
+The standalone verifier pins all three prompts and the runner source whose generated prompts were checked for byte equality.
+Four regression checks reject prompt or collector drift.
+The same Claude reviewer will recheck the corrected package before release.
