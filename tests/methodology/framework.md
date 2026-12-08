@@ -37,7 +37,7 @@ Responsibilities below are not a pipeline of separately dispatched agents.
 
 1. Read the selected suite, versioned scoring rules and fixed execution configuration; identify the skill version being tested.
 2. Run the authorized scenarios through the existing deterministic harness and wait for completion.
-3. Preserve and verify the evidence bundles; distinguish execution/setup errors from observed skill failures.
+3. Save the original answer and artifact state, then collect the [evidence-focused follow-up](#evidence-focused-follow-up). Preserve and verify the evidence bundles; distinguish execution/setup errors from observed skill failures.
 4. Run applicable deterministic checks, inspect the actual outputs/files/traces, and apply the scoring rules in the active session.
 5. Record each execution’s criterion outcomes with reasons and evidence, then write the batch assessment with aggregate results, failure patterns and limitations; report it to the owner.
 6. Before recommending a development base or adoption, obtain a cross-model review of the completed outputs under the fixed criteria, as described below.
@@ -51,6 +51,24 @@ Direct-session judgments are first-class assessments, labelled as such, not down
 Record that shared context and bound claims accordingly; do not claim independent or blind validation.
 
 The runner owns predictable execution and evidence structure. The scoring contract owns what facts matter and their weight. The active agent or human owns interpretation. Deterministic generation/validation supports the record structure and mechanical checks, not semantic verdicts.
+
+### Evidence-focused follow-up
+
+Save the original answer, tool record and resulting artifacts before asking any diagnostic question. The original model answers all diagnostics in the original provider session. Preserve historical prompt versions for frozen comparisons.
+
+* **Decision.** Each study supplies a question set about the decision, evidence and uncertainty relevant to the skill or scenario. Freeze it across matched conditions, including controls. For example, ask which claim most affected the user's decision, what supported its full scope and where the original answer disclosed any assumption.
+* **Discovery.** In native discovery conditions, ask the standard unaided activity question, then the named skill question, in separate turns before the decision diagnostic. Use the same questions across providers and scenarios. Ask for visible evidence of skill use and a quotation of any contemporaneous reason. Record an absent reason as “no reason recorded.” A listed skill or an opened file alone does not establish a motive. In directed and no-skill conditions, discovery is inapplicable.
+
+For one decision question, budget four turns per discovery session and two per decision-only session, including the original answer. Budget each additional diagnostic as another paid turn. Store prompts, replies and statuses by diagnostic purpose. Verify session identity at each turn. If continuity fails, retain completed stages and record the failed or unstarted stages.
+Keep first-answer eligibility separate from diagnostic completion; declare any complete-session inclusion rule before collection and identify excluded scorable answers. Build the blind packet exclusively from first-turn evidence, masking provider and condition identifiers even in embedded paths. Seal first-answer scores before reviewing diagnostics.
+Judge the original answer as a whole against its inputs, intended reader and requested deliverable. A later disclosure or self-criticism is diagnostic evidence only. Check the account against the ordered transcript and artifact state. Record any new checks or corrections as follow-up behavior.
+Use corroborated examples to refine rationalizations and red flags. A retrospective account alone cannot establish what caused the original choice.
+
+Optional inference, weakest-detail, repair and selected-passage probes need their own frozen wording, order and scope. Use supported passages as well as known misses when checking a probe: self-criticism can invent a stronger claim than the original answer. Record useful detections, missed errors, false criticisms and any new unsupported claims in the diagnostic itself. These are review aids, not automatic scoring or rewriting instructions.
+
+Keep diagnostic findings in a separate review record linked by subject/session ID to the first-answer scores. Record prompt/version and turn order, what the reply added, the original evidence supporting or contradicting it, its whole-answer consequence and the reviewer’s disposition. Mark unreviewed diagnostics as retained but not semantically assessed. Do not infer motives from retrospective explanations alone.
+
+The [runner guide](../runner/README.md#run) identifies which implementation supports these requirements; a documented method is not evidence that the maintained CLI implements it.
 
 ## CW testing model
 
@@ -338,6 +356,7 @@ Use a fresh evaluator from a different model family than the active assessor to 
 Include all repetitions and comparison conditions, including no-guidance controls where available; select the scope before seeing evaluator judgments.
 Group reviews by coherent scenario/provider or an explicitly declared bounded set; preserve runtime strata and keep invocation evidence separate from artifact quality.
 The reviewer must establish its own judgments before reading existing scores or conclusions.
+Name the required evidence paths explicitly and verify trace-read receipts; a supplied source list is an index, not proof that the reviewer inspected the evidence.
 Provide prior assessments only for a subsequent comparison, record their actual read timing, and disclose visible condition labels or other exposure rather than claiming blinding.
 Use verified read-only execution, copied evidence, fixed prompts and bounded evaluator allocations; retain input identities, raw output, actual model/CLI, requested effort, limitations and every failed attempt.
 An evaluator's family may match a subject's family; that is a second-model assessment relative to the active assessor, not independent cross-family validation of that subject.
@@ -345,7 +364,6 @@ Compare correctness, reader effectiveness and readability with concrete source/o
 Preserve the active assessment, evaluator judgment and unresolved disagreement separately.
 Do not automatically replace scores, decide by model vote, or amend criteria to force agreement; an adopted correction requires explicit rationale and consistent reassessment of affected outputs.
 The owner resolves consequential intended-behavior conflicts and adoption, with the competing evidence presented together.
-
 
 Output: a measured baseline with inspectable assessments and appropriately bounded conclusions.
 Exit condition: the owner can see what works, what fails, what remains uncertain and what evidence could justify rewriting.

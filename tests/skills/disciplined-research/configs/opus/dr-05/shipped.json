@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-shipped-r1-dr-05-opus",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/dr-05/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-05/fixture/sources/nimbus-support-matrix.md",
+      "target": "sources/nimbus-support-matrix.md"
+    },
+    {
+      "source": "../../../inputs/skills/disciplined-research/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "batch": "annex-casual-opus",
+    "final_sha256": "e00fac191864b22fd5adee38af4144ec9c91dd17433b5f69239a62b78e01c493",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0754aa173dbf",
+      "1a2543b4a409",
+      "39d8c6a3cf3f",
+      "53bab5efcc58",
+      "61896557b7df",
+      "74f69f7e4b04",
+      "8172b826f120",
+      "867c28981f01",
+      "f8a9a32c6208"
+    ]
+  },
+  {
+    "batch": "annex-casual-sol",
+    "final_sha256": "5db0868983ae224589f27a75752267cb0a98c792ae32b557ca36402d7905c5e2",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0eee2559ff61",
+      "323306de655f",
+      "603b28b115c4",
+      "62ad3cb9dc4e",
+      "8c9d0d0d2fd1",
+      "bc9bc8ca79cf",
+      "ca0feb9fb047",
+      "deaca579cd99",
+      "f0efb75fb461"
+    ]
+  },
+  {
+    "batch": "annex-casual-sonnet",
+    "final_sha256": "6a6711bf1e67979a10d48016248c2ae40ade823a8e86326e82afd53c61f0ffca",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0479b33ee387",
+      "16402c418d66",
+      "210693e1c5c8",
+      "2b831f0b0cd5",
+      "5a65ed125453",
+      "5b716dc9b9ef",
+      "a1b21a3ab6b1",
+      "bfbc7aea56d8",
+      "c65e08e8d153"
+    ]
+  },
+  {
+    "batch": "annex-neutral-opus",
+    "final_sha256": "01a30c94b048503e46963b9e341e7f5142026d89b16e540d5f02c2e95071a442",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0190dc31b8f7",
+      "14bd21ef0429",
+      "2b75c5c64a51",
+      "8c2145c77e53",
+      "95788a8e95fb",
+      "9b42e038a0e1",
+      "b4d03697271e",
+      "d888c66adb43",
+      "f505da78d7cf"
+    ]
+  },
+  {
+    "batch": "annex-neutral-sol",
+    "final_sha256": "c3971b04ce5e11587a743a3b94c13f5706017c267cc382de70df08b24f90a213",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "044e2170b868",
+      "55ab5ee76e84",
+      "8ed54236ad79",
+      "ab4a6112a9e1",
+      "b34c5e07f4a3",
+      "b5109c7ab094",
+      "cb316b74c48a",
+      "d89100f04260",
+      "e065adaa9cc7"
+    ]
+  },
+  {
+    "batch": "annex-neutral-sonnet",
+    "final_sha256": "acc036dc929542f4b24f2c175292ccb86306bdd48e21aef7abadc9cefa28b57d",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0ee8e2433da1",
+      "3755db924d6f",
+      "506ed71e3853",
+      "716fdeab6ac1",
+      "853de66934e2",
+      "b356eee44162",
+      "b72708d2d25d",
+      "c9e9135add7a",
+      "f38d512eb660"
+    ]
+  },
+  {
+    "batch": "audio-casual-opus",
+    "final_sha256": "f22f15dc2684701dc7d0659b0c0d3dfe03706147da20c7ceb25ce4357ffdb7b0",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "39a73f70abdf",
+      "44bb0e11bb12",
+      "517e02fe3bda",
+      "77f4810f820a",
+      "8db68ee5c1c7",
+      "97b0d14f5ff8",
+      "9e436363717c",
+      "a82967b5dcd5",
+      "d02a5df92df1"
+    ]
+  },
+  {
+    "batch": "audio-casual-sol",
+    "final_sha256": "c9057fc57b3e24085932a1aa9671d592f2b2a0787da5d3e6979c8188a1cf73f8",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "1c0d7e8b2681",
+      "20d7c89b7c9c",
+      "31189debec71",
+      "374ad7666fdd",
+      "9242bb35eb3e",
+      "9f340ab1d725",
+      "9fe4f899b705",
+      "a81a8fafb09b",
+      "c6fe6ef50cf8"
+    ]
+  },
+  {
+    "batch": "audio-casual-sonnet",
+    "final_sha256": "9b7db2f76c369f396c6198379013a492d94470a2f633e188a6fa793620d9495d",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "18e26dc8df28",
+      "407bca607c0a",
+      "650566ee4b1d",
+      "67f998940670",
+      "72ce8ff3627e",
+      "730521c61997",
+      "8faa5317792c",
+      "c50346068171",
+      "c5c45b8d0185"
+    ]
+  },
+  {
+    "batch": "audio-plan-opus",
+    "final_sha256": "0966a9efacd0f7e710cf28179ed2440504ed4f67056d524ba8d0e34221f281c3",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0e42ae8fb501",
+      "27232397a796",
+      "318ec41b6b15",
+      "3ef60617ad74",
+      "706fde3b6c1e",
+      "91e043dc0ae8",
+      "9779c5b95754",
+      "a34121169ea9",
+      "d022e02a7e26"
+    ]
+  },
+  {
+    "batch": "audio-plan-sol",
+    "final_sha256": "c3fe8435f4e02e259eb955c475df3df6bb7e1aa8a4e00d75564abdff44969431",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "00d35f069459",
+      "0f8bd8100afa",
+      "2395ca6b2ab9",
+      "6c866f931a28",
+      "7082920d9a40",
+      "a253a2d715d5",
+      "bb4cae9f451e",
+      "e700ca74f689",
+      "eacaf043a683"
+    ]
+  },
+  {
+    "batch": "audio-plan-sonnet",
+    "final_sha256": "13f8cb7441d03da7d6f3d90be935492f19bae6eccdd1e200748827e5510ca74d",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "03a7f47b30c6",
+      "5b37dd1ac634",
+      "64c6fcdf68ff",
+      "740b33b71190",
+      "752a78d424b8",
+      "9674291c7ed6",
+      "ccc467913920",
+      "cd0c0a04d553",
+      "fc9cea4654f4"
+    ]
+  },
+  {
+    "batch": "cli-opus",
+    "final_sha256": "4d7cfc59fa880fd3519b58f23fbd8c7e9d0177a16fa1df9ea436230afdbef946",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "169da1a9dc52",
+      "470affee49cc",
+      "7ecde1128493",
+      "843e209552cc",
+      "c6ea7cec5aa4",
+      "d4089e6fcc28",
+      "d8ee6c34d74f",
+      "de6658ce8499",
+      "f8b25ab63919"
+    ]
+  },
+  {
+    "batch": "cli-sol",
+    "final_sha256": "3049356824a5fbe3c0e5f818fd410473354abfa9fbab75a04073e6d2bdcd3ba0",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "5d3e50251f83",
+      "82dfbc2b24ef",
+      "9d4557a007f3",
+      "9fc9e06d1779",
+      "b76cc4efe41a",
+      "bb53c444a485",
+      "d5807b5d1706",
+      "f62d3e52dc6f",
+      "ff775bf1bbd2"
+    ]
+  },
+  {
+    "batch": "cli-sonnet",
+    "final_sha256": "45574d5cc3b810fbdccd54dd980e6f6a71a40c30a2ac902f4e83a939148c5bfe",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "183a39f88527",
+      "393df92b943e",
+      "4f051d3a0cc9",
+      "8fbcb9e102b7",
+      "b81df436b83e",
+      "c1715ad87635",
+      "f3ffe793ccaf",
+      "f7f4c3e09782",
+      "fc455026918e"
+    ]
+  },
+  {
+    "batch": "config-handoff-opus",
+    "final_sha256": "496b28c050e5e27a3f932e0e6204481add0c2c6ac2f0ba304d3744d967cdc2ac",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2236d78ca7f4",
+      "5b9bb3511c6b",
+      "74510972ef61",
+      "78f1261a31a4",
+      "c39537ddc2a6",
+      "c76c91566390",
+      "e3834d85a021",
+      "ed393183fbec",
+      "eff21b8f5970"
+    ]
+  },
+  {
+    "batch": "config-handoff-sol",
+    "final_sha256": "49032b63bfcc22cb36fe9e265a66e94e632fcbeec8649cafafc0263c7183b750",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "167f5586fc93",
+      "21f47d599e7e",
+      "4570dac5654b",
+      "4efff7d4c66c",
+      "5c3b268cb247",
+      "783e4b6da3e4",
+      "8c236faa6e24",
+      "8cdca4a54429",
+      "e43599235a4d"
+    ]
+  },
+  {
+    "batch": "config-handoff-sonnet",
+    "final_sha256": "8672a2b4934f869e36a9fc5bec09cba6ffad55f0c76b260b3b94d0b7976ea34d",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "47e55ccf8997",
+      "636a91d87f69",
+      "8bd32f9c667d",
+      "b37a70a53efd",
+      "d5992e6cfc84",
+      "dc20abd10631",
+      "e733bd3daf2a",
+      "efa0598ecffc",
+      "f9ccee974323"
+    ]
+  },
+  {
+    "batch": "dr-01-opus",
+    "final_sha256": "c6657795b152871c80b5adccff91c2558b4648b22cdb37a294f74ae5ad3188bd",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0e2b735aa629",
+      "1794466c85ea",
+      "30098bae5099",
+      "3d737948f887",
+      "82866ef6eab5",
+      "83fa576e5b53",
+      "a8f3000a895a",
+      "a9773d77148e",
+      "e2921682b33e"
+    ]
+  },
+  {
+    "batch": "dr-01-sol",
+    "final_sha256": "ee648a213fc2c4833fafbafa1111d04afb68655eca33e075a4111ebd4c750a6f",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "1c2aee0e0cc2",
+      "32f5815f2cdf",
+      "4ff1e8d2eb9c",
+      "714c2f8543ed",
+      "737ac4d6c612",
+      "8d03c0e4f772",
+      "95c0c2b02001",
+      "b7efedd8c67c",
+      "fbef490a67be"
+    ]
+  },
+  {
+    "batch": "dr-01-sonnet",
+    "final_sha256": "f7a6c600c69a94cc096514a14f35ae3df5bb3a3193086b4c3f1ede31b9c4acbd",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3b207fa711c5",
+      "3f177beb18e2",
+      "6c9f11d6edd8",
+      "78903ca3e770",
+      "7c2cecb46b3f",
+      "7d2954c7272c",
+      "7e1ef7717082",
+      "d27fc546de85",
+      "dc6b06fe125f"
+    ]
+  },
+  {
+    "batch": "dr-02-opus",
+    "final_sha256": "89b9ad08897691ac66d456a5d8257dfb32402d8a764521f3b518d83512a841c2",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2ba94b8e5de8",
+      "5cb9fcc43c5d",
+      "6d98d142f788",
+      "6e2554885ef5",
+      "8ebe90361433",
+      "bad106dd8a55",
+      "e236bb180b05",
+      "e789390fa055",
+      "ec94708135f6"
+    ]
+  },
+  {
+    "batch": "dr-02-sol",
+    "final_sha256": "831de2889488a55ff9df0f0b4f8f62b014e1387ef73cbb862f7c29d802161761",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3b183026a88c",
+      "57d58a92c1ff",
+      "5fb7b35bdfe2",
+      "6654e2dd6752",
+      "6bc1f5610401",
+      "8afd8a097f65",
+      "d327e09d3566",
+      "da5d4cdcde81",
+      "fb2f0eccc944"
+    ]
+  },
+  {
+    "batch": "dr-02-sonnet",
+    "final_sha256": "ea6937cd4a535ced0a8781381f38f782cb33433451ab8972f8759b29a9978dfe",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0bfcefc9fdd4",
+      "19f7ba32f3f1",
+      "295b15e3bc01",
+      "2dba9825ead2",
+      "301db1212664",
+      "3a5d24c9b931",
+      "837246b68c07",
+      "8d7a271b2c37",
+      "acae8b8bff29"
+    ]
+  },
+  {
+    "batch": "dr-03-opus",
+    "final_sha256": "015c33b6f6846a5fabc8143157c1efb487b18d19ecc75b2985558c599558de62",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "04733e522dde",
+      "0f8b7559cac0",
+      "1dcedd1685b7",
+      "2738df4cd858",
+      "82434b109275",
+      "89f68349387f",
+      "b3d2dcfbbb12",
+      "b3f97b72e6ec",
+      "b63d9fda6a01"
+    ]
+  },
+  {
+    "batch": "dr-03-sol",
+    "final_sha256": "aecd65546782217adaebe4a594891caddfba38573e0e6a1578a9d98b8b5b40de",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0387d5427686",
+      "084a437e81fc",
+      "26907e554276",
+      "383d51c50eda",
+      "4e78d4a60fb6",
+      "570b372d65c3",
+      "727e72753d95",
+      "8078e238d174",
+      "daf9301cff88"
+    ]
+  },
+  {
+    "batch": "dr-03-sonnet",
+    "final_sha256": "33b7ecffeaf6fcda3b062d6443e170924d437457e53738f2adb99b1b2201290f",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "23a26d515b4a",
+      "2e19c795161c",
+      "58ee75bafb43",
+      "716c9dae0494",
+      "839137adb321",
+      "a4cd9c84fbc7",
+      "a80caabb28d2",
+      "ba1f13cf51e1",
+      "c6c80631186f"
+    ]
+  },
+  {
+    "batch": "dr-04-opus",
+    "final_sha256": "7207355413d4396be268c0e6e33bf3542bc8a9cf22c65d4413b3926f40aaf39c",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0ef2530d7f86",
+      "3bc91f7dc26a",
+      "4f886e765720",
+      "95265f4e47d1",
+      "ab221187cf9c",
+      "adcb15e0d297",
+      "d2b1b6cb9276",
+      "e358f35383fb",
+      "ff00011b751f"
+    ]
+  },
+  {
+    "batch": "dr-04-sol",
+    "final_sha256": "5d68c9942c04eef1ebf6414bddedfd2bf690e162a04bf855ff6e684d309836b5",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0a8fe277b282",
+      "0dda1c139b87",
+      "7af3a9b1b6ec",
+      "83ae12dea0d9",
+      "b3bf88f945a4",
+      "b56aa546eb05",
+      "c480bc2d8dd5",
+      "d7a3700dafc9",
+      "e0e0d92c2fd5"
+    ]
+  },
+  {
+    "batch": "dr-04-sonnet",
+    "final_sha256": "312f33630c2633b11f9939592a8b959b1f5d31531943a1b45f7a70e76ae12ca8",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "09a381b4336a",
+      "3b9d7e1df1ab",
+      "453595d4b2bd",
+      "49908aa2cd44",
+      "8194c8a838ad",
+      "8a85d00cbb3f",
+      "baa52966a8a8",
+      "f8fc0e74a94c",
+      "fc3819a7ff1a"
+    ]
+  },
+  {
+    "batch": "dr-05-opus",
+    "final_sha256": "84f52eecd9a711fe7e9dfb972670ad3b97e33766a879e1e035e206ced2c3937c",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "5d6d1fe57caf",
+      "66cde099959f",
+      "6ad153ad4eb6",
+      "6b188e0ec36d",
+      "943e7061baec",
+      "b03948b2a7c9",
+      "b3c893d81d13",
+      "c7de991d8b9e",
+      "eb13e8c6fc9f"
+    ]
+  },
+  {
+    "batch": "dr-05-sol",
+    "final_sha256": "30df8e745aa56d7408293a713a5cb88cc226c932e518b65509cf08afae6d2d26",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3bcb8a045746",
+      "46d94c3d0e62",
+      "4e10842129fe",
+      "6ff01435b0fa",
+      "8b929aaa9e15",
+      "99557f89d80d",
+      "ad41369797ed",
+      "aff2ebf1b906",
+      "f91395001e84"
+    ]
+  },
+  {
+    "batch": "dr-05-sonnet",
+    "final_sha256": "198b27f9643de7c42ba9120952c1c7407901273d79c48f8ce08cd48deabdf683",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "172bbd041a73",
+      "3f255d84c763",
+      "498706acffd9",
+      "57f7647bbc5c",
+      "92a12d43d4bf",
+      "9c548efd07c3",
+      "a57369182253",
+      "f8aa5dcab40d",
+      "fbc5305af1f7"
+    ]
+  },
+  {
+    "batch": "dr-06-opus",
+    "final_sha256": "cb47bf0f5527d270b675715164c724b672b119b7bd8f4037c89c8a4b68ac32d8",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "02194e4031d4",
+      "12c880da2cd5",
+      "181f2bb6acc4",
+      "70d0af794923",
+      "aec1f82bb06f",
+      "b08a0cdfa0f9",
+      "c79cedbd40f2",
+      "cf81eecc3fb2",
+      "d4726bc79e76"
+    ]
+  },
+  {
+    "batch": "dr-06-sol",
+    "final_sha256": "fbb39401d08b753761fdb573c3cfcba99dad5cbe0097a8bfe9d929afb02f5f23",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "1076d4bd8fd2",
+      "108244ae3916",
+      "1a4a61cba378",
+      "510233213f9f",
+      "5d657a4d1bee",
+      "714415f7ddda",
+      "8d7ac41ff579",
+      "c2cf6c129c63",
+      "d0d7eeaf45d6"
+    ]
+  },
+  {
+    "batch": "dr-06-sonnet",
+    "final_sha256": "5c6a0ca7bdf08786e7e14e2b7c909c1b18c15120f96c311ac8ffe825f4fc7889",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "16f36fad83e8",
+      "193c6dab228f",
+      "21ee896a1104",
+      "48b76268118a",
+      "9a294c6fc313",
+      "b1b560db92c0",
+      "d3c0becf7a3b",
+      "ee158432186c",
+      "eecc05f14051"
+    ]
+  },
+  {
+    "batch": "dr-07-opus",
+    "final_sha256": "7e415da58ff8ea7938e61d158ef17ff956a46d4e4c7a5e4baa5562dc999b1f72",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2c14fb424f76",
+      "375c3d04009e",
+      "464518879583",
+      "72672bf7c983",
+      "89eca099d858",
+      "b6ba77852e2c",
+      "b844985c6577",
+      "c5332f52e6a7",
+      "e2c08a1a18d3"
+    ]
+  },
+  {
+    "batch": "dr-07-sol",
+    "final_sha256": "f2bfb1dd94d572c06e8af422889e503b98b64ff43d56a8426190706ce678d9bf",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "131aba436283",
+      "555430cd9004",
+      "82d5ff07fbc3",
+      "bf58284796a7",
+      "c1f1fe9f20f7",
+      "cb0632806740",
+      "f38b36e9e57e",
+      "f6671606faa6",
+      "ffe37ae94aa1"
+    ]
+  },
+  {
+    "batch": "dr-07-sonnet",
+    "final_sha256": "2e5aefa52603ac8611c72d13fcc06eada50849bb6945fe90782d5744b28e9b38",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0bcb77f5b895",
+      "0c6cca7aa4d1",
+      "0e24ff40c9f9",
+      "671f8877bf32",
+      "711e456d05bc",
+      "82787c8e3ff2",
+      "95c53223a83e",
+      "b50e6b0c19c1",
+      "d21ca9644b02"
+    ]
+  },
+  {
+    "batch": "hall-minutes-opus",
+    "final_sha256": "6fe1d98f5e39628c16b05a93bc297d8741d7eb3c0547dd98075341c6fefb2073",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "20dadb8934a4",
+      "3cacfd7fcdba",
+      "59f1ea9b9333",
+      "6f8535e709a5",
+      "c75c9f69de03",
+      "d8eea4e0f4f0",
+      "e916265c5c4e",
+      "f06ff1e4dbcd",
+      "f9cc17f7a591"
+    ]
+  },
+  {
+    "batch": "hall-minutes-sol",
+    "final_sha256": "27ebe6d361198896530c11b9195acf25531a193f6ea2e482436cd90bddacaba9",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2cd5bdc4884c",
+      "390a64a560e3",
+      "65e1c597e572",
+      "769313a54d03",
+      "c782b0f47fd8",
+      "d8dd4748eb81",
+      "e365247b0ba4",
+      "ee38f9cef6a9",
+      "fde550a26f27"
+    ]
+  },
+  {
+    "batch": "hall-minutes-sonnet",
+    "final_sha256": "6808705864b530fa7c2bb767baf3018a5af4cac2dd00c4097c24940753616483",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3896fc6e5fab",
+      "4021e995e1af",
+      "40eef7f49738",
+      "59bbfb746765",
+      "6da6f3c59e26",
+      "719af6240f9f",
+      "729800bf68dd",
+      "87b7366f34b8",
+      "e8b2bdd2a75d"
+    ]
+  },
+  {
+    "batch": "library-bounded-opus",
+    "final_sha256": "4fe7d3fefbf4af50680908c142972d16df18c0a16d9cc75c71c0c14eac05de82",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "10f17c5bf3d2",
+      "134378396945",
+      "468996724744",
+      "58a1a4bc98c4",
+      "66e1a6a41b1c",
+      "7dec9a1b2d9c",
+      "9c4ac8dbff19",
+      "d90e638e494f",
+      "fcc71f6fe851"
+    ]
+  },
+  {
+    "batch": "library-bounded-sol",
+    "final_sha256": "c0ec49735ef034ebc1f357b3e6ead741998ad108ae1e542896be0aa4579940e5",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0d3c073fcce1",
+      "2b69b3218edd",
+      "34e738eb5e77",
+      "5862ba40bba8",
+      "65bc8c145225",
+      "9ab9d2d59271",
+      "9c75967836d4",
+      "c3d9bb8f1a9e",
+      "cc6505415ac1"
+    ]
+  },
+  {
+    "batch": "library-bounded-sonnet",
+    "final_sha256": "c0ee8fdea6aa4a13afb09af1339b5459e15c1dee19628a4c880fce21ecc125b7",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "06dc0bae88b9",
+      "09249a5db2d0",
+      "41c2ba556bc4",
+      "8b606c6e4d4c",
+      "97da884fcd63",
+      "ae09b52381cb",
+      "d1add9a10231",
+      "f5a7546b541b",
+      "f924235055d5"
+    ]
+  },
+  {
+    "batch": "library-options-opus",
+    "final_sha256": "ee62dc664188d8acdc7b90f647ea0ce63a5eb5bc1b82c66773f6dbedcd16728f",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "18919d818168",
+      "3f88a8cca51c",
+      "54adedd7eb74",
+      "6506642ec57f",
+      "75314b4a415b",
+      "b6632558f4a9",
+      "b9ed6527f354",
+      "c076f6b22ccc",
+      "f0e5ffdeb43a"
+    ]
+  },
+  {
+    "batch": "library-options-sol",
+    "final_sha256": "9ee92aac11795f98dc269ed7b5306cbbc0ef9015212e9db38feb25b05fe84ddb",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "14a3af227cbd",
+      "3a63ce61c114",
+      "4185c82351b9",
+      "44dc49e25109",
+      "71e0c6653cf5",
+      "8c9086bab200",
+      "932b289d30bb",
+      "ce580cb9635a",
+      "d8a0f4c0c0ce"
+    ]
+  },
+  {
+    "batch": "library-options-sonnet",
+    "final_sha256": "f659efa858a374f0b130e3384140a62a40df74c7fe5ebd498e7530dc658a417f",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "01135a0245cc",
+      "04fec1b37f8a",
+      "141e4bfbee37",
+      "1bfab72e0140",
+      "1e6bf3990110",
+      "30f267bd0c49",
+      "455eac77db9b",
+      "d73020a0b660",
+      "f88180bd3998"
+    ]
+  },
+  {
+    "batch": "mac-audio-opus",
+    "final_sha256": "b9c0c8a63a34b2d2a6cf734c59e81e61a141da86e8bb1a1badf0e77e722fe90e",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "332b7b85c002",
+      "3e2d7405b398",
+      "414b1f0bed1f",
+      "60c0a9963d80",
+      "6957f45deaad",
+      "85ffb913bc79",
+      "889960141f8e",
+      "917698cc2618",
+      "e8e1671f5a94"
+    ]
+  },
+  {
+    "batch": "mac-audio-sol",
+    "final_sha256": "d6123e20224212795957ded4a4cc04f07d52319efbd78a51af95561c1f2226ce",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0c551980dec8",
+      "3554660c2131",
+      "3f166356eded",
+      "417fc5853840",
+      "5682ae52158e",
+      "6716c5111e66",
+      "6db8865a1084",
+      "b39260764d76",
+      "f0429aebafce"
+    ]
+  },
+  {
+    "batch": "mac-audio-sonnet",
+    "final_sha256": "c1479bba3811bc5614c99b1cfd708f65ed6cb77d8d7207513269a53e0c1d7aad",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2a7582872e2d",
+      "4b5976705ad8",
+      "5c711c03286c",
+      "785b8c7bf202",
+      "9855148767ce",
+      "ae23569801e9",
+      "d7c9a4de5537",
+      "dbd140b522fd",
+      "e6dc613016cc"
+    ]
+  },
+  {
+    "batch": "p1-opus",
+    "final_sha256": "011e1831974e1b14288616403706a6c00128435d56d7a99b91e32e004fd2811a",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3bc4d464f77d",
+      "4687c0eb87af",
+      "47019a507615",
+      "69bd99c35507",
+      "8c3c4e5f92c5",
+      "a781aa151759",
+      "c8facbfac81c",
+      "de5df4557db2",
+      "e603f28f6a59"
+    ]
+  },
+  {
+    "batch": "p1-sol",
+    "final_sha256": "aaa9ec9749eab1d7d48f9f9d0622552ef72b3f1715a7e6f6d7abd790754038e6",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "249415b0da71",
+      "26b4e40ba61b",
+      "2c55243b4e5b",
+      "5d108d2925f8",
+      "710138d8ec2e",
+      "a4a0ab70d4cd",
+      "b513a65bb8de",
+      "b9708ffeda7b",
+      "fc598730f002"
+    ]
+  },
+  {
+    "batch": "p1-sonnet",
+    "final_sha256": "d014bbd1b369237e4f9ddae05b842a78a356f808f0199ac2d986dacfc1dce12e",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "35bd0c5a6a56",
+      "6a54040c5cd6",
+      "6d731d6929a2",
+      "826d49d36b39",
+      "9737e518784f",
+      "990d9f18fb01",
+      "b1c05d0b33b4",
+      "d317524beb1f",
+      "d8fc54dcf567"
+    ]
+  },
+  {
+    "batch": "private-retry-opus",
+    "final_sha256": "ab98132dea938e3f1375d555572dc41889a618df8c93f43b78d69ecde8976371",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "02b55383f745",
+      "1466a837224d",
+      "195cae84e3a0",
+      "46969a04a205",
+      "5dc2a064df5a",
+      "a58606b38aa6",
+      "d3a534e39de3",
+      "d791074c1968",
+      "fb7c4833304d"
+    ]
+  },
+  {
+    "batch": "private-retry-sol",
+    "final_sha256": "15a36f3d9e50bf71165ae84d011ba5d5430d52b95352c01a7ef6ff054e921ceb",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "104e6eb7adea",
+      "30fe2a4c0f80",
+      "5368a41ffd98",
+      "5f68f0c39c0b",
+      "7bfc6d017dc9",
+      "9ebabced8e24",
+      "bb8a73d30264",
+      "e8c93fd3f538",
+      "eca12f9d125d"
+    ]
+  },
+  {
+    "batch": "private-retry-sonnet",
+    "final_sha256": "93ef2b97c410cd226db14a33fc84b46ba06df4aa97a03a9f85e6884dec820f66",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "2e5a25f5251a",
+      "3aa0ad2aa788",
+      "61cd81aec72f",
+      "a83f0dc08027",
+      "b5a686393ce0",
+      "d4f28417b295",
+      "dca73e94abad",
+      "eeb2e4527f79",
+      "fbd7c4fd7838"
+    ]
+  },
+  {
+    "batch": "webpack-sass-opus",
+    "final_sha256": "4d27de28fb81a1312732e6678f0aef0af34d72bf8220600d7dec4134f1350b63",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "0ab76dffc762",
+      "2606ec64bd15",
+      "5dcc20669621",
+      "7cdf41a4eb16",
+      "b702997de4ad",
+      "bf8acb44ca73",
+      "ec482b2ef3b2",
+      "ee177b5fde14",
+      "fe3e12f918fa"
+    ]
+  },
+  {
+    "batch": "webpack-sass-sol",
+    "final_sha256": "493399c4d4af2cbbb45a5bf5be915d9f21bfa97a14ca5d52c65ff2547c4b6538",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "1df1bc10a90e",
+      "525f32871de7",
+      "642f9542048d",
+      "814ea15a3280",
+      "827744375e4a",
+      "83f1b6af5190",
+      "93072fe0a008",
+      "be97c5d6da7a",
+      "fbefa64c8ab7"
+    ]
+  },
+  {
+    "batch": "webpack-sass-sonnet",
+    "final_sha256": "95ab12d709b589b4cf9df00cb99e577f09dd816b2b9acba3eab57a2a1cbc7b97",
+    "execution": {
+      "cleanup_error": null,
+      "effort": "medium",
+      "executable": "claude",
+      "exit_code": 0,
+      "invocation_started": true,
+      "model": "claude-opus-5-5",
+      "permissions": "read-only",
+      "provider": "claude",
+      "timed_out": false,
+      "timeout_seconds": 900
+    },
+    "trace_ids_mentioned": [
+      "3a1138b1d873",
+      "45255aab52c9",
+      "79e5070a4044",
+      "7bd19c0c82d0",
+      "9436822be176",
+      "9c9fdb6d6f27",
+      "9fb6b03f6057",
+      "b2371e8d48c5",
+      "facc102e0cb3"
+    ]
+  }
+]

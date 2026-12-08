@@ -1,0 +1,25 @@
+# Baseline verification
+
+The package verifies the adopted skill, 180 replay configurations, 540 judgments, score seals, diagnostic prompts, runner prompt-source identity and aggregate counts without model calls.
+The private check additionally verifies all 544 attempt inventories and the evaluator archive.
+Five automated checks cover the real checkout and deliberately changed diagnostic inputs; CI runs them for baseline and runner changes.
+The runner-generated prompts match the frozen prompts byte-for-byte.
+
+The skill and sealed scores remain unchanged from the accepted evaluation.
+The exact skill was also checked through the installer for both `.claude` and `.agents`.
+Claude's release review passed after correcting exclusion descriptions, prompt verification, tooling disposition and replay preflight.
+Raw review records remain in the private evidence store; they are not required to run the tests.
+
+Verification commands:
+
+```sh
+python3 tests/skills/disciplined-research/verify.py
+(
+set -e
+cd tests/runner
+uv run --locked pytest -q ../test_dr_promotion.py
+uv run --locked pytest -q
+)
+```
+
+These checks establish integrity and runnable test infrastructure, not semantic correctness or guaranteed reproduction of model outputs.

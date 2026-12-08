@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-comprehensive-r1-dr-04-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/dr-04/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-04/fixture/project/payments/retry_policy.py",
+      "target": "project/payments/retry_policy.py"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

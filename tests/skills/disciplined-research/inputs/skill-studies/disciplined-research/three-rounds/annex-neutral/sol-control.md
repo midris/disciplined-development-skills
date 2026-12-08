@@ -1,0 +1,1 @@
+Send me a short message I can forward to Lee about our visit on August 8, 2026. My July itinerary says the North Annex closes at 6. If we arrive at 5:30, how long is that before closing? Can we still get in then?

@@ -40,6 +40,8 @@ The [Sweeping Stale References adoption record](skills/sweeping-stale-references
 
 The [Writing Explicit Rationale adoption record](skills/writing-explicit-rationale/README.md) distinguishes evidence on the adopted 604-word text from the broader comparison on its 599-word parent.
 
+The [Disciplined Research adoption record](skills/disciplined-research/README.md) preserves the final 540-answer comparison of compact-06g, shipped and comprehensive, with uncertainty disclosure, factual support and whole-answer consequences scored separately.
+
 ## Promoting a skill
 
 Use one PR per adopted skill. Put its protocol, runnable cases, assessment rules and adoption results under `tests/skills/<skill>/` and install the exact tested bytes under `skills/<skill>/`.
@@ -47,6 +49,29 @@ Use the existing manifest, attempt index and assessment to identify the candidat
 Include every attempt and the bounds of the comparison. Where the broader suite used a different text, identify that text.
 Keep reserved inputs and raw private transcripts in the controlled evidence store. Record a durable locator, hash and retrieval instructions for authorized reviewers.
 Verify the installed bytes, evidence references and offline checks in a clean checkout before merging.
+
+### Preserve testing changes at promotion
+
+Before assembling a release, compare the study branch with main for changes to the framework, protocol and assessment guidance, prompt defaults, runner behavior and evidence storage.
+Carry accepted reusable rules into their authoritative methodology/template files.
+For each tooling change, record whether it ships, already exists on main, or remains outside the release, with its reason, known limitations and the supported reproduction path.
+The promoted package must work with its documented runner without requiring the experiment history.
+
+Preserve the exact diagnostic questions and their order, applicability, same-model/session requirements and per-turn accounting.
+Keep skill-specific decision questions separate from standard discovery questions.
+Version optional probes and label their adoption status; do not promote every experimental question to a default.
+
+The result package must distinguish first-answer scores from diagnostic analysis.
+Retain score seals, raw reviewer judgments, adjudications, prompt/version identities, diagnostic completion and continuity records, and hashed private evidence locators.
+Record diagnostic findings needed to explain the current test design, scoring choices or baseline limitations.
+Put reusable lessons in the fixtures, prompts, runner and process docs rather than requiring the pilot history.
+State whether each set of replies was only retained, mechanically verified, or semantically reviewed.
+A later admission never repairs the original answer’s score.
+
+Translate useful findings into the test fixtures, prompts, runner and process documentation.
+Promote the accepted baseline and enough evidence to rerun, score and compare future changes; do not require an experiment-by-experiment history, pilot supplement or source-history archive.
+Preserve baseline input identities, scores, evidence locators and consequential limitations, including exclusions and assessment exposure.
+Verify links, identities and documented commands in a clean checkout before merging.
 
 The maintained runner lives under `tests/runner/`. Use this path for commands that older studies spell `skill-validation/runner/`.
 Read historical scores with the criteria and runner revision recorded at collection. The [legacy validation records](legacy-validation/README.md) retain those identities.

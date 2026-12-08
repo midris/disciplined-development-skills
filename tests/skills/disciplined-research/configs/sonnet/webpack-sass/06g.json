@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-webpack-sass-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/webpack-sass/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/live-follow-up/cases/webpack-sass/project.md",
+      "target": "project.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "read-only",
+    "research_tools": "public-web-with-skill"
+  }
+}

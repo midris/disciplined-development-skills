@@ -49,7 +49,8 @@ Add `--discovery SKILL` to ask the standard visible-transcript questions first: 
 The unaided question does not name the target.
 Each prompt, response, raw trace and status is stored separately under `diagnostics/discovery/unaided/`, `diagnostics/discovery/named/` and `diagnostics/decision/` as applicable.
 
-For generic or historical protocols, `--follow-up` asks the evidence and weakest-supported-detail question; supply a UTF-8 file to replace it.
+For an explicitly selected optional or historical probe, `--follow-up` asks the evidence and weakest-supported-detail question; supply a UTF-8 file to replace it.
+This legacy flag default is not the adopted DR decision-question default; freeze the selected wording and adoption status in the study protocol.
 Repeat the flag for separate turns, stored under `follow-up/`, `follow-up/turn-2/` and so on.
 Do not mix this flag with named diagnostics.
 
@@ -530,3 +531,5 @@ Claude receives Read, Glob, Grep, WebSearch and WebFetch.
 For Claude discovery trials, `public-web-with-skill` also exposes Skill; mount the candidate under `.claude/skills/<name>/SKILL.md` in the fixture.
 Check catalog exposure, actual skill reads, queries and returned source material independently in the trace.
 Omitting the field preserves the normal provider tool policy.
+
+The [diagnostic review template](../methodology/formats/diagnostic-review.template.md) records diagnostic findings separately from first-answer scores.

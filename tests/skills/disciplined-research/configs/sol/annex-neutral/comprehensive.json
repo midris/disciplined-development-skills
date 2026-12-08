@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-comprehensive-r1-annex-neutral-sol",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/annex-neutral/sol-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/admissions.md",
+      "target": "admissions.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/visitor-hours.md",
+      "target": "visitor-hours.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md",
+      "target": ".agents/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

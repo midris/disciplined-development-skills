@@ -9,8 +9,8 @@ Keep failed diagnostic captures and recovery locations visible without invalidat
 - [x] Port features and add regressions for accounting, stream boundaries, and diagnostic capture failure.
 - [x] Resolve regressions; verify both provider paths with offline process tests and run repository checks.
 - [x] Complete independent read-only review and resolve findings.
-- [ ] Merge through a merge-commit PR and verify remote main.
-- [ ] Have Claude review the DR promotion process and evidence handoff.
+- [x] Merge through a merge-commit PR and verify remote main (`a58b114a`, PR #47; both CI jobs passed).
+- [x] Have Claude review the DR promotion process and evidence handoff.
 
 No new skill-subject campaign is part of this promotion.
 Raw model transcripts remain private; this change promotes reusable code and automated tests.
@@ -29,3 +29,5 @@ They are accepted for this bounded promotion: the exercised failures retain acco
 The stale-checkbox observation referred to the earlier review snapshot and is corrected here.
 The suggested autonomous-background-response hazard is conditional, not reproduced evidence; this collector is qualified for sequential explicit user prompts, not autonomous background-agent sessions.
 No new subject campaign was run for this promotion.
+
+The promotion-process review passed; see [the DR release record](../tests/skills/disciplined-research/verification.md).

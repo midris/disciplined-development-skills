@@ -5,6 +5,8 @@ on:
     paths:
       - skills/**
       - tests/runner/**
+      - tests/skills/disciplined-research/**
+      - tests/test_dr_promotion.py
       - tests/methodology/**
       - tests/README.md
       - tests/legacy-validation/**
@@ -14,6 +16,8 @@ on:
     paths:
       - skills/**
       - tests/runner/**
+      - tests/skills/disciplined-research/**
+      - tests/test_dr_promotion.py
       - tests/methodology/**
       - tests/README.md
       - tests/legacy-validation/**
@@ -31,6 +35,7 @@ jobs:
           uv build --out-dir "$RUNNER_TEMP/skilltest-dist"
           sandbox-exec -p '(version 1)(allow default)(deny network*)' .venv/bin/python -m pytest -q tests/process_smoke/test_study_walkthrough.py
           uv run --offline --locked pytest -q
+          uv run --offline --locked pytest -q ../test_dr_promotion.py
           uv run --offline --locked python -m unittest discover -s ../methodology/formats
       - name: Check the installed wheel outside the checkout
         run: |

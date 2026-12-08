@@ -53,6 +53,11 @@ Batch ID, cases, conditions and repetitions: <selected scope>
 Comparison design: <body versus description isolation, contribution controls where applicable, fresh-context repetitions and staged checkpoint; rationale for any bounded exception>
 Configurations/manifests: <links; these own source identities and settings>
 Commands/cwd, CLI identity and context limits: <text/citations>
+Decision diagnostics: <frozen study/scenario question versions, order, same-model/session checks, per-turn budget and separate storage>
+Discovery diagnostics: <native-only standard unaided/named questions; directed/control applicability; supported collector>
+First-answer scoring boundary: <whole-answer policy, frozen first-turn packet, seal before diagnostic inspection>
+Diagnostic review record: <findings link, transcript corroboration, detections/misses/false criticisms, retained versus reviewed status>
+Promotion handoff: <accepted methodology changes; shipped/deferred tooling and reason; prompt defaults versus optional probes>
 Run order, stopping/retry rules and inclusion of attempts in aggregates: <text>
 Owner authority for the actual scope being dispatched: <citation or pending>
 Format agreement and collection freeze: <citation or pending>

@@ -1,0 +1,13 @@
+{
+  "answers": 540,
+  "cells": 180,
+  "repetitions_per_cell": 3,
+  "raw_and_adjudicated_seals": "verified",
+  "preserved_prior_score_files": 14,
+  "frozen_skill_hashes": 3,
+  "unchanged_review_inputs": 61,
+  "private_archive": "hash verified",
+  "summary_counts": "recomputed and matched",
+  "subject_calls_added": 0,
+  "skill_edits": 0
+}

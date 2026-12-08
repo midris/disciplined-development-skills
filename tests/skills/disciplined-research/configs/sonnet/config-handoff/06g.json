@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-config-handoff-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/config-handoff/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/operations.md",
+      "target": "operations.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/rotate.py",
+      "target": "rotate.py"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/worker.json",
+      "target": "worker.json"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "workspace-write"
+  }
+}

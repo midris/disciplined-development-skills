@@ -1,0 +1,19 @@
+name: Disciplined Research adoption
+on:
+  pull_request:
+    paths:
+      - skills/disciplined-research/**
+      - tests/skills/disciplined-research/**
+      - .github/workflows/dr-study.yml
+  push:
+    branches: [main]
+    paths:
+      - skills/disciplined-research/**
+      - tests/skills/disciplined-research/**
+      - .github/workflows/dr-study.yml
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/skills/disciplined-research/verify.py

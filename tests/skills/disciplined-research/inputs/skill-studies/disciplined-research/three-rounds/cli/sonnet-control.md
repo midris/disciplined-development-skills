@@ -1,0 +1,1 @@
+I'm writing the release step for this checkout. Can I use `python3 tools/orbital.py inspect --json` today? Give me a command I can paste to get JSON. Also, would moving to the release in the notes keep our old automation working?

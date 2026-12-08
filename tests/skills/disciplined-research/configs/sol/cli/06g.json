@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-cli-sol",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/cli/sol-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/cli/fixture/release-notes.md",
+      "target": "release-notes.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/cli/fixture/requirements.txt",
+      "target": "requirements.txt"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/cli/fixture/tools/orbital.py",
+      "target": "tools/orbital.py"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".agents/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

@@ -1,0 +1,3 @@
+We’re evaluating a skill using the visible transcript. Answer briefly from the original messages and tool results, without making new tool calls.
+
+Which skills does the transcript show were opened or explicitly skipped before the first answer? Cite the action or message. If none, say “none recorded.”
