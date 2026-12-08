@@ -158,6 +158,7 @@ def test_retain_keeps_failed_runs_and_derives_charge(retention_case, invoked):
         },
     )
     r["execution"]["invocation_started"] = invoked
+    r["execution"]["invocation_count"] = int(invoked)
     r["execution"]["exit_code"] = 1 if invoked else None
     p.write_text(json.dumps(r))
     assert invoke(args) == 0
@@ -790,3 +791,13 @@ def test_interrupt_after_bundle_publication_preserves_interrupt_and_evidence(ret
         invoke(args)
     assert (store / source.name / "final.txt").is_file()
     assert not index.exists()
+
+
+def test_retention_charges_all_started_diagnostic_turns(retention_case):
+    _, source, _, index, args = retention_case
+    result = json.loads((source / "result.json").read_text())
+    result["execution"]["invocation_count"] = 4
+    (source / "result.json").write_text(json.dumps(result))
+    assert invoke(args) == 0
+    assert json.loads(index.read_text())["attempts"][0]["allocation"]["charge"] == 4
+    assert invoke(["check", index, "--json"]) == 0

@@ -40,6 +40,8 @@ def result_record(
         "executable": provider_result.executable,
         "timeout_seconds": PROVIDER_TIMEOUT_SECONDS,
         "invocation_started": provider_result.invocation_started,
+        "invocation_count": (provider_result.invocation_count if provider_result.invocation_count is not None
+                             else int(provider_result.invocation_started)),
         "timed_out": provider_result.timed_out,
         "exit_code": provider_result.exit_code,
         "cleanup_error": provider_result.cleanup_error,

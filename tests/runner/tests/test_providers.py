@@ -283,3 +283,28 @@ def test_codex_rejects_shared_temp_roots_before_invocation(tmp_path, location, t
         scratch = Path(location)
     with pytest.raises(PreparationError, match='outside shared temporary'):
         providers._arguments(request, scratch_dir=scratch)
+
+
+@pytest.mark.parametrize("provider", ["codex", "claude"])
+def test_public_web_read_only_exposes_native_search(tmp_path, provider):
+    from dataclasses import replace
+
+    request = replace(request_at(tmp_path, provider), permissions="read-only", research_tools="public-web")
+    args = providers._arguments(request)
+    if provider == "codex":
+        assert args.index("--search") < args.index("exec")
+        assert any("network={enabled=false}" in item for item in args)
+        assert "apps" in args
+    else:
+        for flag in ("--tools", "--allowedTools"):
+            assert args[args.index(flag) + 1].split(",") == ["Read", "Glob", "Grep", "WebSearch", "WebFetch"]
+
+
+def test_claude_web_with_skill_enables_native_invocation(tmp_path):
+    from dataclasses import replace
+
+    request = replace(request_at(tmp_path, "claude"), permissions="read-only",
+                      research_tools="public-web-with-skill")
+    args = providers._arguments(request)
+    for flag in ("--tools", "--allowedTools"):
+        assert args[args.index(flag) + 1].split(",") == ["Read", "Skill", "Glob", "Grep", "WebSearch", "WebFetch"]

@@ -33,6 +33,7 @@ class ExecutionDeclaration:
     model: str
     effort: str
     permissions: str = "workspace-write"
+    research_tools: str | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -159,7 +160,7 @@ def _reject_target_conflicts(fixtures: tuple[FixtureDeclaration, ...]) -> None:
 
 def _execution(value: Any) -> ExecutionDeclaration:
     required = {"provider", "model", "effort"}
-    if not isinstance(value, dict) or not required <= value.keys() or value.keys() - required - {"permissions"}:
+    if not isinstance(value, dict) or not required <= value.keys() or value.keys() - required - {"permissions", "research_tools"}:
         raise ConfigError("execution has invalid keys")
     provider = value["provider"]
     model = value["model"]
@@ -173,7 +174,11 @@ def _execution(value: Any) -> ExecutionDeclaration:
         raise ConfigError("execution.effort is invalid")
     if not isinstance(permissions, str) or permissions not in {"workspace-write", "read-only"}:
         raise ConfigError("execution.permissions must be workspace-write or read-only")
-    return ExecutionDeclaration(provider, model, effort, permissions)
+    research_tools = value.get("research_tools")
+    allowed_research_tools = ("public-web", "public-web-with-skill") if provider == "claude" else ("public-web",)
+    if "research_tools" in value and (research_tools not in allowed_research_tools or permissions != "read-only"):
+        raise ConfigError("research_tools must be supported by the provider and require read-only permissions")
+    return ExecutionDeclaration(provider, model, effort, permissions, research_tools)
 
 
 def _regular_file(path: Path, name: str) -> Path:

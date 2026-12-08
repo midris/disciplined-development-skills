@@ -98,7 +98,7 @@ Each index covers one declared batch; top-level fields identify format, index, s
 | `manifest` | Frozen input identity; condition resolves within it. |
 | `authorization` | Citation to owner authority for this attempt's scope. Recording a citation cannot establish consent by itself. |
 | `run_id` | Emitted runner ID, or `null` when no run directory was allocated. |
-| `allocation` | Pool `subject`, `evaluator`, `authoring` or `retry`; charge `1`, `0` if no invocation, or `null` if unresolved. Every retry invocation charges retry. |
+| `allocation` | Pool `subject`, `evaluator`, `authoring` or `retry`; charge is the nonnegative number of started provider turns (including diagnostics), or `null` if unresolved. Zero means no invocation. Every retry turn charges retry. |
 | `bundle` | Durable absolute path, one complete inventory identity and boolean `verified`; unavailable path/inventory may be `null` with the reason in limitations. |
 | `result` | One canonical `{result_id, record}` execution-result entry, or `null` until assessed or when unusable; state which in limitations. |
 | `limitations` | Missing evidence, unresolved invocation charge, preservation failure or assessment/attribution limits. |
