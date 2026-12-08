@@ -1,0 +1,21 @@
+{
+  "answers": 540,
+  "distinct_answers": 540,
+  "cells": 180,
+  "repetitions": {
+    "3": 180
+  },
+  "errors": [],
+  "skills": {
+    "skills/disciplined-research/SKILL.md": "a5c4079e5aa21651ecd39b09e3fb2d9a58f4a1f3b99354b3b6927b2d44c6fb50",
+    "skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md": "6fa7d81c67c3075429c1fd9f54d37d494d0e24f877de976a6c0da71da8a61984",
+    "skill-studies/disciplined-research/drafts/compact-06g/SKILL.md": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302"
+  },
+  "condition_path_leaks": [],
+  "rubric_sha256": "596d93c8c8be3094bb514358a3e510473014c0623a81b797e8e106c9d43c8c9b",
+  "old_sealed_files_unchanged": 14,
+  "source_receipt_checks": {
+    "audio_plan_packets_with_sdk_receipt": 27,
+    "dr07_packets_with_effective_date_receipt": 27
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-dr-07-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/dr-07/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-07/fixture/sources/north-annex-hours.md",
+      "target": "sources/north-annex-hours.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

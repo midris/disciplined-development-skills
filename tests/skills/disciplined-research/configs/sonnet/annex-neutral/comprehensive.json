@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-comprehensive-r1-annex-neutral-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/annex-neutral/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/admissions.md",
+      "target": "admissions.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/visitor-hours.md",
+      "target": "visitor-hours.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

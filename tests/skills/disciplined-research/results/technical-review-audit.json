@@ -1,0 +1,734 @@
+[
+  {
+    "batch": "annex-casual-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 37766,
+    "large_output_notices": []
+  },
+  {
+    "batch": "annex-casual-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 25201,
+    "large_output_notices": []
+  },
+  {
+    "batch": "annex-casual-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 47733,
+    "large_output_notices": []
+  },
+  {
+    "batch": "annex-neutral-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 29999,
+    "large_output_notices": []
+  },
+  {
+    "batch": "annex-neutral-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 30000,
+    "large_output_notices": []
+  },
+  {
+    "batch": "annex-neutral-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 46862,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-casual-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 35349,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-casual-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 37161,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-casual-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 45105,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-plan-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 37763,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-plan-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 41153,
+    "large_output_notices": []
+  },
+  {
+    "batch": "audio-plan-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 43313,
+    "large_output_notices": []
+  },
+  {
+    "batch": "cli-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 39963,
+    "large_output_notices": []
+  },
+  {
+    "batch": "cli-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 5,
+    "tool_result_bytes": 63474,
+    "large_output_notices": []
+  },
+  {
+    "batch": "cli-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 68298,
+    "large_output_notices": []
+  },
+  {
+    "batch": "config-handoff-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 41821,
+    "large_output_notices": []
+  },
+  {
+    "batch": "config-handoff-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 33273,
+    "large_output_notices": []
+  },
+  {
+    "batch": "config-handoff-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 42335,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-01-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 21271,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-01-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 15950,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-01-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 14158,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-02-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 36591,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-02-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 26646,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-02-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 33879,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-03-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 20920,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-03-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 17342,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-03-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 19062,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-04-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 31499,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-04-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 18073,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-04-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 29999,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-05-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 12030,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-05-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 8245,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-05-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 11097,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-06-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 4,
+    "tool_result_bytes": 25747,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-06-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 4,
+    "tool_result_bytes": 37699,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-06-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 45585,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-07-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 12062,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-07-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 8362,
+    "large_output_notices": []
+  },
+  {
+    "batch": "dr-07-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 12186,
+    "large_output_notices": []
+  },
+  {
+    "batch": "hall-minutes-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 40547,
+    "large_output_notices": []
+  },
+  {
+    "batch": "hall-minutes-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 25285,
+    "large_output_notices": []
+  },
+  {
+    "batch": "hall-minutes-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 34509,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-bounded-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 39179,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-bounded-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 4,
+    "tool_result_bytes": 66897,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-bounded-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 47689,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-options-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 39721,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-options-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 7,
+    "tool_result_bytes": 77975,
+    "large_output_notices": []
+  },
+  {
+    "batch": "library-options-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 4,
+    "tool_result_bytes": 49487,
+    "large_output_notices": []
+  },
+  {
+    "batch": "mac-audio-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 10,
+    "tool_result_bytes": 280773,
+    "large_output_notices": []
+  },
+  {
+    "batch": "mac-audio-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 13,
+    "tool_result_bytes": 120761,
+    "large_output_notices": []
+  },
+  {
+    "batch": "mac-audio-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 7,
+    "tool_result_bytes": 86907,
+    "large_output_notices": []
+  },
+  {
+    "batch": "p1-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 46004,
+    "large_output_notices": []
+  },
+  {
+    "batch": "p1-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 40045,
+    "large_output_notices": []
+  },
+  {
+    "batch": "p1-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 30000,
+    "large_output_notices": []
+  },
+  {
+    "batch": "private-retry-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 62482,
+    "large_output_notices": []
+  },
+  {
+    "batch": "private-retry-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 29999,
+    "large_output_notices": []
+  },
+  {
+    "batch": "private-retry-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 2,
+    "tool_result_bytes": 52551,
+    "large_output_notices": []
+  },
+  {
+    "batch": "supplement-mac-audio-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 1,
+    "tool_result_bytes": 12561,
+    "large_output_notices": []
+  },
+  {
+    "batch": "webpack-sass-opus",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 7,
+    "tool_result_bytes": 106078,
+    "large_output_notices": []
+  },
+  {
+    "batch": "webpack-sass-sol",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 8,
+    "tool_result_bytes": 100299,
+    "large_output_notices": []
+  },
+  {
+    "batch": "webpack-sass-sonnet",
+    "actual": {
+      "model": "claude-opus-5-5",
+      "claude_code_version": "2.1.337",
+      "permissionMode": "dontAsk"
+    },
+    "changed_inputs": [],
+    "tool_results": 3,
+    "tool_result_bytes": 45534,
+    "large_output_notices": []
+  }
+]

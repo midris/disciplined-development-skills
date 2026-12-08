@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-shipped-r1-library-options-sol",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/library-options/sol-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/project/desktop.md",
+      "target": "project/desktop.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/project/old-spike.md",
+      "target": "project/old-spike.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/catalog.md",
+      "target": "upstream/catalog.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/dockrelay.md",
+      "target": "upstream/dockrelay.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/harborpipe.md",
+      "target": "upstream/harborpipe.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/mooringkit.md",
+      "target": "upstream/mooringkit.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/pebblesend.md",
+      "target": "upstream/pebblesend.md"
+    },
+    {
+      "source": "../../../inputs/skills/disciplined-research/SKILL.md",
+      "target": ".agents/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

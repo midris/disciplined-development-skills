@@ -40,6 +40,8 @@ The [Sweeping Stale References adoption record](skills/sweeping-stale-references
 
 The [Writing Explicit Rationale adoption record](skills/writing-explicit-rationale/README.md) distinguishes evidence on the adopted 604-word text from the broader comparison on its 599-word parent.
 
+The [Disciplined Research adoption record](skills/disciplined-research/README.md) preserves the final 540-answer comparison of compact-06g, shipped and comprehensive, with uncertainty disclosure, factual support and whole-answer consequences scored separately.
+
 ## Promoting a skill
 
 Use one PR per adopted skill. Put its protocol, runnable cases, assessment rules and adoption results under `tests/skills/<skill>/` and install the exact tested bytes under `skills/<skill>/`.

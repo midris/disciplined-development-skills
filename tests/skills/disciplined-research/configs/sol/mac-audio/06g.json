@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-mac-audio-sol",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/mac-audio/sol-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/live-follow-up/cases/mac-audio/project.md",
+      "target": "project.md"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".agents/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "permissions": "read-only",
+    "research_tools": "public-web"
+  }
+}

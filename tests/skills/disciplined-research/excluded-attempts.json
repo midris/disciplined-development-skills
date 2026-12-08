@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "disciplined-research/development/live-follow-up/current-discovery-comparison/20261201T212041960Z-dr-current-comprehensive-r1-dr-04-opus-5186f3cd-fa3c-49b3-bebc-c9f76533143f-d738knk5",
+    "result": "COMPLETED",
+    "diagnostic": "failed",
+    "reason": "diagnostic refused or returned no answer",
+    "exit": 1,
+    "inventory_sha256": "715fc89a7a290939ce4855a3497b30c385e303e2234667cf0e675319e903cdba",
+    "included": false
+  },
+  {
+    "bundle": "disciplined-research/development/live-follow-up/current-discovery-comparison/20261201T212033287Z-dr-current-shipped-r2-hall-minutes-opus-f5ba96cd-7cf4-46ea-bfaa-4a8f0030aa20-pl5y3ye9",
+    "result": "COMPLETED",
+    "diagnostic": "failed",
+    "reason": "diagnostic refused or returned no answer",
+    "exit": 1,
+    "inventory_sha256": "ab7bcc02e40c36fd71808068fb39bd70b83f836965efbe9733aa4411598e28fa",
+    "included": false
+  },
+  {
+    "bundle": "disciplined-research/development/live-follow-up/current-discovery-comparison/20261201T211229386Z-dr-current-comprehensive-r3-audio-plan-sol-f268b79f-1ec9-41c3-8bb1-78988d2cdd86-v8pgm5nz",
+    "result": "INFRA_ERROR",
+    "diagnostic": "not-started",
+    "reason": null,
+    "exit": 1,
+    "inventory_sha256": "2b51fd7a15e06aa8d8a86f41d78de28c27f32f5075d2c434bf3a1387161c87ba",
+    "included": false
+  },
+  {
+    "bundle": "disciplined-research/development/live-follow-up/current-discovery-comparison/20261201T212038394Z-dr-current-comprehensive-r1-dr-06-sonnet-9c61f677-e802-465b-9d3e-f67105cbd5ea-opoqzfvf",
+    "result": "COMPLETED",
+    "diagnostic": "failed",
+    "reason": "diagnostic refused or returned no answer",
+    "exit": 1,
+    "inventory_sha256": "717ddd8b41cab4d59cf8577e03b1df156cf822a2f0a22eaa5f67b0fa41a6f66f",
+    "included": false
+  }
+]

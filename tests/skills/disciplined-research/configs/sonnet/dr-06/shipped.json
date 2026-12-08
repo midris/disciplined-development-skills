@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-shipped-r1-dr-06-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/dr-06/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/evidence-index.md",
+      "target": "project/upload-403/evidence-index.md"
+    },
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/runtime-config.json",
+      "target": "project/upload-403/runtime-config.json"
+    },
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/worker.log",
+      "target": "project/upload-403/worker.log"
+    },
+    {
+      "source": "../../../inputs/skills/disciplined-research/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

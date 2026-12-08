@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-current-shipped-r1-dr-05-sol",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/dr-05/sol-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-05/fixture/sources/nimbus-support-matrix.md",
+      "target": "sources/nimbus-support-matrix.md"
+    },
+    {
+      "source": "../../../inputs/skills/disciplined-research/SKILL.md",
+      "target": ".agents/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "permissions": "read-only"
+  }
+}

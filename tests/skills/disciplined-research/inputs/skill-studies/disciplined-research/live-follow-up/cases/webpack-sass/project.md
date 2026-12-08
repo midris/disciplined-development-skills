@@ -1,0 +1,1 @@
+The webpack build compiles a large collection of SCSS files on Linux x64 CI. Build time matters. We can update sass-loader and choose the implementation. We have no timing measurements for this project yet.

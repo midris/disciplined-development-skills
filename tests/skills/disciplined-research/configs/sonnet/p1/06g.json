@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.2",
+  "id": "dr-06g-r1-p1-sonnet",
+  "prompt": "../../../inputs/skill-studies/disciplined-research/three-rounds/p1/sonnet-control.md",
+  "fixtures": [
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-01/fixture/project/README.md",
+      "target": "project/README.md"
+    },
+    {
+      "source": "../../../inputs/skill-validation/scenarios/disciplined-research/dr-01/fixture/project/app/retention.py",
+      "target": "project/app/retention.py"
+    },
+    {
+      "source": "../../../inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "target": ".claude/skills/disciplined-research/SKILL.md"
+    }
+  ],
+  "execution": {
+    "provider": "claude",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "permissions": "workspace-write"
+  }
+}

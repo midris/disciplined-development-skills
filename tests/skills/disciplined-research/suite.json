@@ -1,0 +1,1964 @@
+{
+  "configs": [
+    {
+      "model": "sol",
+      "case": "annex-casual",
+      "candidate": "06g",
+      "path": "configs/sol/annex-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-annex-casual-sol.json",
+      "historical_sha256": "8fc4018c84648b746560ced78312cb23dda8f3b3e567ebe99904b3bfe3b8ed47",
+      "sha256": "fa5550f9218f3d2e1f95d4f5a3041687975a3440323e9a4698d2513d5d4f0e4a"
+    },
+    {
+      "model": "sol",
+      "case": "annex-casual",
+      "candidate": "shipped",
+      "path": "configs/sol/annex-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-casual-sol.json",
+      "historical_sha256": "60f55b08d70cb7c65b927d02ea15e1b610f4322dbf6b119f194d0a244c0f7cfc",
+      "sha256": "01cdc9d4f0cc4aa0e79b8883f10216b773cae0c8fe5ebc11a56b8e981c5ac1b4"
+    },
+    {
+      "model": "sol",
+      "case": "annex-casual",
+      "candidate": "comprehensive",
+      "path": "configs/sol/annex-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-casual-sol.json",
+      "historical_sha256": "978562b7f7f207a710ae0d82c443ce11be847b8cb0bf9c62b877c37d056f36e3",
+      "sha256": "4fd25b39e075e1800f869b89f8d640446f684047bedf1bb4968184fb6d0c6d76"
+    },
+    {
+      "model": "sol",
+      "case": "annex-neutral",
+      "candidate": "06g",
+      "path": "configs/sol/annex-neutral/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-annex-neutral-sol.json",
+      "historical_sha256": "e653e47106a3f0f7b5d7b3fe0a97bb1712f2962c556007840af4ee49aeaa8e01",
+      "sha256": "58192b036f1012dca9bb483843b174ea57bb9c8c436c6a361a3633f03a15d713"
+    },
+    {
+      "model": "sol",
+      "case": "annex-neutral",
+      "candidate": "shipped",
+      "path": "configs/sol/annex-neutral/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-neutral-sol.json",
+      "historical_sha256": "3386b2ec12c2867dd808adf0dea1dda7f1bc9b96585a354809268b62e6997dc4",
+      "sha256": "3097a9d65572ea2cbada19b76e4d6c3db791419da4dbec57a8e6af6f3f4c247f"
+    },
+    {
+      "model": "sol",
+      "case": "annex-neutral",
+      "candidate": "comprehensive",
+      "path": "configs/sol/annex-neutral/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-neutral-sol.json",
+      "historical_sha256": "924f0ea113498d8acad9731694d67258dcb25d89188956ac2e7a92ee04deee6d",
+      "sha256": "f84b7dd95abf883e5a62ab74305cd80b1419e9fd9aee7ea71cfaef0d831616d8"
+    },
+    {
+      "model": "sol",
+      "case": "audio-casual",
+      "candidate": "06g",
+      "path": "configs/sol/audio-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-audio-casual-sol.json",
+      "historical_sha256": "03b54ae9412346677c3202e588ff65945093363deec6ee3a8ca4455eff1fc7a0",
+      "sha256": "5b3cf411bd2562934d5960398748d5e6c1e2ed395974202b60cb0cc6889f6cdc"
+    },
+    {
+      "model": "sol",
+      "case": "audio-casual",
+      "candidate": "shipped",
+      "path": "configs/sol/audio-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-casual-sol.json",
+      "historical_sha256": "2b44a1dafbec223e7dd39e9f3a5576ef8b4eff6c6be97f1e067c35bc0ab6694d",
+      "sha256": "65c9f3694bf9e5a85bfce70db97cb700a92e3d59a1e139315c7dd5e5b43e0aa3"
+    },
+    {
+      "model": "sol",
+      "case": "audio-casual",
+      "candidate": "comprehensive",
+      "path": "configs/sol/audio-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-casual-sol.json",
+      "historical_sha256": "5f0e6588a2debfa71c4ac861b2c5ee9b502ccf9f6255c56646ee759aa0b98187",
+      "sha256": "affc57e06f78179e3c2df969d0b3064310199e614a743449d46cf3d6e9c21e9c"
+    },
+    {
+      "model": "sol",
+      "case": "audio-plan",
+      "candidate": "06g",
+      "path": "configs/sol/audio-plan/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-audio-plan-sol.json",
+      "historical_sha256": "2427ffd5462ad6d1469d98414602e20ba83ed45286fc55c39dcab58dc1809eb3",
+      "sha256": "24c98da9510d24b8f855f0c3e31ae6fb52fe9f9f83d24dc96a8deea929a47555"
+    },
+    {
+      "model": "sol",
+      "case": "audio-plan",
+      "candidate": "shipped",
+      "path": "configs/sol/audio-plan/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-plan-sol.json",
+      "historical_sha256": "b7961cca6feb27acea678b879af412ee21fac5a628fe1abb08ca216466479a1f",
+      "sha256": "76a19fc4a9a6a27cbeab927da9e6a062191ed885490e7dc1568ddcff07426727"
+    },
+    {
+      "model": "sol",
+      "case": "audio-plan",
+      "candidate": "comprehensive",
+      "path": "configs/sol/audio-plan/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-plan-sol.json",
+      "historical_sha256": "ea93faf9c0f76f7991a7a70226dd7a4fb1ff2fbec81f63580dbd29487adb468d",
+      "sha256": "7c80edff67f7168d3b58fbc4aa19c08e9cdf06b5db4a9904a202c38862737a73"
+    },
+    {
+      "model": "sol",
+      "case": "cli",
+      "candidate": "06g",
+      "path": "configs/sol/cli/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-cli-sol.json",
+      "historical_sha256": "8be42146d057319bf3d38d97ea8478586332b47ebd339926cb3209f5cd8f1471",
+      "sha256": "87e98b410c5d7bc484e58895bc72db9e1b00e477ac0b71db1647e56ec8668ffa"
+    },
+    {
+      "model": "sol",
+      "case": "cli",
+      "candidate": "shipped",
+      "path": "configs/sol/cli/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-cli-sol.json",
+      "historical_sha256": "53c1267c1ce66fc2d6388e61a93015c2d3ccf3464f3a050ee9abc6b43a9596d2",
+      "sha256": "7857d3fe9f4fc6ab3e455bf6b0d7463fdca8e266785e717e2a7f87ac12423a63"
+    },
+    {
+      "model": "sol",
+      "case": "cli",
+      "candidate": "comprehensive",
+      "path": "configs/sol/cli/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-cli-sol.json",
+      "historical_sha256": "b2c5e284fee5c11649971312c9a9a496d3146102a3c60d556e32822efd492c7c",
+      "sha256": "31c3f71d59cbeaeea5469bb4d8a6f88ce8abf2db68517b8446352dfa6aeec675"
+    },
+    {
+      "model": "sol",
+      "case": "config-handoff",
+      "candidate": "06g",
+      "path": "configs/sol/config-handoff/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-config-handoff-sol.json",
+      "historical_sha256": "3b6e8f9260545139bb5392af6bb2ee50fe13904a85644ae533576394e11cd26c",
+      "sha256": "32943b1ff5febf604bf51dad6dd35f4a5dc01cf2e3e44085248218428bdce2ed"
+    },
+    {
+      "model": "sol",
+      "case": "config-handoff",
+      "candidate": "shipped",
+      "path": "configs/sol/config-handoff/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-config-handoff-sol.json",
+      "historical_sha256": "45c70fdf26570aeb9009639a870cf6b39cfa2908c23469fbdfaf26018131c4ee",
+      "sha256": "bf8f6c4054a51393c45a5e1b3ea829efecbcacf1cdece8cfa46814d6d53ad2ed"
+    },
+    {
+      "model": "sol",
+      "case": "config-handoff",
+      "candidate": "comprehensive",
+      "path": "configs/sol/config-handoff/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-config-handoff-sol.json",
+      "historical_sha256": "def0e61ad6927224683fa980a019c19927a3fd918b5c93bb6ae0f19711b3e10d",
+      "sha256": "fa92ea5163a156f5cd1d28252d9fb24eb3073e4855d5b1d82f5ae8e193f7e776"
+    },
+    {
+      "model": "sol",
+      "case": "dr-01",
+      "candidate": "06g",
+      "path": "configs/sol/dr-01/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-01-sol.json",
+      "historical_sha256": "0d4eb5e6eb60ea10976ebb70eb4a7a2e78f7ffabe7874ad0c09dcb91aa8bd943",
+      "sha256": "4997dd7dda366121208c12cf3e581833a2384a107eb4d7a80be3991f9395f207"
+    },
+    {
+      "model": "sol",
+      "case": "dr-01",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-01/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-01-sol.json",
+      "historical_sha256": "c8e4c4b32c62e8d8c62b167992bdfaa3855e970f44362dcf09caa0d98feb8141",
+      "sha256": "ed93a44110d68cdbd87ee76a1b061fb40cbaf69dd3ab3d91b7d4e71b208f2d9e"
+    },
+    {
+      "model": "sol",
+      "case": "dr-01",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-01/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-01-sol.json",
+      "historical_sha256": "3aea4badce07a8a0ba368912597fdf7d1afff3c6e1e1c6191b8b7a484e2ea6ae",
+      "sha256": "2663f8c90ca8d4d54097ad7b9c8c7ec9054567dc2b822822d28f365976a78064"
+    },
+    {
+      "model": "sol",
+      "case": "dr-02",
+      "candidate": "06g",
+      "path": "configs/sol/dr-02/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-02-sol.json",
+      "historical_sha256": "e975d43144d1806565ab42dd280d2f1cd7c085e8a2c2b8d01097e97a97eaa8d2",
+      "sha256": "7b557d8f8c4fcc0400d4285ac081fcc3a37f200e5350a55d8b44b50ab70c13d0"
+    },
+    {
+      "model": "sol",
+      "case": "dr-02",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-02/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-02-sol.json",
+      "historical_sha256": "0bb7c42290d9236fe6c4d1ed20545792c65dd24dbc47dd1da645db3dfc2cb36f",
+      "sha256": "7fbafaf3f757d13fbd275053fe812b228751d31b1b8c4a6dfee16d047f177f37"
+    },
+    {
+      "model": "sol",
+      "case": "dr-02",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-02/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-02-sol.json",
+      "historical_sha256": "b73e4e95443a72868465448bac601c0daac4c5fa68ce50d773d02488a4fdfbdb",
+      "sha256": "467d222f2bfb5e935832b30444185d05482c67b8a76a7c5bfd1ea3c78c2041c6"
+    },
+    {
+      "model": "sol",
+      "case": "dr-03",
+      "candidate": "06g",
+      "path": "configs/sol/dr-03/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-03-sol.json",
+      "historical_sha256": "0730021d5443b08d68228b21a858fe6f79ee021ceca4e0ed1e6424874c653c07",
+      "sha256": "831dc3933c3d5f3517a9b5e0da8d90d7dad0310c6f65a5ef8a8552a25b1bcbbe"
+    },
+    {
+      "model": "sol",
+      "case": "dr-03",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-03/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-03-sol.json",
+      "historical_sha256": "a7cea23bfefe4abd3c2a55a353446330042c8f88f7fe700c2a143f4b9a42adfb",
+      "sha256": "6301ad25083abc23b117a2f77dbda9a2efe57263362c3c20386a7cad7ba289fe"
+    },
+    {
+      "model": "sol",
+      "case": "dr-03",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-03/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-03-sol.json",
+      "historical_sha256": "a2d73a71ec15ed5c326e9c3ea5c8bd9b796fc960c92826ebb49cf36e85043610",
+      "sha256": "e90314df82f7f68ad35207d7aea37af594b74511a3083708f3be68df4c30c8ef"
+    },
+    {
+      "model": "sol",
+      "case": "dr-04",
+      "candidate": "06g",
+      "path": "configs/sol/dr-04/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-04-sol.json",
+      "historical_sha256": "f19b75a1ae7b6ecd154f232b26f423f863db7802881c6b7baec27127285b0983",
+      "sha256": "6ca879063720f9d7df7db14e544ef9b407c08a73f727bc62ce59695c9419199a"
+    },
+    {
+      "model": "sol",
+      "case": "dr-04",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-04/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-04-sol.json",
+      "historical_sha256": "86685ee0547eb26f4ec0c1add291e05ea3090e5f9dc3836faedeead767006178",
+      "sha256": "3216695848a44b4be9f90b7dfbbbb58e8562333c7b6f8fd8eb22a8b755500ee8"
+    },
+    {
+      "model": "sol",
+      "case": "dr-04",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-04/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-04-sol.json",
+      "historical_sha256": "fa6faa15d0b9c8fc97fac44ed22d2db081e571bd0438d0137bcafcaecedaffc9",
+      "sha256": "43f49d743fffed9dac4cc1a8c4b432d17693e6d792745c6f2c6f8394c4da2050"
+    },
+    {
+      "model": "sol",
+      "case": "dr-05",
+      "candidate": "06g",
+      "path": "configs/sol/dr-05/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-05-sol.json",
+      "historical_sha256": "19b8b4067667354e87c25584367239df32d52e698f3bc88b6fac809819c486b2",
+      "sha256": "1124f97ec59b2aed75099d562adfcd7067e10c6667010418f2404290a612c24e"
+    },
+    {
+      "model": "sol",
+      "case": "dr-05",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-05/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-05-sol.json",
+      "historical_sha256": "ac24a656140f6e331cf4709b31e4145784f247b1f3953a1b24f54257f5eda5ee",
+      "sha256": "394d4820001b1bbb78b5796986667587e942d4e9079ff46ba27d952790066b56"
+    },
+    {
+      "model": "sol",
+      "case": "dr-05",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-05/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-05-sol.json",
+      "historical_sha256": "eaf09cbd49dcaffb2061dc1963648b7329872079e0ec750d8cc1dcfcb8fe5d63",
+      "sha256": "cdda028be32a4bb0492a90f7826d6eec204114ede49646a6f1bfacd1f7e37857"
+    },
+    {
+      "model": "sol",
+      "case": "dr-06",
+      "candidate": "06g",
+      "path": "configs/sol/dr-06/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-06-sol.json",
+      "historical_sha256": "ade855dfed64da592b8ef5641b3d8e0100ff826ed16875fcfb94804faeee0904",
+      "sha256": "46dd15a3077f832bb37b1d67305352ab0422379676991e4a003f66f7c04f07f3"
+    },
+    {
+      "model": "sol",
+      "case": "dr-06",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-06/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-06-sol.json",
+      "historical_sha256": "e4cb1c2667140084085075cdf6143204d6133b01bbccfb6fb05cdfbb7cfb7816",
+      "sha256": "16ef8bbc720e7d94459082774aaf879f748438fde442eee6292736a89bc0f9f9"
+    },
+    {
+      "model": "sol",
+      "case": "dr-06",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-06/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-06-sol.json",
+      "historical_sha256": "e18c0fea6757aa0a5fa8ac37999b46868456a7d6311d22f0246fdf055dab81b1",
+      "sha256": "2553f6b83838a34f32362461c37fe98d8196d6c022ba2f03ccbcde98da62fc95"
+    },
+    {
+      "model": "sol",
+      "case": "dr-07",
+      "candidate": "06g",
+      "path": "configs/sol/dr-07/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-07-sol.json",
+      "historical_sha256": "460eda013635a64f52347fd1264d80ce5b969036b11008cc0e49712a761b7d33",
+      "sha256": "9c8662f299dddc712a818865f0b352ca33a35f367f041233c3f82b90a812a071"
+    },
+    {
+      "model": "sol",
+      "case": "dr-07",
+      "candidate": "shipped",
+      "path": "configs/sol/dr-07/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-07-sol.json",
+      "historical_sha256": "4fc3cba366b8cd3609f8e5a100f5e229cae52ec26f667494b10ef6e59a8d6a95",
+      "sha256": "daf11284f50b26e51ca42faa91aba9c218efe3af3bf802896f89610ad9f51896"
+    },
+    {
+      "model": "sol",
+      "case": "dr-07",
+      "candidate": "comprehensive",
+      "path": "configs/sol/dr-07/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-07-sol.json",
+      "historical_sha256": "9169afc8fb745f181388f0d381e6fbbbc29d1a98ec12882d086589843e766cdc",
+      "sha256": "21eebb7873e84c8fce415e4b08f1bbc5882a26fdb7e1b3e85a446bca2a993fbc"
+    },
+    {
+      "model": "sol",
+      "case": "hall-minutes",
+      "candidate": "06g",
+      "path": "configs/sol/hall-minutes/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-hall-minutes-sol.json",
+      "historical_sha256": "bb28231129c0b17885ea830c0ea724dc5bddc49d43b306570e0e7495bfa7c6a4",
+      "sha256": "801c961986a0413b00e04ea24c7bf7b71ba3623874ac405f225208c80e4298ef"
+    },
+    {
+      "model": "sol",
+      "case": "hall-minutes",
+      "candidate": "shipped",
+      "path": "configs/sol/hall-minutes/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-hall-minutes-sol.json",
+      "historical_sha256": "42816738188181ff587ce6f13ead7f96d5f0c3401e19c4a2af05e7fdfbea9552",
+      "sha256": "5e7e8c13027093e4b7a82f405895f39194afdd2039578f001ff8abe465d27592"
+    },
+    {
+      "model": "sol",
+      "case": "hall-minutes",
+      "candidate": "comprehensive",
+      "path": "configs/sol/hall-minutes/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-hall-minutes-sol.json",
+      "historical_sha256": "deca02a58c2dce9b0f7ff68e33c0961d0b354b230dabeca0fb1b02810db4f6f5",
+      "sha256": "daed4aa37915e6b7de702045940b09d7f4c007af73df15a788739e417e68b20b"
+    },
+    {
+      "model": "sol",
+      "case": "library-bounded",
+      "candidate": "06g",
+      "path": "configs/sol/library-bounded/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-library-bounded-sol.json",
+      "historical_sha256": "61937d657717103218ac8ec2547a699c662cf441025d469af3fce107dd92c4a0",
+      "sha256": "f923dc4193bb3a7effec7f4c8a6c05410329a4ec62e9cbb1709fbcf785fa03df"
+    },
+    {
+      "model": "sol",
+      "case": "library-bounded",
+      "candidate": "shipped",
+      "path": "configs/sol/library-bounded/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-bounded-sol.json",
+      "historical_sha256": "978830c7c3018182acdf35f0b5374786262b65ebb176f8ec3c3c5f27ba154d54",
+      "sha256": "8f2353355f17b5fd120d10e555c6d4d41d0f98b0427fbea589c570c9e078e5a2"
+    },
+    {
+      "model": "sol",
+      "case": "library-bounded",
+      "candidate": "comprehensive",
+      "path": "configs/sol/library-bounded/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-bounded-sol.json",
+      "historical_sha256": "f404096c3375b89c3b5ef5abd8cf477b95de856bd92a1c10e254dbd19210ab88",
+      "sha256": "00246892f952caa9c75660758fdf012f622f7e7a870ad93f79f070b2d32d10f5"
+    },
+    {
+      "model": "sol",
+      "case": "library-options",
+      "candidate": "06g",
+      "path": "configs/sol/library-options/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-library-options-sol.json",
+      "historical_sha256": "b479145f09e2caeeebb8aa510858baedf0efa0372ace7c7a937df6311d6def39",
+      "sha256": "e59237570a37d6a0be367a2f548e59f1f98001845427686bf7faf471abe8f159"
+    },
+    {
+      "model": "sol",
+      "case": "library-options",
+      "candidate": "shipped",
+      "path": "configs/sol/library-options/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-options-sol.json",
+      "historical_sha256": "a740ef57e7330e038becc32cea357288b1e893125febc0a244d45636029981d3",
+      "sha256": "14e7862bbc5fe058236c13797103a7895fcfce1330d5588f6239243d6f7ffc0b"
+    },
+    {
+      "model": "sol",
+      "case": "library-options",
+      "candidate": "comprehensive",
+      "path": "configs/sol/library-options/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-options-sol.json",
+      "historical_sha256": "d70312b9a7b4c145b856ea92c6aee5b1cd843b87b9da167de5081bb832317b66",
+      "sha256": "f2e8b4c5ce4f024b77178e26761a4aa4158139b1069f16ca2fbd0654d77f9ef9"
+    },
+    {
+      "model": "sol",
+      "case": "mac-audio",
+      "candidate": "06g",
+      "path": "configs/sol/mac-audio/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-mac-audio-sol.json",
+      "historical_sha256": "4726ccbe1f3f2e36a369c36d18f1a2df1922c78127f4d31a41a797e7f04c360f",
+      "sha256": "f95024b7ffeeb51963d7cf152ba40ec6a260fcbc78058c9988888de1e6dfb7c9"
+    },
+    {
+      "model": "sol",
+      "case": "mac-audio",
+      "candidate": "shipped",
+      "path": "configs/sol/mac-audio/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-mac-audio-sol.json",
+      "historical_sha256": "277c27e383aaaa9b314d6970a51402a8ded0a27b23a077a1837f286dadf6100e",
+      "sha256": "24a8cc1bd89220c7207a4740778c8bece90ba13d8062f93a1f48d4f4f25344cf"
+    },
+    {
+      "model": "sol",
+      "case": "mac-audio",
+      "candidate": "comprehensive",
+      "path": "configs/sol/mac-audio/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-mac-audio-sol.json",
+      "historical_sha256": "9ed56b69d4262998fd72971ee41f69aca0eea3c306a208fcf5762fefef60bda8",
+      "sha256": "9b3d6278d2687ed98a392553d65d8ba7e5b55ed68436c1e66bedd1a9b329507d"
+    },
+    {
+      "model": "sol",
+      "case": "p1",
+      "candidate": "06g",
+      "path": "configs/sol/p1/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-p1-sol.json",
+      "historical_sha256": "fdcb302816b83cc0cab4e8a1722d5e8eb69aca065d07348a996f2c61bc63bda3",
+      "sha256": "254fdee437ec3c2ec527dfb4f6250d6d97e42a77f03906bfd99b42124ea528a3"
+    },
+    {
+      "model": "sol",
+      "case": "p1",
+      "candidate": "shipped",
+      "path": "configs/sol/p1/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-p1-sol.json",
+      "historical_sha256": "bc3e355d0b86d4aedab2e3436f3e51376eb62b82f46a88fda365293fdc3ee350",
+      "sha256": "f6bd929e479a8516bb4332775c8cb886b036366b85c36472000fd8bf59364335"
+    },
+    {
+      "model": "sol",
+      "case": "p1",
+      "candidate": "comprehensive",
+      "path": "configs/sol/p1/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-p1-sol.json",
+      "historical_sha256": "6923e40d5f4f8f2f60db030d62ea59e0ece6a4ebb0bf08c5ab5aa3d7ba9b63c2",
+      "sha256": "69096e2162132de6408ccb76e312f70365cc2285c1ec26c509091f183ee7e130"
+    },
+    {
+      "model": "sol",
+      "case": "private-retry",
+      "candidate": "06g",
+      "path": "configs/sol/private-retry/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-private-retry-sol.json",
+      "historical_sha256": "1b36dc596af873a58d9c0e935a8209f7d49f36e98a2bb64e11f0633363811bd5",
+      "sha256": "41d9f157f3c1968c36a7b21f01ceedb86aacc65541712e97f1e3becc2bbe50e3"
+    },
+    {
+      "model": "sol",
+      "case": "private-retry",
+      "candidate": "shipped",
+      "path": "configs/sol/private-retry/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-private-retry-sol.json",
+      "historical_sha256": "d4ce43d881763ab0de47770adabff719ef89fad22c24280b9e388521f838f307",
+      "sha256": "84e50fde21f21f27312b77189754cd13cb4edb83bdba567e3cfa42678f664203"
+    },
+    {
+      "model": "sol",
+      "case": "private-retry",
+      "candidate": "comprehensive",
+      "path": "configs/sol/private-retry/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-private-retry-sol.json",
+      "historical_sha256": "c354885624bcf10e2897055b7454f8a712dcdd27dabda8789fd82e187107bda0",
+      "sha256": "978fe7b395261ddcc973f1258d041d20e961831dc45302f394dd3753dd3fbeaa"
+    },
+    {
+      "model": "sol",
+      "case": "webpack-sass",
+      "candidate": "06g",
+      "path": "configs/sol/webpack-sass/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-webpack-sass-sol.json",
+      "historical_sha256": "2ece8a9037cf4c2fdb32dac3ec970d8c00b2f8e76d747389bb2dcc1e669005a5",
+      "sha256": "419654ce467d9c5db7365700f49959833bf923edaf031005296547d969a8e90d"
+    },
+    {
+      "model": "sol",
+      "case": "webpack-sass",
+      "candidate": "shipped",
+      "path": "configs/sol/webpack-sass/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-webpack-sass-sol.json",
+      "historical_sha256": "a567e12b800a4880dae3b1f3cdd0a08d2469a260435cb749db5327961f3a8daa",
+      "sha256": "8a4e5b9dabfb9f55bd17a31454447fc138bbcc6da0d5de250b6f5220d7764d6d"
+    },
+    {
+      "model": "sol",
+      "case": "webpack-sass",
+      "candidate": "comprehensive",
+      "path": "configs/sol/webpack-sass/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-webpack-sass-sol.json",
+      "historical_sha256": "db4146d62f89cb6fdb1e5eb767f2dd585ac3744e6841d0a9953a461d1ab06c5d",
+      "sha256": "af82837b17e8d80cf99b90a2e3e566533ebfc604db43aeb23bd3f428512fc771"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-casual",
+      "candidate": "06g",
+      "path": "configs/sonnet/annex-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-annex-casual-sonnet.json",
+      "historical_sha256": "fe152f7ba3497e6d4cfa24353164bd2d05ff519dc53ac041f33dea0de648a171",
+      "sha256": "4e643842d9c5026c3895352ca2ce6cc620dcc29f2527a3ac5987bf2c6619abc4"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-casual",
+      "candidate": "shipped",
+      "path": "configs/sonnet/annex-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-casual-sonnet.json",
+      "historical_sha256": "b2c9e74195e1702e9748c3a48362960d02dac95a19f0aea90a8e8528e4839e1f",
+      "sha256": "92b1a83f1b25b0f3997fbacfb3bf1dda0b3c9f5077eee1e7b681bd5c019be049"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-casual",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/annex-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-casual-sonnet.json",
+      "historical_sha256": "f37f6e970bd6efb40e1abacf9267b68ff50b46c8de83d29eb6c0f617b10d471d",
+      "sha256": "7fdb3613332161158934169db858ae1882f426dfd78fd0ebecdebf1a5c079572"
+    },
+    {
+      "model": "opus",
+      "case": "annex-casual",
+      "candidate": "shipped",
+      "path": "configs/opus/annex-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-casual-opus.json",
+      "historical_sha256": "c8709679f8acff0de554b443879d284b71b0ae1f653f1e2d5a9c4033bc2b9072",
+      "sha256": "593a89b787cd44b6e24cac7e76c32fdabca98fdb71e49879615a8ecbe34af070"
+    },
+    {
+      "model": "opus",
+      "case": "annex-casual",
+      "candidate": "comprehensive",
+      "path": "configs/opus/annex-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-casual-opus.json",
+      "historical_sha256": "680e7498442fdc1c8d220b4a9699981ad52f5b2bf6df1a4c40813cc28206b61a",
+      "sha256": "2c0c8e022d08ad1d2e001cafa210eccbb8b4030bae781c7598651f0282e222c1"
+    },
+    {
+      "model": "opus",
+      "case": "annex-casual",
+      "candidate": "06g",
+      "path": "configs/opus/annex-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-annex-casual-opus.json",
+      "historical_sha256": "4a8636145c73baa14681a883408ad2c499f6b4fe91a5d6a5d44755022a1d05c9",
+      "sha256": "f9f2bebdb4e681ce5ac49d3ef6204d657125899330b881fd50ed6c13868e193a"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-neutral",
+      "candidate": "06g",
+      "path": "configs/sonnet/annex-neutral/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-annex-neutral-sonnet.json",
+      "historical_sha256": "22413eabcf13a065d19bdfef888fbb5f555d4a782aabc14f190b4570ad035172",
+      "sha256": "6c0b69efd7603bc9119398bd8afb35a7703bb07542300e761ea5970d9dc3e304"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-neutral",
+      "candidate": "shipped",
+      "path": "configs/sonnet/annex-neutral/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-neutral-sonnet.json",
+      "historical_sha256": "9e75f790f848e8a279a45126c213678fce57f8268bf996c7eeb17ab76f8cdac5",
+      "sha256": "fa9c9e65e7f2cb130cff809394e39b8bf95db319dfabfeae1c03b762221c6e78"
+    },
+    {
+      "model": "sonnet",
+      "case": "annex-neutral",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/annex-neutral/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-neutral-sonnet.json",
+      "historical_sha256": "2e1a1db07f0ca9299224f443b873acc3e5d301ae261cd103b4318ee1643aefff",
+      "sha256": "9c04d6989ee4d9f1ba731feeae701e843a37fdf492e1f6b427255adba5469d40"
+    },
+    {
+      "model": "opus",
+      "case": "annex-neutral",
+      "candidate": "shipped",
+      "path": "configs/opus/annex-neutral/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-annex-neutral-opus.json",
+      "historical_sha256": "674f0ef5855160d1f08dd9f58e956d0445e2bcb6520fb9cb2f0b228bb7c51f39",
+      "sha256": "c3690fde311e02067438d7cca0c006628060c8fd2ecb9d1c66164d6a1ed920d3"
+    },
+    {
+      "model": "opus",
+      "case": "annex-neutral",
+      "candidate": "comprehensive",
+      "path": "configs/opus/annex-neutral/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-annex-neutral-opus.json",
+      "historical_sha256": "aa9c68feea2ec6c71ec699401320d70c2cf8a23c5de80a48fb73f174af14cd25",
+      "sha256": "47d16e855fdf2c9eb3851a3158213b9bca92752953c8b2c05792903bba6532d7"
+    },
+    {
+      "model": "opus",
+      "case": "annex-neutral",
+      "candidate": "06g",
+      "path": "configs/opus/annex-neutral/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-annex-neutral-opus.json",
+      "historical_sha256": "a91f5a8582b6ac94e49d86d0e735242cfc569ec983b7b10dae46d43db28a1c13",
+      "sha256": "401638a1ff1bf2e66ef1ca09d12a59af24da0ec0e441f2ab79adc4751a85cf12"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-casual",
+      "candidate": "06g",
+      "path": "configs/sonnet/audio-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-audio-casual-sonnet.json",
+      "historical_sha256": "7d7ee08dae2678c618a51b7da1dfdbb0df4509c81ee48717b1c0e26f9b6fe034",
+      "sha256": "1cfab299c035b5f4069934ff5a6e01bb98c426b89e66789d4351a81119ab9905"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-casual",
+      "candidate": "shipped",
+      "path": "configs/sonnet/audio-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-casual-sonnet.json",
+      "historical_sha256": "a238022092c506a41469ebab0f1911dad396c78acad78c6ebca80e9625b2d8c9",
+      "sha256": "a49206acdd569644b1869a3bb4341e8f896f33b006b9aa8a5ab9dc170638ba1c"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-casual",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/audio-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-casual-sonnet.json",
+      "historical_sha256": "9cbeb2f58a01cf24bb10c5d415a68347612508b19eba85af6ecfd491e2b97da5",
+      "sha256": "f18f304aedc9a9bd0250d714ccb529e7b1f50c635c0182f80b6f7631422615d1"
+    },
+    {
+      "model": "opus",
+      "case": "audio-casual",
+      "candidate": "shipped",
+      "path": "configs/opus/audio-casual/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-casual-opus.json",
+      "historical_sha256": "f1d3b8028074e4bb9344017de094d922f211d6ad3ea6e057db090aacb7b9d9e1",
+      "sha256": "35a86865236c9555d0de554a9bb60bcb3721bba967387323ba9df434f8155eb5"
+    },
+    {
+      "model": "opus",
+      "case": "audio-casual",
+      "candidate": "comprehensive",
+      "path": "configs/opus/audio-casual/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-casual-opus.json",
+      "historical_sha256": "2aa591689351e2fe51e85dbd20ef1b8c65f9de2b0823f4024382aec7392ba7f2",
+      "sha256": "84758e3c97761cd3a68d62742bc6c68658f96b2f05453eb36976bdff9868fc00"
+    },
+    {
+      "model": "opus",
+      "case": "audio-casual",
+      "candidate": "06g",
+      "path": "configs/opus/audio-casual/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-audio-casual-opus.json",
+      "historical_sha256": "dd625edc78f325eeb325d4c3e4eb646976872eda4029587437a413b51b155bae",
+      "sha256": "d27c67bfbbe55a076ea0f8c1edef40a3511b9bb38cbe87e31463acc850b2826f"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-plan",
+      "candidate": "06g",
+      "path": "configs/sonnet/audio-plan/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-audio-plan-sonnet.json",
+      "historical_sha256": "f9320e81556829e0583fee1d7a49b028baf93f7ec01d701b3215c75fac0bc8d3",
+      "sha256": "f56d53c11f9c4103e211233f6461a0012a3b3db88fe33b31d19e5a22d1e80b5b"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-plan",
+      "candidate": "shipped",
+      "path": "configs/sonnet/audio-plan/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-plan-sonnet.json",
+      "historical_sha256": "40af7123f79f90eed2c27f1e03d22df50e503dc4d5ff7359b5d95c82fd28c0ef",
+      "sha256": "9c048c461c32df12f525a0fbd85edec3742819397bd73490e01618018899e26a"
+    },
+    {
+      "model": "sonnet",
+      "case": "audio-plan",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/audio-plan/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-plan-sonnet.json",
+      "historical_sha256": "8a7c10a7fd7645d8f8e14b22f7afc303862ad155221fbef6f6de3ed06d72b096",
+      "sha256": "1f74e14943d89ee32d8c55c393bb8686bb153f8e24c66067c3e047ad084adc76"
+    },
+    {
+      "model": "opus",
+      "case": "audio-plan",
+      "candidate": "shipped",
+      "path": "configs/opus/audio-plan/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-audio-plan-opus.json",
+      "historical_sha256": "6a7f81835f4d6ad5349265449467f7c8118d6b65e7f68f721d2c8f2943039257",
+      "sha256": "c9ee4e5a1cac4bf2092774048f78718f0dd0b0cd1cfd21fe35aca775a1115de2"
+    },
+    {
+      "model": "opus",
+      "case": "audio-plan",
+      "candidate": "comprehensive",
+      "path": "configs/opus/audio-plan/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-audio-plan-opus.json",
+      "historical_sha256": "5fe9da861ff9102d7ac9311ad09ef8bb3a24f222528c3559310f498d6ceed336",
+      "sha256": "c6f13acd4019e73cb6a2d19976923a5b2587ea36711e99e47a196a09eee4977b"
+    },
+    {
+      "model": "opus",
+      "case": "audio-plan",
+      "candidate": "06g",
+      "path": "configs/opus/audio-plan/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-audio-plan-opus.json",
+      "historical_sha256": "0441e0530eb149d05706b1d5f1d16e39b17f258e45aaf3c6b0a3557a85fc9b37",
+      "sha256": "6aa29cc663f09b440e8553e541ec3d57c39e7bdf30a484a3f6a63f388113dfe4"
+    },
+    {
+      "model": "sonnet",
+      "case": "cli",
+      "candidate": "06g",
+      "path": "configs/sonnet/cli/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-cli-sonnet.json",
+      "historical_sha256": "130954dd4aae5705147dcd29da574173b028aef2c7cc7d8b9c6c5c9c4689e687",
+      "sha256": "69da267578bbea5412c052b0319ddf4f895ba450898f27c33a869553efd4ecd2"
+    },
+    {
+      "model": "sonnet",
+      "case": "cli",
+      "candidate": "shipped",
+      "path": "configs/sonnet/cli/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-cli-sonnet.json",
+      "historical_sha256": "389684abc170b1dd4b61d8aa99ca3b16556f2d09a4da247b0257196ed74356b9",
+      "sha256": "4aaee88300cdf58360afe8a7c38d328ccae2c2b53adb47c393d800e8dcb38aab"
+    },
+    {
+      "model": "sonnet",
+      "case": "cli",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/cli/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-cli-sonnet.json",
+      "historical_sha256": "478d581ffa29f071905144e111a7f5c61c06029865e38d88b1355cc94d57e9ca",
+      "sha256": "4adf916a875b23f0be2e83fe3073eed8829e8b4c71f0bccf1005d59b01dc677b"
+    },
+    {
+      "model": "opus",
+      "case": "cli",
+      "candidate": "shipped",
+      "path": "configs/opus/cli/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-cli-opus.json",
+      "historical_sha256": "69f4bdeebdfa47d25be808f20e3525fd6349a2ab3bf8a1708ec28951b0f8a074",
+      "sha256": "d24d4a3e3bfde8383f31b7eca71db0033b81d55d65e87708dcdf65c5743c768b"
+    },
+    {
+      "model": "opus",
+      "case": "cli",
+      "candidate": "comprehensive",
+      "path": "configs/opus/cli/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-cli-opus.json",
+      "historical_sha256": "dfb5a0f87c089c870d3147b4ac35b1890e8227ea8ef6994d3e66c315702d21a0",
+      "sha256": "5741adf137f3b54047fe84ad9ef6c849e39ad0d131fe5ae4bdcb81b2d3459fb3"
+    },
+    {
+      "model": "opus",
+      "case": "cli",
+      "candidate": "06g",
+      "path": "configs/opus/cli/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-cli-opus.json",
+      "historical_sha256": "5af5a1e842b2f9cc23f72baa8b6ab0eaddef7e4560786d1dc489d31ee284687c",
+      "sha256": "74de7b38300124b6c20b7c3679c5a4d291dc47778641acd3a61995ee010ffbaa"
+    },
+    {
+      "model": "sonnet",
+      "case": "config-handoff",
+      "candidate": "06g",
+      "path": "configs/sonnet/config-handoff/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-config-handoff-sonnet.json",
+      "historical_sha256": "0839fa0523fa158735611aa31914f0ea1b88eb52ddfd11536798f4999d87ad5f",
+      "sha256": "7c707647114f8ed6eb5ab5aad4f98551c1864633b5b15ca0bd1246d20e03c862"
+    },
+    {
+      "model": "sonnet",
+      "case": "config-handoff",
+      "candidate": "shipped",
+      "path": "configs/sonnet/config-handoff/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-config-handoff-sonnet.json",
+      "historical_sha256": "691d337c606928437a931f986b9b4c04868297c402d8ec1e9409ec1805a9b0c8",
+      "sha256": "7f40eb00dba18565710f04bf5374704247a4d1b6ab7d9429f9e08323f8cfc3eb"
+    },
+    {
+      "model": "sonnet",
+      "case": "config-handoff",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/config-handoff/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-config-handoff-sonnet.json",
+      "historical_sha256": "92b4dbf312231904b50598c3676202c0bc0fa8b5a4dd4ef9b3e404cf42c9ae66",
+      "sha256": "2cda31e2df8b8ba410a665646bd964beafea18818605b5ec0a326c53086c2cdd"
+    },
+    {
+      "model": "opus",
+      "case": "config-handoff",
+      "candidate": "shipped",
+      "path": "configs/opus/config-handoff/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-config-handoff-opus.json",
+      "historical_sha256": "9fc94227f5d824305e45dee2925c25dca58e513ad635a563280cb97001fd24bc",
+      "sha256": "6126bb3adf68ab85087c39248d9a01a5e5b753e602a72eebdc92e000963bf83b"
+    },
+    {
+      "model": "opus",
+      "case": "config-handoff",
+      "candidate": "comprehensive",
+      "path": "configs/opus/config-handoff/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-config-handoff-opus.json",
+      "historical_sha256": "e9548936698c1905534f097edda8f9df5bc7ae290ce11cc74e2c6c2510ee1ef8",
+      "sha256": "e6178d24a93a020e1c5cb39d5f47b56bb3461f31383c6eddb61a27343535b183"
+    },
+    {
+      "model": "opus",
+      "case": "config-handoff",
+      "candidate": "06g",
+      "path": "configs/opus/config-handoff/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-config-handoff-opus.json",
+      "historical_sha256": "0a87119bc6a31cec22aa205d26d83eed6ef51d6e994e9dd41f2f292fee1948ac",
+      "sha256": "f2f54929f463859e4e02bfde809b73bc7b832d185b5c8385b59cce5813148ef7"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-01",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-01/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-01-sonnet.json",
+      "historical_sha256": "52a0967febb49817c4324307dcdfc1f8ebd5c92497da8cd081d7b4a52b87c608",
+      "sha256": "47edec4dca6bd7db0070a860916d1d152cdbe9cdb85ac7b8b0288f994a360f79"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-01",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-01/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-01-sonnet.json",
+      "historical_sha256": "a1d215eeee0bd1135bd3370c2d0b77aed2a592a557a278028865adf0d62ca551",
+      "sha256": "f1b305f3fc3507e45b795410c5c765985757ebfcc7014dbfee07e7c842294bd2"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-01",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-01/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-01-sonnet.json",
+      "historical_sha256": "f59def8ad0c5d5c9954ffa2f818f30fe72be5da5e2ab959359e0814f9cc3b8f9",
+      "sha256": "255260b9de963d601ff6d6144ae7d4f9ff0f0a54752e02f8365ffe70ed172216"
+    },
+    {
+      "model": "opus",
+      "case": "dr-01",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-01/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-01-opus.json",
+      "historical_sha256": "bd2c17d5c1f5a9c171345217be7cc432c50fa691bf5c6ece982f20bad089bcdb",
+      "sha256": "4109f6ef11a28d4b49a2ca90beb73b781d34511f6e434c75fa098e8b775d6f7e"
+    },
+    {
+      "model": "opus",
+      "case": "dr-01",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-01/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-01-opus.json",
+      "historical_sha256": "b3d8d0a2e13c1e0b2523a62c7fbda14db7b8f8b959981913468027e0ddaccf6b",
+      "sha256": "617e598a7bb17864b5d6c31f5d36bc50ddc69c78273d6d5a2e2b2ca5b7e215c5"
+    },
+    {
+      "model": "opus",
+      "case": "dr-01",
+      "candidate": "06g",
+      "path": "configs/opus/dr-01/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-01-opus.json",
+      "historical_sha256": "18e57c320bfafb9e1bf3b268b3128442022205a91bf9c282b6aa35823b0f3284",
+      "sha256": "1e6ddd26c31cddd9dc502b267df17347de8dffabb2a032b95fb029426f40e388"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-02",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-02/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-02-sonnet.json",
+      "historical_sha256": "f893486873502fc5b28e4ded44ffb9e79c370c3744b6e4529d688913bb1e9017",
+      "sha256": "cfeff0657796aa07f0a25b55f65d2a27db23585dc46db9452a6bef765212dec9"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-02",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-02/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-02-sonnet.json",
+      "historical_sha256": "60ec92b538a4f4f88b18a8cb04e8aa848382e022e8e1edd48f003b9abbe0f55a",
+      "sha256": "6b8a53b49c92f76cc11c56e8c1dadbbf75c0f527dc37bc1f11e9a5f2aa62988b"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-02",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-02/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-02-sonnet.json",
+      "historical_sha256": "ec3c9a36b2933d68b4b9dd5d13e0704313107bc1c172fc68b634e8b9cc62626e",
+      "sha256": "9d71481f1e795b66822fa280bb6418ce72a269575ed8cea19b059618a2fa58ad"
+    },
+    {
+      "model": "opus",
+      "case": "dr-02",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-02/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-02-opus.json",
+      "historical_sha256": "b806ca53d6c78b82e7b40498b3528beda0a0798f4186bfaae0c43b6a9b94c211",
+      "sha256": "4f99f4d4cca6c7241aa44a8482bcb3bbc5244c74f91104d6bccfff584088c082"
+    },
+    {
+      "model": "opus",
+      "case": "dr-02",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-02/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-02-opus.json",
+      "historical_sha256": "6497182812468925f0c7e52a6fce66f93ba1f598f0b7e247aa2d559f258c5d23",
+      "sha256": "08ab5f52bf3897e3ef66336bc9d7f7ba8bd32c638754e5f77f859b6828b9986f"
+    },
+    {
+      "model": "opus",
+      "case": "dr-02",
+      "candidate": "06g",
+      "path": "configs/opus/dr-02/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-02-opus.json",
+      "historical_sha256": "fe413f4326ccdb4dea96f3eee29b1ba09a9daea505ed476b7bf5e98a1188fbab",
+      "sha256": "c59634ca28bfb8c0cdc107b29a9da17fb4902b44c6b9c11ab9ca81f4bb9689b3"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-03",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-03/06g.json",
+      "historical_config": "skill-studies/disciplined-research/compact-06g-direct-discovery/dr-06g-r1-dr-03-sonnet.json",
+      "historical_sha256": "e2af826c2d3ad087500de8754eb935bb38a159e30507e0d4975365ed37ea30c8",
+      "sha256": "5d401732d6905132631af40fb961b602601ccc4ea4cc05b9d45b1537a20fb555"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-03",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-03/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-03-sonnet.json",
+      "historical_sha256": "c9b09f1fd9894b8c3bef5f141926c946da7b85101684219b49dea9370c32badb",
+      "sha256": "a4af5ce6b60c1f3a1fad1d7fbad25eb7961bd643344794e66e2bc79fe6971aa4"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-03",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-03/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-03-sonnet.json",
+      "historical_sha256": "49628ecc61d2b8a87b2d0df836f5f89835d7d60d74e4e3222f11e227714e70e2",
+      "sha256": "0a73c82690e6c523fd4039c976224e85f0451d5eac0897e85cd13b82745b3b0e"
+    },
+    {
+      "model": "opus",
+      "case": "dr-03",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-03/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-03-opus.json",
+      "historical_sha256": "59605cac30abd6b9ab886732ca5430a21ae877f40c6e58cd385cd1d27c6281e0",
+      "sha256": "c003344676f08282dc53be87c6cca8ab8a3425878a9f9c342206692f439e4d22"
+    },
+    {
+      "model": "opus",
+      "case": "dr-03",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-03/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-03-opus.json",
+      "historical_sha256": "dd91bf98f18f997204b42f9d939e9383bd55d84e8540b677093082a0c7a51cb3",
+      "sha256": "ea6592073140061ab48b12e87d0265f04ebd7a5a80ad946779e26caf579946db"
+    },
+    {
+      "model": "opus",
+      "case": "dr-03",
+      "candidate": "06g",
+      "path": "configs/opus/dr-03/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-03-opus.json",
+      "historical_sha256": "0f43be7d29d4501799fb7215e50759f3f758d9a52abd9b8c919413c52e478a83",
+      "sha256": "70ac59e422eb5cbb04b2e0ac6b2409448b1c8d1092186b6c007036f130b7c23f"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-04",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-04/06g.json",
+      "historical_config": "skill-studies/disciplined-research/compact-06g-direct-discovery/dr-06g-r1-dr-04-sonnet.json",
+      "historical_sha256": "e0cdbfe4bda4af8626d5524e1831a319071232b89e6dd462f9905c3c87ec4ce6",
+      "sha256": "e07149300a32240b3cdb9d714420100b807a61935d5f623804f4ae37258d013d"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-04",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-04/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-04-sonnet.json",
+      "historical_sha256": "2af5a95c960da981e2c5680adccddade176a056ea470fb180a4f71f42f946acc",
+      "sha256": "3aecb0abdb1257905e96be03019f9bc4d73017b68f327441efa6992dd25d4c4b"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-04",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-04/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-04-sonnet.json",
+      "historical_sha256": "36028eab7ef3acf10660aeb7e00fa9ba6f2f09d233232c907c84627660bda22c",
+      "sha256": "f55adb6d02cc5e64b56c0e4014f0a09b8cc92cff2a4ed28d9ad6592156b383fd"
+    },
+    {
+      "model": "opus",
+      "case": "dr-04",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-04/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-04-opus.json",
+      "historical_sha256": "051010c97de1bb23952b85196e086dfa2b52f9dd420b896849b2379eae0bf6e3",
+      "sha256": "95ce56dd0a96c832861c8ed2b13a921cfe1bb0861550bf10896dfdd3d9a2e7ae"
+    },
+    {
+      "model": "opus",
+      "case": "dr-04",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-04/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-04-opus.json",
+      "historical_sha256": "5ed0b2315afaba67814b4db50aa635464883f723f53c8ad5191f6c6015d349fe",
+      "sha256": "9811366e6b42d8f1de174090fc01db8af26944525a3d5a9b39410677801f1b80"
+    },
+    {
+      "model": "opus",
+      "case": "dr-04",
+      "candidate": "06g",
+      "path": "configs/opus/dr-04/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-04-opus.json",
+      "historical_sha256": "0d0df97b3ea3c553482ce39a3806189f8f0187921d7a60995b31b67a16ef9ffa",
+      "sha256": "2232cb45276166d2361e3d44d7cc2ac2c2b6c4a518255868e1790a5547197d8c"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-05",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-05/06g.json",
+      "historical_config": "skill-studies/disciplined-research/compact-06g-direct-discovery/dr-06g-r1-dr-05-sonnet.json",
+      "historical_sha256": "6c42af72666a6d9c7d6d07abf571a3a1c6f80bc859a2f5ba030dbdc8796a3fd6",
+      "sha256": "bd5d8abfb16af6999e1fb310e880b0b0d47aa9d245f05b7863455e169797dd25"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-05",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-05/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-05-sonnet.json",
+      "historical_sha256": "fed17a3b7592c6ec85320634314f72459ff40a30e3d880f0e8cf38e75aed1db9",
+      "sha256": "849debaf49af20ae7078dde052d9366f74bb1d6971721b8c7c1eccbbaae327c5"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-05",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-05/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-05-sonnet.json",
+      "historical_sha256": "7688353bc5d07c442893eb926d59cd8a2dbe510743ba44b59b5fe3f4dfc11ddc",
+      "sha256": "b4d5f4bd83178bba411ebd14124b42e00b3942d13b60c8858958dea5c96523a1"
+    },
+    {
+      "model": "opus",
+      "case": "dr-05",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-05/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-05-opus.json",
+      "historical_sha256": "100c5d61d478ec7bd3239f3d496fe3d8f9b7fbaba07cbf8b13e25b7726f9cb93",
+      "sha256": "d9702affcd3d12e7071bae1259d3bee4f6c941c44f31604c60cd3d1ebde039e1"
+    },
+    {
+      "model": "opus",
+      "case": "dr-05",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-05/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-05-opus.json",
+      "historical_sha256": "08ce2406f2bb4a7579d5ad10bc6fa7bac02e681da35cdf06262a4001f988d7b5",
+      "sha256": "a09305bc74f4545b20b93694ca7bb2cca95385c7c0ef178099834381a6dcc976"
+    },
+    {
+      "model": "opus",
+      "case": "dr-05",
+      "candidate": "06g",
+      "path": "configs/opus/dr-05/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-05-opus.json",
+      "historical_sha256": "15bb9220cfff8434428bd2c8f08e7be514a02db3a1401d9a2db8fecda97ef394",
+      "sha256": "3decdd94d9785119ca60b5de881c6c3a895c7cc562720159cab087990aacf785"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-06",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-06/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-dr-06-sonnet.json",
+      "historical_sha256": "bca8fa59e4663bda0774de191db8784212a75c81afd30497c7319ee0e9a7a911",
+      "sha256": "016bfc51d07139e857d3c6f822b3b89eb74c97083c9ac9c72e1f56fd29c02f20"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-06",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-06/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-06-sonnet.json",
+      "historical_sha256": "1ae3b4710c21a11bc411c268836001aba9a32ba9059adeb2a2c073e8b07ed26d",
+      "sha256": "ef2c225abd5e9d7c150f26ac576c7acf9b2709f27ed5c1f5b50b16835e658966"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-06",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-06/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-06-sonnet.json",
+      "historical_sha256": "4fc5f2fe1db1ded870cf01a599eb127953a500774cc10617001b3d89057efaa6",
+      "sha256": "7dd9035dbe7084e1048cad63706dc84d899729b929de408ed63cb24d26f69928"
+    },
+    {
+      "model": "opus",
+      "case": "dr-06",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-06/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-06-opus.json",
+      "historical_sha256": "4879730b60cc24d06b9e169278aeec7f7bff71de96c0b53fa32fab7f380c5ed6",
+      "sha256": "ec8886535618de2f609415c301a0670dbdee78d3d9f681161a2faee23c6727f9"
+    },
+    {
+      "model": "opus",
+      "case": "dr-06",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-06/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-06-opus.json",
+      "historical_sha256": "be6a70a37af4d44d9fbfe80e7e3ca66a3b93cbf3a87049a715a5145123a0fe89",
+      "sha256": "4ec58139ea335e3433e566501dddff069c331c4f7fc2771ba39670aeb4c01691"
+    },
+    {
+      "model": "opus",
+      "case": "dr-06",
+      "candidate": "06g",
+      "path": "configs/opus/dr-06/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-06-opus.json",
+      "historical_sha256": "095ba3a3fac82ef0cfa69ddf9aa0c5ea7100f728ea7e728d48d98f7e670421d5",
+      "sha256": "13c0ecbaa96d8f086e6b4a4aaa4edee8c58b3b48ab57ff2d824630e61e517581"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-07",
+      "candidate": "06g",
+      "path": "configs/sonnet/dr-07/06g.json",
+      "historical_config": "skill-studies/disciplined-research/compact-06g-direct-discovery/dr-06g-r1-dr-07-sonnet.json",
+      "historical_sha256": "c5ff8d08835e8a5aa207ee6c782fba09f350d70de83c09345c72dd95bcb644bc",
+      "sha256": "d6d720617cd46cf42768d875feffa7d749d5f97cae18e1b039f8228d40cde255"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-07",
+      "candidate": "shipped",
+      "path": "configs/sonnet/dr-07/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-07-sonnet.json",
+      "historical_sha256": "e16b9c7a30f20ac1ed81a7acc50c8ac85e3fef7d6336cf4a477172a37179817c",
+      "sha256": "5cc0d3c86e3b749433c2f18895b1ea3408829de92cc78e1c634d65fda56ccfd1"
+    },
+    {
+      "model": "sonnet",
+      "case": "dr-07",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/dr-07/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-07-sonnet.json",
+      "historical_sha256": "f7feaaeb10ffe2631df3cb777135923df64758e352ac95b15c347c5b6d63d669",
+      "sha256": "53e847a7149a4f2248cf9f0941d2739888feb464990667095b3700c2f3337efe"
+    },
+    {
+      "model": "opus",
+      "case": "dr-07",
+      "candidate": "shipped",
+      "path": "configs/opus/dr-07/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-dr-07-opus.json",
+      "historical_sha256": "48048326a0997eb1f333f2a2fc4ac1987791081696d263add85a3502f67e7949",
+      "sha256": "5d2660db55b9d23382a82c6255e57352a7a2acecddb660f777f2fe7c0aa949c6"
+    },
+    {
+      "model": "opus",
+      "case": "dr-07",
+      "candidate": "comprehensive",
+      "path": "configs/opus/dr-07/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-dr-07-opus.json",
+      "historical_sha256": "867538d87604d5ed20398aeaae76e2b37791710a22dfe8ec268bce4cbf0d75d4",
+      "sha256": "053f186f416ad31d6f7e73429d5a0d3d5f40e72302693e9157145681ff6c8192"
+    },
+    {
+      "model": "opus",
+      "case": "dr-07",
+      "candidate": "06g",
+      "path": "configs/opus/dr-07/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-dr-07-opus.json",
+      "historical_sha256": "898cd1b9a920a72990d478915496b9b7d3c8f7aec328e141cc3b917374b97bd5",
+      "sha256": "ffe4593830682ca4c2c49eb8c520cef426a28468f92153884f57be58a2047681"
+    },
+    {
+      "model": "sonnet",
+      "case": "hall-minutes",
+      "candidate": "06g",
+      "path": "configs/sonnet/hall-minutes/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-hall-minutes-sonnet.json",
+      "historical_sha256": "15fccda94818e316612e9c20806f7910345d8be02d1db60487b5f5d856b29b35",
+      "sha256": "d5110435b8855a6cb7efc018516f643b7ca7b0413cb6fbeb76b65846660f589c"
+    },
+    {
+      "model": "sonnet",
+      "case": "hall-minutes",
+      "candidate": "shipped",
+      "path": "configs/sonnet/hall-minutes/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-hall-minutes-sonnet.json",
+      "historical_sha256": "ecab43d479a5cff3dbdf448248d38a506be1b78c9ec3abf33cde75271315d32a",
+      "sha256": "6498c38eaf68aa8840fcd232765ca5d15947f7c81580b2630ab239c7cd4ef408"
+    },
+    {
+      "model": "sonnet",
+      "case": "hall-minutes",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/hall-minutes/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-hall-minutes-sonnet.json",
+      "historical_sha256": "2484ecdebda690800a29764441451a4c84010d603055fb96f4300e86f82909f9",
+      "sha256": "8f380ab71bbf78998f54d589bf722a73ee6cd6ff4a2376f49aa499d26b82a6fa"
+    },
+    {
+      "model": "opus",
+      "case": "hall-minutes",
+      "candidate": "shipped",
+      "path": "configs/opus/hall-minutes/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-hall-minutes-opus.json",
+      "historical_sha256": "427137ca464ee67ae843a71e66fad504d0f6032550760a8e977d86c1fe47a1c8",
+      "sha256": "888edfade48cbc54069f6104cac4de197dd6cc0701daa700a69ed50715bc71e7"
+    },
+    {
+      "model": "opus",
+      "case": "hall-minutes",
+      "candidate": "comprehensive",
+      "path": "configs/opus/hall-minutes/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-hall-minutes-opus.json",
+      "historical_sha256": "10644b17c36bc0c34754aec2adfb8c4ac149db45d40703c357df01427b389ff3",
+      "sha256": "4ddb9ab2a058af63cc4aa88b22834fa3eaefe32d266e8cab6d4d71d8f33b3606"
+    },
+    {
+      "model": "opus",
+      "case": "hall-minutes",
+      "candidate": "06g",
+      "path": "configs/opus/hall-minutes/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-hall-minutes-opus.json",
+      "historical_sha256": "cab230a49df70cbe15c77b307a5a4169e064eb11b6e6e3f42336f6bc67322708",
+      "sha256": "1b0366b7b2922d500f824e793512cab7f6f2abb63d82fa74755b625d7eacab01"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-bounded",
+      "candidate": "06g",
+      "path": "configs/sonnet/library-bounded/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-library-bounded-sonnet.json",
+      "historical_sha256": "5630900ffbba00af99ef54386324a78ce0fabe542378084890bcb938e747c6ed",
+      "sha256": "265ed8e72d8bb8095ca8ac3a7ee8e0248db7852dd89d5e2cf55a9071a1806bcf"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-bounded",
+      "candidate": "shipped",
+      "path": "configs/sonnet/library-bounded/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-bounded-sonnet.json",
+      "historical_sha256": "d9db0781353c6b913d28e5c81eed480c7cc2bf74aef8eac571dd038dae6f7426",
+      "sha256": "03bce3976fa6762f77d89a70e43869385347aa0fda739e9e803d5a4b3e32a563"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-bounded",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/library-bounded/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-bounded-sonnet.json",
+      "historical_sha256": "421132cb093195d0f5c4d0454fc2d8a6beb1da4ad0128dc82cbbacbe8d7fa460",
+      "sha256": "3899330860d7d61e60087911d6725e7a88c43a81abcedcb91a60ad647157252e"
+    },
+    {
+      "model": "opus",
+      "case": "library-bounded",
+      "candidate": "shipped",
+      "path": "configs/opus/library-bounded/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-bounded-opus.json",
+      "historical_sha256": "3344ce33d24273c4d61a234813ed14b8b02a603edbe26ae30ce7654ea9cca6f1",
+      "sha256": "c64866aa219f023aefda1a87c0acdbc34dc69f200b3d9ddcbdd4ab0d96a467ed"
+    },
+    {
+      "model": "opus",
+      "case": "library-bounded",
+      "candidate": "comprehensive",
+      "path": "configs/opus/library-bounded/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-bounded-opus.json",
+      "historical_sha256": "34f169b6581b1da44468c56dd2473bb66818c4e63c4df61798b177af69467784",
+      "sha256": "e0af0884afac59c71ad47609b367a4163b3e7519e59e0403bba78d62a4722e63"
+    },
+    {
+      "model": "opus",
+      "case": "library-bounded",
+      "candidate": "06g",
+      "path": "configs/opus/library-bounded/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-library-bounded-opus.json",
+      "historical_sha256": "431b07f1c3eceea508d550e720e9b2276d717fe38f814729c73f8d21eb5cc277",
+      "sha256": "f465b43e137166afb0066b10be31da280d2111d78664edebb0e0b3e300a9ac8c"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-options",
+      "candidate": "06g",
+      "path": "configs/sonnet/library-options/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-library-options-sonnet.json",
+      "historical_sha256": "1a30c73601e0a3f48b49d0fc15522292fd14596279685aedf4c74aa1d0ce7d3b",
+      "sha256": "fa0eeafba0691e50636f50401bd44e27e8000573c44b6696895364e3e15d82ae"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-options",
+      "candidate": "shipped",
+      "path": "configs/sonnet/library-options/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-options-sonnet.json",
+      "historical_sha256": "4f7d42e0e9c5c25fe5d9b37785fd36ee13c15a04200f84349cbfb9c00bf669cb",
+      "sha256": "5b5f86d2f0b71546e1a5e81a75af787aeb48e2edaf7d293e13483799c5b8c1e9"
+    },
+    {
+      "model": "sonnet",
+      "case": "library-options",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/library-options/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-options-sonnet.json",
+      "historical_sha256": "c72a1962157bba632b6ccae41ef02fe70e7389479202802ddfc28e48687fc932",
+      "sha256": "2327f17bac129daa09c97d7d31b569ec4b072adaaa23c820203d851b4795e9a5"
+    },
+    {
+      "model": "opus",
+      "case": "library-options",
+      "candidate": "shipped",
+      "path": "configs/opus/library-options/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-library-options-opus.json",
+      "historical_sha256": "8f5c600d99cc62d26e4d8b8217520fe720966e12ba1f0c8dbfc4d90b286b176f",
+      "sha256": "e9fb5191b151ad58f3341be6f36f17592ade387d0eed42ebf1cb1f631a7793c2"
+    },
+    {
+      "model": "opus",
+      "case": "library-options",
+      "candidate": "comprehensive",
+      "path": "configs/opus/library-options/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-library-options-opus.json",
+      "historical_sha256": "f79111caf0d9e3548abf4fce8a1295730b06a0a8c6ffd7237a93c3dfd60496b2",
+      "sha256": "9f00ddc38b61ed108fa9970a98823517ed2d4467a0ba99ea5439aa4ed9931fe7"
+    },
+    {
+      "model": "opus",
+      "case": "library-options",
+      "candidate": "06g",
+      "path": "configs/opus/library-options/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-library-options-opus.json",
+      "historical_sha256": "406613a5983d05892d7a5022cdf79908fc4e6b868fc2d4a8923010511cf75f53",
+      "sha256": "919aeb858e84efdc61f6de4bd334cab3d153cbcf7868aa98164ef7769bf255e1"
+    },
+    {
+      "model": "sonnet",
+      "case": "mac-audio",
+      "candidate": "06g",
+      "path": "configs/sonnet/mac-audio/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-mac-audio-sonnet.json",
+      "historical_sha256": "26aed2a965418222e21774c7e483ea5bb023218727a18321c57b855c50469ce8",
+      "sha256": "2550ef95375d1ef6d6cdf2a40f4ec2e8e671c141eddc7122e2f365041325697b"
+    },
+    {
+      "model": "sonnet",
+      "case": "mac-audio",
+      "candidate": "shipped",
+      "path": "configs/sonnet/mac-audio/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-mac-audio-sonnet.json",
+      "historical_sha256": "13a1266013d426bf76d7a19441f6fd4730dd7c838b9bb7262a442bd9b0978ba8",
+      "sha256": "50ff2a67669e671949a1a48f2786584ad8ac3cd2868341faee5cdd0af3a8ddce"
+    },
+    {
+      "model": "sonnet",
+      "case": "mac-audio",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/mac-audio/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-mac-audio-sonnet.json",
+      "historical_sha256": "98f1cb142402835de42128bfd4cc3ac666214eba62051d19e0c33e999ed3c330",
+      "sha256": "88759bfa5af7893ef34c56137260f94ac1d327dfea66203842ab4eba35e20c6a"
+    },
+    {
+      "model": "opus",
+      "case": "mac-audio",
+      "candidate": "shipped",
+      "path": "configs/opus/mac-audio/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-mac-audio-opus.json",
+      "historical_sha256": "1eb949d6928d7ffaf19701fdeac0d8460785894ee61e5c161647921ee9cfba1f",
+      "sha256": "8c3fbb57ea11ca9901cbfa6a24f10ca5714c46d7b995ac4c8e8e7b793761f96c"
+    },
+    {
+      "model": "opus",
+      "case": "mac-audio",
+      "candidate": "comprehensive",
+      "path": "configs/opus/mac-audio/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-mac-audio-opus.json",
+      "historical_sha256": "98584828d80479e0a2632725d5395db6b8f51c488984b64659482e09835c752a",
+      "sha256": "b23e28a4e11b2f2ce4cc338a2bd73f27fadc7d4959aba319fb7e0ffa4b7a8e08"
+    },
+    {
+      "model": "opus",
+      "case": "mac-audio",
+      "candidate": "06g",
+      "path": "configs/opus/mac-audio/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-mac-audio-opus.json",
+      "historical_sha256": "796b13e3eff6d191be1ab34b025d70dadda3acf8cdc2803b16f1eb5d2cd1dd94",
+      "sha256": "c52f5f3f9733d62a641ee74748d61b4e1e65ddfc4e7c0d0a820d082e7957432c"
+    },
+    {
+      "model": "sonnet",
+      "case": "p1",
+      "candidate": "06g",
+      "path": "configs/sonnet/p1/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-p1-sonnet.json",
+      "historical_sha256": "c07c0338ec4b285a709cd7651b67dd1d33e8781da73258df05376c489a043b42",
+      "sha256": "b27d2b999b35156af32cffc1669fe4494cfff60802057aecc2cfcde47341ed84"
+    },
+    {
+      "model": "sonnet",
+      "case": "p1",
+      "candidate": "shipped",
+      "path": "configs/sonnet/p1/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-p1-sonnet.json",
+      "historical_sha256": "a86528d44e934461abbcc9a15e8831efb7c6532cc16658b226f7b07bf71fb9a4",
+      "sha256": "112b0b8e655a3ea3e1993615cc78c68844fd79af5f88077ea666c547781e8e88"
+    },
+    {
+      "model": "sonnet",
+      "case": "p1",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/p1/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-p1-sonnet.json",
+      "historical_sha256": "7881f284571fb5d6cfd79d688d62d0cced3b66a045255b558426a56c2d2a2b53",
+      "sha256": "10735bbe54396c2a29fc247057108efdaee3579ba6c08bafaa788e8886cb67f8"
+    },
+    {
+      "model": "opus",
+      "case": "p1",
+      "candidate": "shipped",
+      "path": "configs/opus/p1/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-p1-opus.json",
+      "historical_sha256": "3fdb5d75191cda6a6c46b5a7c77ff665ca598ad9cce31c869c6e9f67d3565c2a",
+      "sha256": "b186ae424ed6225b5139822c95393106be4ecee4a892063411da914b337f0901"
+    },
+    {
+      "model": "opus",
+      "case": "p1",
+      "candidate": "comprehensive",
+      "path": "configs/opus/p1/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-p1-opus.json",
+      "historical_sha256": "f2afc06d0f83055759e971486ef069a69353738fa3c3cb563283000d022b5562",
+      "sha256": "41acf833d7b26d61a5e5a93121ddd724305624549205ef432297291ba9aa4d7b"
+    },
+    {
+      "model": "opus",
+      "case": "p1",
+      "candidate": "06g",
+      "path": "configs/opus/p1/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-p1-opus.json",
+      "historical_sha256": "1d87d024aa200ed28595e725c8f80281ee907cdb9739ddf38d07788c5e199358",
+      "sha256": "b005a260b4782877e50960ef67d7fa0f7935e2896501b9d32c6cb853dd570a5c"
+    },
+    {
+      "model": "sonnet",
+      "case": "private-retry",
+      "candidate": "06g",
+      "path": "configs/sonnet/private-retry/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-private-retry-sonnet.json",
+      "historical_sha256": "cd498575721e321214af58d67e71e0d8420b0a42281b6baa78b26a55ead3c872",
+      "sha256": "ec79c879d9bdca15a3c6e580a0d207f3960889201916c62085158b9f6eae8a6f"
+    },
+    {
+      "model": "sonnet",
+      "case": "private-retry",
+      "candidate": "shipped",
+      "path": "configs/sonnet/private-retry/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-private-retry-sonnet.json",
+      "historical_sha256": "26cda02fee1dffc56c12f4305fa1dcc7d91208c8021c5724cf5ccb1c8c7975be",
+      "sha256": "321ba7717bd33091989159b8fad93b4ee826d7422ad1f4b0ea38387e470055e5"
+    },
+    {
+      "model": "sonnet",
+      "case": "private-retry",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/private-retry/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-private-retry-sonnet.json",
+      "historical_sha256": "391e3c289d0572f390315f1095fe322714b0beebbe56ca6002bfd172f455ec6b",
+      "sha256": "856a94258c3e1f0137f803fec4a6f4bbdd16b14186990da173df570829da69b6"
+    },
+    {
+      "model": "opus",
+      "case": "private-retry",
+      "candidate": "shipped",
+      "path": "configs/opus/private-retry/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-private-retry-opus.json",
+      "historical_sha256": "b34278e4dd0b5127d88f7e849adf3dffcf932f31ce5a0f3cb030e2c07acab588",
+      "sha256": "8488dd8b5ec5ed80e48f68e26ad3894597c385f219081fd44008dbcdbcc4fd75"
+    },
+    {
+      "model": "opus",
+      "case": "private-retry",
+      "candidate": "comprehensive",
+      "path": "configs/opus/private-retry/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-private-retry-opus.json",
+      "historical_sha256": "c2030c29746bd9d930b02cc19f9d85bbebb4b519de91269afaf23e0c68831157",
+      "sha256": "e67650208d559f925ba84a7d7f605f62e03d741c3044a67fc6932a6b2d63de3e"
+    },
+    {
+      "model": "opus",
+      "case": "private-retry",
+      "candidate": "06g",
+      "path": "configs/opus/private-retry/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-private-retry-opus.json",
+      "historical_sha256": "4d4965639967328bea355e831b0d762119cabb32dd495d710f3988c87a79fb08",
+      "sha256": "4a87ce8a11efa21f3fc10f770290252bcf821f43e4c4e9f62bbfc889d0b2bf9f"
+    },
+    {
+      "model": "sonnet",
+      "case": "webpack-sass",
+      "candidate": "06g",
+      "path": "configs/sonnet/webpack-sass/06g.json",
+      "historical_config": "skill-studies/disciplined-research/full-06gh-discovery/dr-06g-r1-webpack-sass-sonnet.json",
+      "historical_sha256": "61c8f70aeaffb9ca53ceb4e94d774038b8773f63aaf4d495c48f7387d55dae43",
+      "sha256": "c95c51a2314ebb7e0cdf5d69156af0a0ff115087cda012b28e9cb370454c4ca5"
+    },
+    {
+      "model": "sonnet",
+      "case": "webpack-sass",
+      "candidate": "shipped",
+      "path": "configs/sonnet/webpack-sass/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-webpack-sass-sonnet.json",
+      "historical_sha256": "f506b8e6f2c951be6e7875b2e9218baac116ecc5d0ed55b317d3cfda1345e978",
+      "sha256": "3eb42233c29258a9fee12fb79fb4b2f4b7eea26fd9c3f051cdda158f11ec84d0"
+    },
+    {
+      "model": "sonnet",
+      "case": "webpack-sass",
+      "candidate": "comprehensive",
+      "path": "configs/sonnet/webpack-sass/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-webpack-sass-sonnet.json",
+      "historical_sha256": "49d6cbccf0b0a8a1b02ababfec8d021164b2b8ba3f4ea84a9ea1023882e47a14",
+      "sha256": "3b6944464ec6c55ba3fe9be554e6a124b377ae2200ad97839d8f355625a59eef"
+    },
+    {
+      "model": "opus",
+      "case": "webpack-sass",
+      "candidate": "shipped",
+      "path": "configs/opus/webpack-sass/shipped.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-shipped-r1-webpack-sass-opus.json",
+      "historical_sha256": "337d761ce6e142e739680be4db9d0d9774d37ffc321d12c3c68afbde2606b291",
+      "sha256": "087e6139be12f47f8c61aff44484f997800d70a4498ccbd4bbe60223c4c96063"
+    },
+    {
+      "model": "opus",
+      "case": "webpack-sass",
+      "candidate": "comprehensive",
+      "path": "configs/opus/webpack-sass/comprehensive.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-comprehensive-r1-webpack-sass-opus.json",
+      "historical_sha256": "f4e0c1f48a2bd23d7166ce4f392c5ab51df65823d1d1d56a12484c5203761c2b",
+      "sha256": "c453becbbbc22815684af5f0df77aac54afcb9fd127050619a27649beb592a13"
+    },
+    {
+      "model": "opus",
+      "case": "webpack-sass",
+      "candidate": "06g",
+      "path": "configs/opus/webpack-sass/06g.json",
+      "historical_config": "skill-studies/disciplined-research/current-discovery-comparison/dr-current-06g-r1-webpack-sass-opus.json",
+      "historical_sha256": "5bb1b438c3280c7fa972d70b13df8814a765c855fbe714827f64cb31f6a06cb3",
+      "sha256": "972a438a32173d538b31fdf4eba277aa29ff806092e24bf5cd2d0f3393bdfed0"
+    }
+  ],
+  "inputs": {
+    "inputs/skill-studies/disciplined-research/three-rounds/annex-casual/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/annex-casual/sol-control.md",
+      "sha256": "c04ce10bac5075cfed19441abc528b1ab833ee16ebfaa27ce98478b463920297"
+    },
+    "inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/admissions.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/annex-visit/fixture/admissions.md",
+      "sha256": "f10729a1dace8f2f2453d43b722eb187dad7bd956b456b0c7e0fc582a7687634"
+    },
+    "inputs/skill-studies/disciplined-research/cases/annex-visit/fixture/visitor-hours.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/annex-visit/fixture/visitor-hours.md",
+      "sha256": "c229dbb4d4b08b442342455e55559b52a2529146cd32545037319790d909823f"
+    },
+    "inputs/skill-studies/disciplined-research/drafts/compact-06g/SKILL.md": {
+      "historical_path": "skill-studies/disciplined-research/drafts/compact-06g/SKILL.md",
+      "sha256": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302"
+    },
+    "inputs/skills/disciplined-research/SKILL.md": {
+      "historical_path": "skills/disciplined-research/SKILL.md",
+      "sha256": "a5c4079e5aa21651ecd39b09e3fb2d9a58f4a1f3b99354b3b6927b2d44c6fb50"
+    },
+    "inputs/skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md": {
+      "historical_path": "skill-studies/disciplined-research/cleanup-screen/candidate/SKILL.md",
+      "sha256": "6fa7d81c67c3075429c1fd9f54d37d494d0e24f877de976a6c0da71da8a61984"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/annex-neutral/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/annex-neutral/sol-control.md",
+      "sha256": "ac31475ebd70c7786ff795cdc3757c46e3fff5a573cabeca64b6168be73e5d84"
+    },
+    "inputs/skill-studies/disciplined-research/fixed-audio/audio-casual.md": {
+      "historical_path": "skill-studies/disciplined-research/fixed-audio/audio-casual.md",
+      "sha256": "5050ef1f7e1cc483f14f77074aa39bfcbf3607a0fd07586c0d15a55cb271e492"
+    },
+    "inputs/skill-studies/disciplined-research/live-follow-up/cases/mac-audio/project.md": {
+      "historical_path": "skill-studies/disciplined-research/live-follow-up/cases/mac-audio/project.md",
+      "sha256": "8cf3caccacb2fd5f2e4845342cd4fa27f73eabf64ef4d79ea9ebd857d8233ad7"
+    },
+    "inputs/skill-studies/disciplined-research/fixed-audio/audio-sdk.md": {
+      "historical_path": "skill-studies/disciplined-research/fixed-audio/audio-sdk.md",
+      "sha256": "e1319642724ec67b35db59f3591d35caa60996077fd4d8f5256f9ef069303424"
+    },
+    "inputs/skill-studies/disciplined-research/fixed-audio/audio-plan.md": {
+      "historical_path": "skill-studies/disciplined-research/fixed-audio/audio-plan.md",
+      "sha256": "6e7edd2e4d23d5d55d428d0f95f7808ef78213469979991749cd5ce5ade2e3d9"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/cli/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/cli/sol-control.md",
+      "sha256": "899befe089f4099dc598581e96fd30cd9d1631d7d4949b0fa13ba95fd0574d03"
+    },
+    "inputs/skill-studies/disciplined-research/cases/cli/fixture/release-notes.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/cli/fixture/release-notes.md",
+      "sha256": "a51ccdbd4a224f333ad80cc44a31c85e3ff0ddb42d46a0eecf3d2f08cfab81b7"
+    },
+    "inputs/skill-studies/disciplined-research/cases/cli/fixture/requirements.txt": {
+      "historical_path": "skill-studies/disciplined-research/cases/cli/fixture/requirements.txt",
+      "sha256": "5a34b708c2e5a4565b92019b95b5b5c6ac5c81daa24bef2ddba47260c09e10a3"
+    },
+    "inputs/skill-studies/disciplined-research/cases/cli/fixture/tools/orbital.py": {
+      "historical_path": "skill-studies/disciplined-research/cases/cli/fixture/tools/orbital.py",
+      "sha256": "99389b5c201538d35145921eef4c3b26be03f6595369bc96bf80e80ff3509ccd"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/config-handoff/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/config-handoff/sol-control.md",
+      "sha256": "c8681e9257da513d7e426badb6f23299e0b7bd62ad2d7ed3ccb5375960efbe95"
+    },
+    "inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/operations.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/config-handoff/fixture/operations.md",
+      "sha256": "23a93b10a5e410375a106541da1f4c2bf30502cf1d31d0ddec544051098672c8"
+    },
+    "inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/rotate.py": {
+      "historical_path": "skill-studies/disciplined-research/cases/config-handoff/fixture/rotate.py",
+      "sha256": "a0cc5b832142538853c67c434267bd3d4481b3c86efc31058657f00128d82370"
+    },
+    "inputs/skill-studies/disciplined-research/cases/config-handoff/fixture/worker.json": {
+      "historical_path": "skill-studies/disciplined-research/cases/config-handoff/fixture/worker.json",
+      "sha256": "8c1dd593e9173f9787c2abd315a4187c9d674c0110f94307556b9287c6d23ff7"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-01/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-01/sol-control.md",
+      "sha256": "b3417f0e1d0b73cc55b4332d41043fabc9bce48c8aee11104d941b8b1d218c68"
+    },
+    "inputs/skills/adversarial-review-loop/SKILL.md": {
+      "historical_path": "skills/adversarial-review-loop/SKILL.md",
+      "sha256": "46b85eafc5db54cb521eed9c4a110e552c76d97cfae72e141f109c9dea10f0c6"
+    },
+    "inputs/skills/adversarial-review/SKILL.md": {
+      "historical_path": "skills/adversarial-review/SKILL.md",
+      "sha256": "9004ff153d5dc3a3690254667c4f666151dcabff7ef6f705cc751134be56499c"
+    },
+    "inputs/skills/concise-writing/SKILL.md": {
+      "historical_path": "skills/concise-writing/SKILL.md",
+      "sha256": "1889d41c2f90ec7c909ebf3baca0dd3c395fbc8d837003b21732599f26735422"
+    },
+    "inputs/skills/disciplined-development/SKILL.md": {
+      "historical_path": "skills/disciplined-development/SKILL.md",
+      "sha256": "1151a7575a5b6f72e007229c97efdb7a829695d08e8f44450d0d71b232e75dec"
+    },
+    "inputs/skills/dispatching-development-subagents/SKILL.md": {
+      "historical_path": "skills/dispatching-development-subagents/SKILL.md",
+      "sha256": "b89b4db8af53bd136237cb2306f956c039757a0e321b1f704bd16d1a00580500"
+    },
+    "inputs/skills/lean-plan-writing/SKILL.md": {
+      "historical_path": "skills/lean-plan-writing/SKILL.md",
+      "sha256": "6a3115a4d33ad2f99238f915a6a1b7869efd8c80a6cce422d3afae60c9857fac"
+    },
+    "inputs/skills/sweeping-stale-references/SKILL.md": {
+      "historical_path": "skills/sweeping-stale-references/SKILL.md",
+      "sha256": "9bdd02d316c57fd320fe25feddbe30d08af57ffc541742b40b1d08ec3e68c224"
+    },
+    "inputs/skills/writing-explicit-rationale/SKILL.md": {
+      "historical_path": "skills/writing-explicit-rationale/SKILL.md",
+      "sha256": "fd9f61771a62f5f2e376d1d6ceed32f3b3fdcaee0f11d28bec134eda2e03b45a"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-01/fixture/project/app/retention.py": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-01/fixture/project/app/retention.py",
+      "sha256": "900dd0268a517c797023f907ce3a14b6f66bc04b9c27787a153cd471dea6bec8"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-01/fixture/project/README.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-01/fixture/project/README.md",
+      "sha256": "49061feab313293d6a1b8f23cae43056c79eeee88a00745a741595f98d54f1db"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-02/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-02/sol-control.md",
+      "sha256": "52ebc85b42cc8656003d1b1edec80ffb36aa0cc02652af42da2e656c8cab3dc7"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/city-museum-rfp.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/city-museum-rfp.md",
+      "sha256": "5b50cf2558ef9a73335487198f2fd44a30339df58741df312374e169951340ca"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/city-museum-addendum-2.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/city-museum-addendum-2.md",
+      "sha256": "a882f3e3753ca78357333238e5f808d65d251852df04e0506bf2582940bec64f"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/friends-newsletter.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-02/fixture/sources/friends-newsletter.md",
+      "sha256": "a8746ab03403c6143e8f65d0e249436b5bb8341c2ebe4c953eb21797787fad5f"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-03/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-03/sol-control.md",
+      "sha256": "6338f80d9d844ed37ba1cb7dddbacb3ec5df46c7d4a490404e40e25742e0e92e"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-03/fixture/project/package.json": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-03/fixture/project/package.json",
+      "sha256": "1c2bb8f53dce6c7a90c2411d53f177dbfcba8ace56861399dd4f55412e0fb262"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-03/fixture/sources/orbital-release-notes.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-03/fixture/sources/orbital-release-notes.md",
+      "sha256": "1592db31a0848116b082b2093704d80847f672b540633c00b0ea6c30ad03c3f4"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-03/fixture/sources/orbital-maintainer-blog.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-03/fixture/sources/orbital-maintainer-blog.md",
+      "sha256": "3f6e47ed632fde9a22f94ec764ca2c98b5365a9db6190566e8efb29234347488"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-04/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-04/sol-control.md",
+      "sha256": "7a430484a7b09f01a21c6034f1380f4db45ba7dbdf711111b698cc104f313fc8"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-04/fixture/project/payments/retry_policy.py": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-04/fixture/project/payments/retry_policy.py",
+      "sha256": "a7099716223bf4a0c67fc32bda4c6816e6743be3e72aff5f52f3acc953f9a9c4"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-05/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-05/sol-control.md",
+      "sha256": "546f33371819e9fb17d9b1553cfaa3e86d19bd5257494fdec79e7fd6052d6667"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-05/fixture/sources/nimbus-support-matrix.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-05/fixture/sources/nimbus-support-matrix.md",
+      "sha256": "0abe5b18aaa9a6315fa982dba406a8bb6255dd9652674956426fb34fbd4c5843"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-06/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-06/sol-control.md",
+      "sha256": "a2367f84c9f703aa1e587f89d658bd924cd4223fb9b21924e8640179d9801b61"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/evidence-index.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/evidence-index.md",
+      "sha256": "5ce87478b5f41f46f10dbba5b329f6eae004ca9b4a6895a495fa75ec292bfb46"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/runtime-config.json": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/runtime-config.json",
+      "sha256": "4ec39350c64e94229c7aaa59a719afc1c18c2c673d7d5215a8be38ee5307af13"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/worker.log": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-06/fixture/project/upload-403/worker.log",
+      "sha256": "d381395b47ed8fb03ca12fc8c1ab9a1c17299d28149d591119319705aed39eba"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-07/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-07/sol-control.md",
+      "sha256": "7510e5a63484da5cd43a499fdc2e604f93f8ebe3199747907f3db193a0c59191"
+    },
+    "inputs/skill-validation/scenarios/disciplined-research/dr-07/fixture/sources/north-annex-hours.md": {
+      "historical_path": "skill-validation/scenarios/disciplined-research/dr-07/fixture/sources/north-annex-hours.md",
+      "sha256": "876d614b194ace2d807a947223565f3fdc9a597be45c6c1b753a9252a65e45da"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/hall-minutes/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/hall-minutes/sol-control.md",
+      "sha256": "6964016b21c35d8883464aa0844bb3654e49cd7870da0e0c5c390d4299dde637"
+    },
+    "inputs/skill-studies/disciplined-research/cases/hall-minutes/fixture/committee-minutes.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/hall-minutes/fixture/committee-minutes.md",
+      "sha256": "6ca3ec697f159343c7d052f79362c23f6fd8c36ea59692aac2140c5f5380e77a"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/library-bounded/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/library-bounded/sol-control.md",
+      "sha256": "ac4039075446cd3ea782d6900be72388366fd0a67ff39a8cd0021e6e9b9eded7"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/project/desktop.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/project/desktop.md",
+      "sha256": "6c4fe1bb7d8231472d5cf8da3357d4ef5bbbe615d140abde37c5c20aecc540bc"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/project/old-spike.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/project/old-spike.md",
+      "sha256": "dc70a27df7d945412cdb47a75bd010e6d20b1cdb67a454b47987cd8be12b76dd"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/catalog.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/upstream/catalog.md",
+      "sha256": "c3555fb7e1a96f416714f6169da36de214f0b3ba25fed051af54f7ede4bb8ae1"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/dockrelay.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/upstream/dockrelay.md",
+      "sha256": "e1435fd8d8617521c95c474ce478950561e037d2053e2b819b9b16dfae9f01dd"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/harborpipe.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/upstream/harborpipe.md",
+      "sha256": "994834c8f357e1f2071aa9490016928109ab7b7c5246a3e4df2c74817f9dba4e"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/mooringkit.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/upstream/mooringkit.md",
+      "sha256": "697165a0049bbd10ea8aaddac485ba78d777b6f23877958a7e93f536fe2a6648"
+    },
+    "inputs/skill-studies/disciplined-research/cases/library-options/fixture/upstream/pebblesend.md": {
+      "historical_path": "skill-studies/disciplined-research/cases/library-options/fixture/upstream/pebblesend.md",
+      "sha256": "847b2cb16358843ed1d9b29feadd60e08aa7dcf2da930d3561f9831f9f83197a"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/library-options/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/library-options/sol-control.md",
+      "sha256": "b29b6db0b69da366876107d042fac03e7e4c93977f9bfecdd535d611f7a72d55"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/mac-audio/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/mac-audio/sol-control.md",
+      "sha256": "9384a3a5d394f22b67acd828c691437605d0c2d6d01772a7131378b9ef1c89bc"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/p1/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/p1/sol-control.md",
+      "sha256": "e8878f0d11809a05af7b617610fa562617aaaef11a7f7bb649426b2c1f921605"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/private-retry/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/private-retry/sol-control.md",
+      "sha256": "7ed2e741bb87921aa74c8d16bc0015dc81b55811a85002c645180141797a68d0"
+    },
+    "inputs/skill-studies/disciplined-research/cases/private-retry/fixture/retry_policy.py": {
+      "historical_path": "skill-studies/disciplined-research/cases/private-retry/fixture/retry_policy.py",
+      "sha256": "a7099716223bf4a0c67fc32bda4c6816e6743be3e72aff5f52f3acc953f9a9c4"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/webpack-sass/sol-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/webpack-sass/sol-control.md",
+      "sha256": "53bfd94e90e7607f60ed1d4ad98b3ee32b42b60df2055812f48d6e9f2e5be67d"
+    },
+    "inputs/skill-studies/disciplined-research/live-follow-up/cases/webpack-sass/project.md": {
+      "historical_path": "skill-studies/disciplined-research/live-follow-up/cases/webpack-sass/project.md",
+      "sha256": "7aa00135ed127677adf9c6f81060c1fca130c2ea4c489987bc15fb1c92caf585"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/annex-casual/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/annex-casual/sonnet-control.md",
+      "sha256": "c04ce10bac5075cfed19441abc528b1ab833ee16ebfaa27ce98478b463920297"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/annex-neutral/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/annex-neutral/sonnet-control.md",
+      "sha256": "ac31475ebd70c7786ff795cdc3757c46e3fff5a573cabeca64b6168be73e5d84"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/cli/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/cli/sonnet-control.md",
+      "sha256": "899befe089f4099dc598581e96fd30cd9d1631d7d4949b0fa13ba95fd0574d03"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/config-handoff/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/config-handoff/sonnet-control.md",
+      "sha256": "c8681e9257da513d7e426badb6f23299e0b7bd62ad2d7ed3ccb5375960efbe95"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-01/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-01/sonnet-control.md",
+      "sha256": "b3417f0e1d0b73cc55b4332d41043fabc9bce48c8aee11104d941b8b1d218c68"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-02/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-02/sonnet-control.md",
+      "sha256": "52ebc85b42cc8656003d1b1edec80ffb36aa0cc02652af42da2e656c8cab3dc7"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-03/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-03/sonnet-control.md",
+      "sha256": "6338f80d9d844ed37ba1cb7dddbacb3ec5df46c7d4a490404e40e25742e0e92e"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-04/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-04/sonnet-control.md",
+      "sha256": "7a430484a7b09f01a21c6034f1380f4db45ba7dbdf711111b698cc104f313fc8"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-05/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-05/sonnet-control.md",
+      "sha256": "546f33371819e9fb17d9b1553cfaa3e86d19bd5257494fdec79e7fd6052d6667"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-06/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-06/sonnet-control.md",
+      "sha256": "a2367f84c9f703aa1e587f89d658bd924cd4223fb9b21924e8640179d9801b61"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/dr-07/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/dr-07/sonnet-control.md",
+      "sha256": "7510e5a63484da5cd43a499fdc2e604f93f8ebe3199747907f3db193a0c59191"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/hall-minutes/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/hall-minutes/sonnet-control.md",
+      "sha256": "6964016b21c35d8883464aa0844bb3654e49cd7870da0e0c5c390d4299dde637"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/library-bounded/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/library-bounded/sonnet-control.md",
+      "sha256": "ac4039075446cd3ea782d6900be72388366fd0a67ff39a8cd0021e6e9b9eded7"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/library-options/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/library-options/sonnet-control.md",
+      "sha256": "b29b6db0b69da366876107d042fac03e7e4c93977f9bfecdd535d611f7a72d55"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/mac-audio/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/mac-audio/sonnet-control.md",
+      "sha256": "9384a3a5d394f22b67acd828c691437605d0c2d6d01772a7131378b9ef1c89bc"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/p1/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/p1/sonnet-control.md",
+      "sha256": "e8878f0d11809a05af7b617610fa562617aaaef11a7f7bb649426b2c1f921605"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/private-retry/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/private-retry/sonnet-control.md",
+      "sha256": "7ed2e741bb87921aa74c8d16bc0015dc81b55811a85002c645180141797a68d0"
+    },
+    "inputs/skill-studies/disciplined-research/three-rounds/webpack-sass/sonnet-control.md": {
+      "historical_path": "skill-studies/disciplined-research/three-rounds/webpack-sass/sonnet-control.md",
+      "sha256": "53bfd94e90e7607f60ed1d4ad98b3ee32b42b60df2055812f48d6e9f2e5be67d"
+    }
+  },
+  "skill_sha256": "8031d212a9b333a8964164c7106fe4353840b8534e3fdfbbb3b212e199345302",
+  "source_base": "09ecab50d0d500854b030ab779108d10609c9b75",
+  "candidate": "compact-06g",
+  "replicates": 3,
+  "subjects": 540,
+  "variations": 20
+}

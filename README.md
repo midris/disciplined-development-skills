@@ -40,8 +40,8 @@ Nine skills (each a `skills/<name>/SKILL.md`):
   cold-read escape. The cap applies to cadence, Gate-5, whole-branch, and
   external reviews; plan-execution skills retain control of their per-task
   review loops.
-- **`disciplined-research`** — ground load-bearing claims in current source, not
-  memory.
+- **`disciplined-research`** — check factual claims against evidence and disclose guesses, rather than treating
+  memory as evidence.
 - **`dispatching-development-subagents`** — scope-contract + verify-every-commit
   overlay for development subagents whose diffs you integrate: the report is a
   claim, the diff is the ground truth.
