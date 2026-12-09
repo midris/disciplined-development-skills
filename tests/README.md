@@ -55,7 +55,7 @@ Verify the installed bytes, evidence references and offline checks in a clean ch
 Before assembling a release, compare the study branch with main for changes to the framework, protocol and assessment guidance, prompt defaults, runner behavior and evidence storage.
 Carry accepted reusable rules into their authoritative methodology/template files.
 For each tooling change, record whether it ships, already exists on main, or remains outside the release, with its reason, known limitations and the supported reproduction path.
-The promoted package must work with its documented runner without requiring the experiment history.
+The promoted package must support rerunning, scoring and comparing future changes with its documented runner, without requiring an experiment history or source archive.
 
 Preserve the exact diagnostic questions and their order, applicability, same-model/session requirements and per-turn accounting.
 Keep skill-specific decision questions separate from standard discovery questions.
@@ -67,11 +67,6 @@ Record diagnostic findings needed to explain the current test design, scoring ch
 Put reusable lessons in the fixtures, prompts, runner and process docs rather than requiring the pilot history.
 State whether each set of replies was only retained, mechanically verified, or semantically reviewed.
 A later admission never repairs the original answer’s score.
-
-Translate useful findings into the test fixtures, prompts, runner and process documentation.
-Promote the accepted baseline and enough evidence to rerun, score and compare future changes; do not require an experiment-by-experiment history, pilot supplement or source-history archive.
-Preserve baseline input identities, scores, evidence locators and consequential limitations, including exclusions and assessment exposure.
-Verify links, identities and documented commands in a clean checkout before merging.
 
 The maintained runner lives under `tests/runner/`. Use this path for commands that older studies spell `skill-validation/runner/`.
 Read historical scores with the criteria and runner revision recorded at collection. The [legacy validation records](legacy-validation/README.md) retain those identities.

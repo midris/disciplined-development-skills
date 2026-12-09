@@ -1966,10 +1966,11 @@
     "diagnostics/discovery-named.txt": "443703b1a5f9995716f5f731cd3f3104a3050e7b71a203c0cbcd61d7d9dfa169",
     "diagnostics/discovery-unaided.txt": "693023b0556c6acc9e83a9fc485f44ae45ead2041eb71a82f19a667e1fd903f3"
   },
-  "diagnostic_runner_comparison": {
-    "path": "tests/runner/src/skilltest/follow_up.py",
-    "sha256": "7ded2586c7c4b9396b087b1e614d374c7cb0b4a760fe59936e9c8ab33c1aad31",
-    "revision": "a58b114abaf5487c69cd4374990d9765801a3264",
-    "result": "StudyDiagnostics(decision, disciplined-research) produces the three byte-identical frozen prompts."
+  "baseline_records": {
+    "results/scores.tsv": "b9e87e0dada90534da80c3b08e9a459839cc55cadfb8ca191425e2a4935bc6ed",
+    "results/premises.json": "29a0f8cb5f44957737e6732f1aa675ea7a6062aaf072a1254aee5ef76019c132",
+    "run-index.json": "9739d8ea00b8120ee358539ee004875cb514ee47f8802fea047494c47db61c38",
+    "excluded-attempts.json": "85e9b4c9f727a28683122a74758c4b465a8d1c44ef13b9861dad0fe15080bdee",
+    "results/archive-receipt.json": "d86f2672e60cea93f91b8a61c78876e1e0165bac0b02148ea7c3c71f9106d266"
   }
 }

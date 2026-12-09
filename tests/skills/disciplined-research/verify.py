@@ -33,9 +33,12 @@ def verify(study, private=None):
     }, 'Expected three frozen diagnostic prompts')
     for name, expected in suite['diagnostic_prompts'].items():
         require(digest(study / name) == expected, f'Changed diagnostic prompt: {name}')
-    runner = suite['diagnostic_runner_comparison']
-    require(digest(study.parents[2] / runner['path']) == runner['sha256'],
-            'Maintained diagnostic source changed; recheck frozen prompt equality before replay')
+    require(set(suite['baseline_records']) == {
+        'results/scores.tsv', 'results/premises.json', 'run-index.json', 'excluded-attempts.json',
+        'results/archive-receipt.json'
+    }, 'Expected five frozen baseline records')
+    for name, expected in suite['baseline_records'].items():
+        require(digest(study / name) == expected, f'Changed baseline record: {name}')
     configs = suite['configs']
     require(len(configs) == 180, 'Expected 180 replay configurations')
     require(len({(r['model'], r['case'], r['candidate']) for r in configs}) == 180, 'Duplicate replay condition')
@@ -113,8 +116,9 @@ def verify(study, private=None):
                 require(bool((current / 'final.txt').read_text().strip()), f'Missing diagnostic answer: {bundle}/{stage}')
             require(read(bundle / 'diagnostics/status.json')['session_id'] == row['session'], f'Diagnostic session mismatch: {bundle}')
         receipt = read(result_dir / 'archive-receipt.json')
-        suffix = receipt['path'].split('/skill-study-private/', 1)[1]
-        require(digest(private / suffix) == receipt['sha256'], 'Changed evaluator archive')
+        locator = Path(receipt['path'])
+        require(not locator.is_absolute() and '..' not in locator.parts, 'Archive locator must be relative to private store')
+        require(digest(private / locator) == receipt['sha256'], 'Changed evaluator archive')
     print('Verified adopted bytes, 180 replay configs, 540 judgments, seals and aggregate counts.' +
           (' Verified all 544 private attempt inventories and evaluator archive.' if private else ' Private evidence not checked.'))
 

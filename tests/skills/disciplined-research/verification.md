@@ -1,9 +1,10 @@
 # Baseline verification
 
-The package verifies the adopted skill, 180 replay configurations, 540 judgments, score seals, diagnostic prompts, runner prompt-source identity and aggregate counts without model calls.
+The package verifies the adopted skill, 180 replay configurations, 540 judgments, score seals, diagnostic prompts, frozen baseline records and aggregate counts without model calls.
 The private check additionally verifies all 544 attempt inventories and the evaluator archive.
-Five automated checks cover the real checkout and deliberately changed diagnostic inputs; CI runs them for baseline and runner changes.
-The runner-generated prompts match the frozen prompts byte-for-byte.
+Automated checks cover the real checkout, changed diagnostic inputs and baseline records, and portable evidence locators.
+A separate test compares the output of `StudyDiagnostics(...).stages()` byte-for-byte with all three frozen prompts; unrelated collector edits do not invalidate the baseline.
+CI runs these checks for baseline and runner changes.
 
 The skill and sealed scores remain unchanged from the accepted evaluation.
 The exact skill was also checked through the installer for both `.claude` and `.agents`.

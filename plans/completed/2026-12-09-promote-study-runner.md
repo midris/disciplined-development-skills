@@ -30,4 +30,4 @@ The stale-checkbox observation referred to the earlier review snapshot and is co
 The suggested autonomous-background-response hazard is conditional, not reproduced evidence; this collector is qualified for sequential explicit user prompts, not autonomous background-agent sessions.
 No new subject campaign was run for this promotion.
 
-The promotion-process review passed; see [the DR release record](../tests/skills/disciplined-research/verification.md).
+The promotion-process review passed; see [the DR release record](../../tests/skills/disciplined-research/verification.md).
