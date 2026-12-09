@@ -22,7 +22,7 @@ From the checkout root:
 python3 tests/skills/disciplined-research/verify.py
 ```
 
-This checks the adopted bytes, 180 replay configurations and their inputs, 540 results in 180 three-session cells, raw/adjudicated seals, and aggregate counts.
+This checks the adopted bytes, 180 replay configurations and their inputs, 540 results in 180 three-session cells, raw/adjudicated seals, frozen baseline records, and aggregate counts.
 It does not call a model or certify the semantic judgments.
 For authorized private evidence verification:
 
@@ -48,6 +48,7 @@ python3 tests/skills/disciplined-research/verify.py
 promotion_root=$PWD
 cd tests/runner
 uv sync --locked
+uv run --locked --offline pytest -q ../test_dr_promotion.py
 # One first answer plus three same-session diagnostics: four paid turns.
 uv run --locked skilltest run \
   "$promotion_root/tests/skills/disciplined-research/configs/sonnet/library-bounded/06g.json" \
@@ -70,7 +71,7 @@ Four attempts are [excluded](excluded-attempts.json): three completed first answ
 The historical collection replaced each with a complete session; the three excluded first answers are retained but absent from the final blind packets and 540-answer scores.
 The record does not establish that this exclusion rule was declared before collection.
 This complete-session selection can affect small head-to-head differences; it is not a policy for discarding otherwise scorable answers in new studies.
-The Opus evaluation archive has a separate [locator and SHA-256](results/archive-receipt.json); it contains the masked packets, raw reviewer transcripts and recovery records, including six excluded delivery attempts.
+The Opus evaluation archive has a separate [locator relative to the private root and SHA-256](results/archive-receipt.json); it contains the masked packets, raw reviewer transcripts and recovery records, including six excluded delivery attempts.
 Ask the owner for access; raw private transcripts are not committed to main.
 Retention is verified on the existing host; no independent backup coverage is asserted.
 
