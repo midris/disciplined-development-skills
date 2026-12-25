@@ -2,7 +2,7 @@
   "enabledPlugins": {
     "superpowers@claude-plugins-official": true
   },
-  "_hooks_note": "Source-repo self-wiring: ADVISORY hooks only, via skills/disciplined-development/hooks/ paths (this repo does NOT symlink its skills into .claude/skills/). The three hard blocks (edit_block, commit_block, pre_pr_review) are deliberately omitted so they don't gate heavy bundle development. See no-self-symlink-skills convention.",
+  "_hooks_note": "Source-repo self-wiring: ADVISORY hooks only, via skills/disciplined-development/hooks/ paths (this repo does NOT symlink its skills into .claude/skills/). The pre-PR gate (pre_pr_review) is deliberately omitted so it doesn't gate heavy bundle development. See no-self-symlink-skills convention.",
   "hooks": {
     "PreToolUse": [
       {

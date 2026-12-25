@@ -19,8 +19,8 @@ overlays *on top of* it.
   `.claude/dd-config.json` to tune behavior (start from the bundle's
   `examples/dd-config.json`; full schema in
   `.claude/skills/disciplined-development/hooks/dd-config.md`).
-- The hooks enforce a review cadence: an edit-counter nudge/block, a commit nudge,
-  a commit-count nudge/block, and a pre-PR gate on `gh pr create` / `gh pr new`.
+- The hooks prompt a review cadence with edit-count and commit-count nudges.
+  Only the pre-PR gate on `gh pr create` / `gh pr new` blocks.
   Thresholds are in `.claude/skills/disciplined-development/hooks/dd-config.md`.
 - Periodic review per Principle 8 — at review-nudge signals or natural pauses,
   run a deep review per the adversarial-review skill, then log it via `dd-log`

@@ -1,6 +1,9 @@
 # Deferred: resolve the pre-PR review directory the way the shell does
 
-**Status:** Deferred.
+**Status:** Closed 2026-12-25 without building it.
+The gate no longer works out a directory from `cd`: it reviews the session's directory, and blocks `gh pr create` inside a longer command.
+The rest of this file is the original record.
+
 Raised 2026-10-28 by the external review of `fix/pr-gate-matcher`, which narrowed the pre-PR gate's loose net and kept `main`'s directory resolution apart from composing chained `cd`s.
 Every case below behaves the same on `main`.
 

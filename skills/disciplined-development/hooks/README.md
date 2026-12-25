@@ -20,16 +20,15 @@ police"). The intelligence stays in the model; the hook just marks the moment.
 
 ## Hook table
 
-Seven hook scripts (one event entry each) plus two model-callable tools.
-**Three hard blocks, zero kicks** — everything except the edit-count ceiling,
-the commit ceiling, and the pre-PR gate is an advisory nudge.
+Five hook scripts (one event entry each) plus two model-callable tools.
+**One hard block, zero kicks** — everything except the pre-PR gate is an
+advisory nudge.
+Nudges repeat at regular intervals and never block, because a capable agent needs the reminder, not a stop in the middle of its work.
 
 | Hook | Event | Matcher | Behavior | Bypass |
 |---|---|---|---|---|
-| `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the plan, re-check the skills" nudge (naming the resolved active-plan path) and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
-| `edit_block.py` | PreToolUse | `Edit\|Write` | **Hard block.** Deny when stored `edits.count` ≥ 60 (i.e. the 61st edit). Reads only; never increments. | `DD_SKIP_EDIT_BLOCK` |
-| `commit_block.py` | PreToolUse | `Bash` (`is_git_commit`) | **Hard block.** Deny a `git commit` (incl. `--amend`) when commits-since-last-deep-review ≥ 5 — allows 5, denies the 6th. | `DD_SKIP_COMMIT_BLOCK` |
-| `pre_pr_review.py` | PreToolUse | `Bash` (`gh pr create` / `gh pr new`) | **Hard gate.** Detect → resolve cwd → delegate to `external_review.py --cwd`. Any non-zero result maps to exit 2. No base resolution; no `DD_HARD_BLOCK`. A PR-shaped command whose cwd it can't resolve (unparseable chained `cd`, wrapper, mention) logs an ERROR row and blocks rather than letting an unreviewed PR through. | `DD_SKIP_PR_REVIEW` |
+| `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the active plan, re-check the skills" nudge and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
+| `pre_pr_review.py` | PreToolUse | `Bash` | **Hard gate.** Plain `gh pr create`: runs `external_review.py` on the session's directory and blocks on any non-zero result. Any other command that might open a PR: a small model decides, and unless it says no, blocks and asks for `gh pr create` on its own. | `DD_SKIP_PR_REVIEW` |
 | `edit_counter.py` | PostToolUse | `Edit\|Write` | Increment `edits.count`; emit a nudge on each edit once the stored count reaches 30, continuing until a clean review resets the counter via `dd-log`. Advisory only — PostToolUse runs after the edit. | `DD_SKIP_EDIT_COUNTER` |
 | `review_nudge.py` | PostToolUse | `Bash` | On a landed commit: always emit a Gate-3 **verify** reminder; also a nudge when `edits.count` ≥ 30; also a nudge when commits-since-last-deep-review ≥ 3. | `DD_SKIP_REVIEW_NUDGE` |
 | `session_reground.py` | SessionStart | — | On every session (re)start, emit a source-specific preamble + shared re-ground instructions. Fires on all sources (startup/resume/clear/compact); unknown source fires with a generic preamble. | `DD_SKIP_SESSION_REGROUND` |
@@ -38,12 +37,6 @@ Gate 3 (verify before "done") rides the **post-commit verify nudge**, not a
 Stop kick: the commit is where an edit becomes an assertion that owes
 verification, and PostToolUse reaches the model without a Stop hook's
 block-or-be-silent constraint.
-
-**Boundary note (PreToolUse reads / PostToolUse writes).** `edit_counter.py`
-increments `edits.count` after each edit (PostToolUse). `edit_block.py` reads
-the stored value before the next edit (PreToolUse). A stored count of 60 means
-60 edits have already landed — the block fires on the next (61st) edit attempt.
-Thresholds are stated against the **stored** count to avoid this off-by-one.
 
 ## One deep review mode
 
@@ -85,8 +78,8 @@ stdin — a blank pipe must not log a false PASS or fire the reset). There is no
 
 **`external_review.py` — hook-callable pre-PR gate.** Runs a whole-repo,
 plan-anchored review with an external model (codex). Builds a deterministic
-prompt — a pointer to the review skill + the active-plan path + "review the
-repository against this plan." Reads the declared `DD-VERDICT: PASS|BLOCK`
+prompt — a pointer to the review skill, plus an instruction to find the plan or
+spec the branch implements and review the repository against it. Reads the declared `DD-VERDICT: PASS|BLOCK`
 from codex's last-message output (`-o` file); exits 0 only on PASS.
 Fail-closed: a BLOCK verdict, missing/unparseable verdict, codex binary
 missing, timeout, empty output, or non-zero/abnormal codex exit all exit
@@ -95,18 +88,28 @@ non-zero and log an ERROR row. On PASS, logs a PASS row and stamps state
 `DD_HARD_BLOCK`.
 
 ```
-python3 external_review.py [--cwd <path>]
+python3 external_review.py [--cwd <path>] [--pr-command <command>]
 ```
 
-`pre_pr_review.py` is the hook wrapper: it detects `gh pr create` (or its
-alias `gh pr new`), resolves the cwd, and delegates `external_review.py --cwd <cwd>`.
-A command it can't resolve still blocks when one command in it has `gh` (or a
-`$VAR`), then a `pr` token whose first non-flag token is `create` or `new`,
-or can't be known (a substitution such as `gh pr -R "$(cat .repo)" …`).
-So "through the printer … created", `gh pr view 12 && echo created` and
-"pr #42: new" in a `gh issue create` title don't trigger the gate; any mention
-of the whole command does, quoted or not (fail-closed).
-The matcher docstrings in `lib/command_match.py` list the accepted edges.
+`--pr-command` shows codex the command that opens the PR, so it can block when `--head` or `--repo` points at other code than the checkout.
+
+`pre_pr_review.py` is the hook wrapper.
+It does not parse shell; it works in three steps:
+
+1. A loose check looks for the words `gh … pr … create|new` or `gh … api … pulls`, in that order, anywhere in the command. Everything else passes.
+2. A command that starts with `gh pr create` or `gh pr new` gets a review of the session's current directory.
+3. For any other match, Sonnet (`claude -p`, 30 s limit) answers whether it really opens a PR. A clear "NO" passes. "YES", an error or an unclear answer blocks, and the message says to run `gh pr create` on its own from the right checkout.
+
+Accepted edges:
+
+- A PR opened outside a Claude Code Bash call, by a script the command runs, or with a disguised spelling is not seen.
+  The gate is for an agent that forgets the review, not one that evades it, and merging still needs the owner's approval.
+  The comment at `_PR_WORDS` in `pre_pr_review.py` has the full reason and when to extend the check.
+- A repo the session can't `cd` into and stay in needs `/add-dir`, or the bypass.
+
+Wire the hook as in `examples/settings.hooks.json`, with `"timeout": 900` and `"onFailure": "block"` (Claude Code 2.1.295 or later).
+Without them Claude Code runs the command anyway when the hook times out or crashes, and its default limit (600 s) is no longer than the reviewer's own.
+
 Any non-zero result from the delegate maps to exit 2 (Claude Code blocks
 PreToolUse only on exit 2).
 Delegate stdout+stderr are re-emitted so findings reach the model.
@@ -119,12 +122,12 @@ Two per-branch files under `<repo>/.claude/.dd-state/<branch-slug>/`
 The layer is advisory — a read or write failure degrades to a safe default.
 
 - **`edits.count`** — unreviewed edits on this branch. Incremented by
-  `edit_counter.py` (PostToolUse). Read by `edit_block.py` (PreToolUse) and
-  `review_nudge.py`. Reset to zero on a clean review (PASS) via `log_review.py`
+  `edit_counter.py` (PostToolUse). Read by `review_nudge.py`.
+  Reset to zero on a clean review (PASS) via `log_review.py`
   or `external_review.py`.
 
 - **`review.checkpoint`** — SHA of HEAD at the last clean review. Read by
-  `commit_block.py` and `review_nudge.py` (commits-since; fall back to
+  `review_nudge.py` (commits-since; fall back to
   fork-base when absent or stale). Set on any clean review (PASS) via
   `log_review.py` or `external_review.py`.
 
@@ -142,11 +145,8 @@ stateDiagram-v2
     Accumulating --> Accumulating: edit
     Accumulating --> Nudging: reaches 30
     Nudging --> Nudging: edit · re-nudge
-    Nudging --> Blocked: reaches 60 · deny 61st
-    Blocked --> Blocked: edit denied
     Accumulating --> Clean: clean review
     Nudging --> Clean: clean review
-    Blocked --> Clean: clean review · unblock
 ```
 
 ### Commit cadence (`review.checkpoint`)
@@ -158,14 +158,9 @@ stateDiagram-v2
     Fresh --> Behind: commit
     Behind --> Nudging: 3 since checkpoint
     Nudging --> Nudging: commit · re-nudge
-    Nudging --> Blocked: 6th commit · deny
-    Blocked --> Blocked: commit denied
     Behind --> Fresh: clean review
     Nudging --> Fresh: clean review
-    Blocked --> Fresh: clean review · unblock
 ```
-
-See the Boundary note under the hook table for the PreToolUse/PostToolUse off-by-one.
 
 ## Observability
 
@@ -181,10 +176,10 @@ retention/cleanup.
   record per review attempt, written by `logging_setup.append_review` (the
   single writer). **Multi-source:** `source: external-gate` rows from
   `external_review.py` (the pre-PR codex path) and `source: model-review` rows
-  from `log_review.py` (model-driven rounds). Every attempt is logged including
+  from `log_review.py` (model-driven rounds). Every review attempt is logged including
   failures — `decision` is `PASS`, `BLOCK`, or `ERROR`; an ERROR row carries a
   `reason` field (`cli_missing` / `timeout` / `outage` / `empty_output` /
-  `no_verdict` / `unparseable`). Never aged out. Schema groups: when/correlation
+  `no_verdict`). Never aged out. Schema groups: when/correlation
   (`ts`, best-effort `run_id`/`session_id`/`harness`); lookup keys (`repo`,
   `branch`, `head_sha`, `base`); cadence (`edits_count`,
   `commits_since_checkpoint`, `trigger`); reviewer (`source`, `reviewer`,
@@ -201,11 +196,10 @@ retention/cleanup.
 - **Single override surface:** `.claude/dd-config.json` — all behavior
   tunables. Edit a value to override; delete a key to fall back to the default.
 - **Cadence thresholds** (`review_tiers.*`): `review_tiers.fast.nudge_threshold`
-  (default 30) and `review_tiers.fast.hard_block_threshold` (default 60) for the
-  edit counter; `review_tiers.regular.commit_edit_floor` (default 30) for the
-  post-commit edit nudge; `review_tiers.cold_read_escalation.nudge_threshold`
-  (default 3) and `review_tiers.cold_read_escalation.hard_block_threshold`
-  (default 5) for the commit cadence. All call for the same one deep review.
+  (default 30) for the edit counter; `review_tiers.regular.commit_edit_floor`
+  (default 30) for the post-commit edit nudge;
+  `review_tiers.cold_read_escalation.nudge_threshold` (default 3) for the commit
+  cadence. All call for the same one deep review.
 - **Review config** (`review.*`): `review.prompt_path` (path to the
   adversarial-review skill, resolved in the repo under review),
   `review.reviewer`, `review.model`, `review.effort` — consumed by
@@ -216,7 +210,7 @@ retention/cleanup.
 - **Escape hatches:** `DD_SKIP_<HOOK>=1` env vars (in
   `.claude/settings.local.json`) silence a hook. Env, not config — a human
   escape the model can't set by editing a tracked file. Override knobs
-  (`DD_ACTIVE_PLAN`, `DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) live there too. Full
+  (`DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) live there too. Full
   reference: `dd-config.md`.
 
 ## Companion skills

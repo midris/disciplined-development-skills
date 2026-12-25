@@ -17,6 +17,7 @@ Task 2 of 2026-06-23-consolidate-plan-reminder.md.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -26,6 +27,7 @@ import pytest
 _REPO_ROOT = Path(__file__).resolve().parents[4]
 _EXAMPLES_SETTINGS = _REPO_ROOT / "examples" / "settings.hooks.json"
 _REPO_SETTINGS = _REPO_ROOT / ".claude" / "settings.json"
+_HOOKS_DIR = Path(__file__).resolve().parents[1]
 
 pytestmark = pytest.mark.skipif(
     not (_REPO_ROOT / "install-skills.sh").exists(),
@@ -86,3 +88,42 @@ def test_repo_settings_no_inject_plan_state_command():
         assert "inject_plan_state" not in cmd, (
             f"inject_plan_state still referenced in {_REPO_SETTINGS}: {cmd!r}"
         )
+
+
+# --- both files ---
+
+
+@pytest.mark.parametrize("settings", [_EXAMPLES_SETTINGS, _REPO_SETTINGS])
+def test_wired_hooks_are_shipped(settings):
+    """Every wired command names a shipped hook. A missing script makes Python
+    exit 2, which Claude Code reads as "block this tool call"."""
+    cmds = _all_commands(settings)
+    assert cmds, f"no hook commands wired in {settings}"
+    for cmd in cmds:
+        m = re.search(r"/hooks/([a-z_]+\.py)", cmd)
+        assert m, f"no hooks/<file>.py path in: {cmd}"
+        assert (_HOOKS_DIR / m.group(1)).is_file(), f"missing hook file: {m.group(1)}"
+
+
+def test_pr_gate_is_the_only_wired_pretooluse_hook_that_can_block():
+    """The edit and commit ceilings are gone: before a tool runs, only the
+    pre-PR gate can deny it. discipline_nudge.py is advisory."""
+    pre = json.loads(_EXAMPLES_SETTINGS.read_text())["hooks"]["PreToolUse"]
+    wired = {
+        re.search(r"/hooks/([a-z_]+\.py)", hook["command"]).group(1)
+        for group in pre
+        for hook in group["hooks"]
+    }
+    assert wired == {"discipline_nudge.py", "pre_pr_review.py"}
+
+
+def test_pr_gate_blocks_when_it_times_out_or_fails():
+    """Claude Code runs the tool call when a hook times out or fails, unless
+    onFailure says otherwise. The hook must also outlast the reviewer, so a slow
+    review ends with the reviewer's own message and log row."""
+    pre = json.loads(_EXAMPLES_SETTINGS.read_text())["hooks"]["PreToolUse"]
+    (gate,) = [h for g in pre for h in g["hooks"] if "pre_pr_review" in h["command"]]
+    defaults = json.loads((_HOOKS_DIR / "lib" / "dd-defaults.json").read_text())
+
+    assert gate["onFailure"] == "block"
+    assert gate["timeout"] >= defaults["codex"]["pr_review_timeout_s"] + 60

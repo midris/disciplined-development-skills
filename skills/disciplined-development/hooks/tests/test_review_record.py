@@ -8,10 +8,10 @@ Two units:
 
 Grounded against the live cadence hooks (per the plan's Reuse surface):
 - the trunk list comes from config key ``branch_convention.trunk_branches``
-  (as ``review_nudge.py`` / ``commit_block.py`` read it),
-- the unreviewed-edit counter is named ``"edits"`` (``edit_block.COUNTER_NAME``),
+  (as ``review_nudge.py`` reads it),
+- the unreviewed-edit counter is named ``"edits"`` (``edit_counter.COUNTER_NAME``),
 - ``commits_since_checkpoint`` falls back to ``commits_since_fork_base`` when no
-  checkpoint is recorded (mirrors ``commit_block.py`` / ``review_nudge.py``).
+  checkpoint is recorded (mirrors ``review_nudge.py``).
 """
 
 from __future__ import annotations
@@ -370,7 +370,7 @@ def test_absent_extra_fields_omitted_not_null():
 
 def test_cadence_context_keys_and_fork_base_fallback(git_repo, monkeypatch):
     # No checkpoint recorded → commits_since_checkpoint falls back to the
-    # fork-base count, mirroring commit_block.py / review_nudge.py.
+    # fork-base count, mirroring review_nudge.py.
     base = _git(git_repo, "rev-parse", "HEAD")
     default = _git(git_repo, "rev-parse", "--abbrev-ref", "HEAD")
     _git(git_repo, "checkout", "-q", "-b", "feature")

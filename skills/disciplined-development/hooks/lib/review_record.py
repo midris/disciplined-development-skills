@@ -14,11 +14,11 @@ Grounded against the live cadence hooks (the row must agree with what the hooks
 act on — see the plan's Reuse surface):
 
 - the trunk list comes from config key ``branch_convention.trunk_branches``
-  (``review_nudge.py`` / ``commit_block.py`` read it the same way),
-- the unreviewed-edit counter is named ``"edits"`` (``edit_block.COUNTER_NAME``),
+  (``review_nudge.py`` reads it the same way),
+- the unreviewed-edit counter is named ``"edits"`` (``edit_counter.COUNTER_NAME``),
 - ``commits_since_checkpoint`` falls back to ``commits_since_fork_base`` when no
-  usable checkpoint exists — mirroring ``commit_block.py`` / ``review_nudge.py``
-  so the logged number matches the count the hooks gate on.
+  usable checkpoint exists — mirroring ``review_nudge.py``
+  so the logged number matches the count the nudge uses.
 
 ``append_review`` stamps ``ts`` itself (``{"ts": _iso_ts(), **record}``), so this
 module never emits one. There is no ``scope`` field in the schema.
@@ -37,8 +37,7 @@ from pathlib import Path
 from hooks.lib import config, state
 from hooks.lib.severity import parse_findings, parse_verdict
 
-# Same default + validation as the cadence hooks (edit_block / commit_block /
-# review_nudge): a config typo or non-list value falls back to these trunks.
+# Same default + validation as review_nudge: a config typo or non-list value falls back to these trunks.
 DEFAULT_TRUNKS = ["master", "main"]
 
 # Severities that force a derived BLOCK when no verdict is declared. P3 is
@@ -100,8 +99,8 @@ def gather_cadence_context(repo: str | Path, branch: str) -> dict:
 
     ``commits_since_checkpoint`` mirrors the hooks' fallback exactly: use the
     recorded checkpoint when it yields a count, else fall back to the fork-base
-    count, so the logged number matches what ``commit_block`` / ``review_nudge``
-    gate on. ``None`` from both (no checkpoint + no fork base) is recorded as-is.
+    count, so the logged number matches what ``review_nudge``
+    counts. ``None`` from both (no checkpoint + no fork base) is recorded as-is.
     """
     trunks = _trunks()
     since_cp = state.commits_since_checkpoint(repo, branch)

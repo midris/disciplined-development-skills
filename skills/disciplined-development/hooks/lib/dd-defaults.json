@@ -1,15 +1,13 @@
 {
   "review_tiers": {
     "fast": {
-      "nudge_threshold": 30,
-      "hard_block_threshold": 60
+      "nudge_threshold": 30
     },
     "regular": {
       "commit_edit_floor": 30
     },
     "cold_read_escalation": {
-      "nudge_threshold": 3,
-      "hard_block_threshold": 5
+      "nudge_threshold": 3
     }
   },
   "counters": {
@@ -23,10 +21,6 @@
   },
   "branch_convention": {
     "trunk_branches": ["master", "main"]
-  },
-  "plans": {
-    "active_plan_pointer": ".claude/active-plan",
-    "fallback_glob": ["plans/*.md"]
   },
   "codex": {
     "pr_review_timeout_s": 600

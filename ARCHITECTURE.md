@@ -33,8 +33,8 @@ flowchart TB
     end
     subgraph L2["② Hooks — dumb triggers (Claude Code)"]
         direction LR
-        SOFT["Soft nudges<br/>plan-state · discipline · edit-counter<br/>review · reground"]
-        HARD["Hard gates<br/>edit_block · commit_block · pre_pr_review"]
+        SOFT["Soft nudges<br/>discipline · edit-counter<br/>review · reground"]
+        HARD["Hard gate<br/>pre_pr_review"]
     end
     subgraph L3["③ Machinery — minimal Python"]
         direction LR
@@ -226,7 +226,7 @@ a blocking round logs `BLOCK` and changes no state. The iteration cap and
 cold-read escape are owned by
 [`adversarial-review-loop`](skills/adversarial-review-loop/SKILL.md).
 
-### Pre-PR gate (deterministic, fail-closed)
+### Pre-PR gate (fail-closed)
 
 ```mermaid
 sequenceDiagram
@@ -237,13 +237,13 @@ sequenceDiagram
     participant C as codex
     participant L as log + state
     M->>H: Bash "gh pr create …"
-    H->>H: detect gh pr create/new (cwd only)
-    alt PR-shaped but unparseable
-        H->>L: log ERROR (unparseable)
-        H-->>M: BLOCK — override via DD_SKIP_PR_REVIEW
-    else parseable
-        H->>E: external_review.py --cwd
-        E->>C: codex (review skill + plan + repo)
+    H->>H: any PR words in the command?
+    alt not plain gh pr create
+        H->>H: ask Sonnet: does this open a PR?
+        H-->>M: "NO" → allow, otherwise BLOCK — run it on its own
+    else plain gh pr create
+        H->>E: external_review.py --cwd --pr-command
+        E->>C: codex (review skill + repo, finds the plan)
         C-->>E: findings + DD-VERDICT line
         alt verdict PASS
             E->>L: log PASS + reset edits + checkpoint
@@ -262,8 +262,8 @@ human overrides with `DD_SKIP_PR_REVIEW`.
 
 ## Hooks & machinery
 
-The hooks are dumb triggers — seven event hooks, three of them hard blocks (the
-edit ceiling, the commit ceiling, the pre-PR gate); the rest are advisory nudges.
+The hooks are dumb triggers — five event hooks, one of them a hard block (the
+pre-PR gate); the rest are advisory nudges.
 A hook emits a configured boundary signal; counting hooks also update state.
 The per-branch `edits.count` and `review.checkpoint` drive review cadence; a separate `discipline.count` drives re-ground nudges.
 The edit- and
@@ -289,8 +289,9 @@ flowchart LR
     class R sink
 ```
 
-Every attempt — model-driven or gate; clean, blocked, or failed — appends one row
-to `reviews.jsonl` through a single writer (`logging_setup.append_review`).
+Every review attempt — model-driven or gate; clean, blocked, or failed — appends one
+row to `reviews.jsonl` through a single writer (`logging_setup.append_review`).
+A command the gate blocks without starting a review leaves only a rolling-log entry.
 Durable (never aged out), append-only, sparse by source; the field groups are in
 [`hooks/README.md` § Observability](skills/disciplined-development/hooks/README.md#observability).
 

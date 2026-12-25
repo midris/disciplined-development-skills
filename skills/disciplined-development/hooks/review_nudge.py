@@ -16,7 +16,7 @@ three accumulated segments on one envelope:
    via ``dd-log`` to reset the counter.
 3. **T2 nudge (cold-read escalation).** Fires when commits-since-last-cold-read
    reaches ``review_tiers.cold_read_escalation.nudge_threshold`` (default 3).
-   Checkpoint-or-fork-base selection mirrors ``commit_block.py``:
+   Checkpoint-or-fork-base selection:
    - Checkpoint exists → ``state.commits_since_checkpoint``.
    - No checkpoint (absent / stale) → ``state.commits_since_fork_base``.
    - No fork base / no trunk → cadence segment omitted (degrade silent).
@@ -168,7 +168,7 @@ def main() -> int:
                 t1_fired = True
 
             # Segment 3 — T2 nudge: fire when commits-since-cold-read >= threshold.
-            # Mirror commit_block.py: checkpoint exists → use it; absent/stale → fork base.
+            # Checkpoint exists → use it; absent/stale → fork base.
             t2_threshold = _cold_read_nudge_threshold()
             since_cp = state.commits_since_checkpoint(repo, branch)
             if since_cp is not None:

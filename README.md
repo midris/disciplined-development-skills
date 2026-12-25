@@ -101,6 +101,8 @@ Hooks run from the installed copies, so changing branches in the DD source check
     report shape.
 - **Python 3** — for the hook stack.
 - **git** — the hooks key behavior off branch / commit / fork-base state.
+- **Claude Code 2.1.295 or later — only for the pre-PR review gate.** Its wiring
+  uses `"onFailure": "block"`, so a review that times out can't let a PR through.
 - **`codex` — only for the pre-PR review gate.** The gate (`external_review.py`)
   runs `codex` against the repo (point `DD_CODEX_BIN` at it if it isn't on
   `PATH`). Without `codex` the gate fails closed — skip it with
@@ -144,9 +146,9 @@ project's `.claude/settings.json` (if the file already has a `hooks` key, merge
 the event arrays rather than replacing them). The commands resolve the scripts
 from the installed copies via `$CLAUDE_PROJECT_DIR`, so no paths need editing.
 
-That block wires the full set — plan-state injection, the re-ground counter,
-the review cadence (edit-counter nudge/block, commit nudge, commit-count
-nudge/block, pre-PR gate), and post-compaction re-grounding.
+That block wires the full set — the re-ground counter, the review-cadence
+nudges (edit count, commit, commit count), the pre-PR gate, and session-start
+re-grounding.
 Per-hook behavior + the `DD_SKIP_<HOOK>` bypass env vars are in
 [`hooks/hook-recipes-claude-code.md`](skills/disciplined-development/hooks/hook-recipes-claude-code.md).
 
@@ -177,12 +179,11 @@ install; if every tool call is blocked, see
 
 ## What to expect
 
-As you work, the hooks surface the discipline at boundaries: advisory nudges as
-edits and commits accumulate, and three hard blocks — an edit ceiling, a commit
-ceiling, and a pre-PR review gate — that deny a tool call with a message until a
-review clears it. You clear a review by running one per the `adversarial-review`
-skill and logging it with `/dd-log`. The full model is in
-[`ARCHITECTURE.md`](ARCHITECTURE.md).
+As you work, the hooks surface the discipline at boundaries.
+Nudges appear as edits and commits accumulate, and never stop a tool call.
+Run a review per the `adversarial-review` skill and log it with `/dd-log` to reset them.
+The one hard block is the pre-PR gate, which denies `gh pr create` until an external review passes.
+The full model is in [`ARCHITECTURE.md`](ARCHITECTURE.md).
 
 ## Recovery / troubleshooting
 

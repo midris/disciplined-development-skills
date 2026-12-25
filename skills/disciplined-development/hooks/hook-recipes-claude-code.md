@@ -17,21 +17,20 @@ Overview: [`README.md`](README.md). Config schema: [`dd-config.md`](dd-config.md
   or `.claude/settings.local.json`'s `env` block) silences a hook for the
   session. The model can't set these per-command — the hook reads its own
   inherited environment, not the tool's. That asymmetry is the load-bearing
-  design of the hard gates.
+  design of the hard gate.
 - **No config-driven disable.** There is no enable/disable map in the config;
-  the hard gates must not be model-disableable.
+  the hard gate must not be model-disableable.
 
 Live source: the Python files in this directory (what `settings.json` invokes).
 Each script's header docstring shows its event + channel. Run the pytest suite
 (see Testing) after changes.
 
-The wired set (`settings.json`) — **three hard blocks, zero kicks:**
+The wired set (`settings.json`) — **one hard block, zero kicks:**
 
 | Event | Matcher | Hook |
 |---|---|---|
 | PreToolUse | `*` (all) | `discipline_nudge.py` |
-| PreToolUse | `Edit\|Write` | `edit_block.py` |
-| PreToolUse | `Bash` | `pre_pr_review.py`, `commit_block.py` |
+| PreToolUse | `Bash` | `pre_pr_review.py` |
 | PostToolUse | `Edit\|Write` | `edit_counter.py` |
 | PostToolUse | `Bash` | `review_nudge.py` |
 | SessionStart | — | `session_reground.py` |
@@ -45,43 +44,9 @@ The wired set (`settings.json`) — **three hard blocks, zero kicks:**
 Bump a per-branch tool-call counter (`discipline.count`) on every PreToolUse.
 At `counters.discipline_threshold` emit a fixed re-ground nudge (re-read
 CLAUDE.md + the active plan, re-check the governing skills) via the
-PreToolUse `additionalContext` envelope, naming the resolved active-plan path;
+PreToolUse `additionalContext` envelope;
 then run the throttled cleanup sweep and reset. Otherwise silent. The text
 never varies by tool — varying it would rebuild the rejected output-scanner.
-
----
-
-## `PreToolUse` — matcher `Edit|Write` — `edit_block.py`
-
-**Class:** hard block (T0 ceiling). **Bypass:** `DD_SKIP_EDIT_BLOCK=1`.
-
-Reads the stored `edits.count` before each Edit or Write. If the count is ≥
-`review_tiers.fast.hard_block_threshold` (default **60**), deny the tool call
-(exit 2) with a message to run a deep review. Never increments —
-that is `edit_counter.py`'s job (PostToolUse).
-
-**Stored-count semantics.** See the Boundary note in [`README.md`](README.md) for the PreToolUse/PostToolUse off-by-one. Clear a blocked counter by running a deep review per the adversarial-review skill and logging it via `dd-log`; for the remediation cycle itself, set `DD_SKIP_EDIT_BLOCK=1` in the launching shell.
-
----
-
-## `PreToolUse` — matcher `Bash` — `commit_block.py`
-
-**Class:** hard block (T2 ceiling). **Bypass:** `DD_SKIP_COMMIT_BLOCK=1`.
-
-Fires only when the Bash command is `git commit` (including `--amend`, via
-`command_match.is_git_commit`). If commits-since-last-deep-review ≥
-`review_tiers.cold_read_escalation.hard_block_threshold` (default **5**), deny
-the commit (exit 2) with a message to run a deep review.
-
-Commit count selection: checkpoint exists → `state.commits_since_checkpoint`;
-no checkpoint (fresh branch or none recorded) → `state.commits_since_fork_base`.
-No fork base → degrade silent (allow). A stored count of 5 means 5 commits have
-landed since the last clean review; this hook denies the 6th.
-
-**Note on `--amend`.** Amend is gated the same as a new commit — the gate is a
-coarse "you owe a deep review" signal, not amend-specific logic. Clear it by
-running a deep review per the adversarial-review skill and logging it via `dd-log`,
-or set `DD_SKIP_COMMIT_BLOCK=1` for the remediation cycle.
 
 ---
 
@@ -89,16 +54,10 @@ or set `DD_SKIP_COMMIT_BLOCK=1` for the remediation cycle.
 
 **Class:** hard gate (T3, the only PR gate). **Bypass:** `DD_SKIP_PR_REVIEW=1`.
 
-Detect `gh pr create` or its alias `gh pr new` (via
-`command_match.find_gh_pr_create`) and extract the chained-`cd` target cwd,
-then delegate to `external_review.py --cwd <cwd>`.
-No base resolution, no `DD_HARD_BLOCK`, no severity scanning — verdict is
-entirely the external gate's responsibility. Any non-zero exit from the
-delegate maps to exit 2 (Claude Code blocks PreToolUse only on exit 2);
-delegate stdout+stderr are re-emitted so findings reach the model. An
-unexpandable chained `cd` (`cd $X && gh pr create`), or any other form only
-`command_match.looks_like_gh_pr_create` recognizes, fails **loud** (block)
-rather than letting an unreviewed PR through.
+A command that starts with `gh pr create` or its alias `gh pr new` runs `external_review.py` on the session's directory.
+Any non-zero exit maps to exit 2, because Claude Code blocks PreToolUse only on exit 2, and the reviewer's output goes to stderr so findings reach the model.
+Any other command that might open a PR goes to a small model first, and is blocked unless the model says it doesn't.
+Steps, accepted edges and the required `timeout` / `onFailure` wiring: [`README.md`](README.md).
 
 ---
 
@@ -130,7 +89,7 @@ segments via the PostToolUse `additionalContext` envelope:
    skill and logging it via `dd-log` to reset the counter.
 3. **T2 nudge:** fires when commits-since-last-deep-review ≥
    `review_tiers.cold_read_escalation.nudge_threshold` (default **3**).
-   Checkpoint-or-fork-base selection mirrors `commit_block.py`. Suggests
+   Counts from the review checkpoint, or the fork base when there is none. Suggests
    running a deep review per the adversarial-review skill and logging it via
    `dd-log` to reset the checkpoint.
 
@@ -187,11 +146,11 @@ here.
 
 ### `external_review.py` (pre-PR codex gate)
 
-Runs a whole-repo codex review anchored to the active plan. Invoked by
+Runs a whole-repo codex review anchored to the plan codex finds for the branch. Invoked by
 `pre_pr_review.py`; also runnable standalone for development/smoke testing.
 
 ```
-python3 external_review.py [--cwd <path>]
+python3 external_review.py [--cwd <path>] [--pr-command <command>]
 ```
 
 Verdict-driven and fail-closed: reads the declared `DD-VERDICT: PASS|BLOCK`
@@ -211,7 +170,7 @@ result to exit 2. Do not wire this script directly as a PreToolUse delegate.
 Schema: [`dd-config.md`](dd-config.md). Single override surface
 `.claude/dd-config.json` over `lib/dd-defaults.json`. Per-hook bypass env vars
 (`DD_SKIP_<HOOK>=1`, in `settings.local.json`) and the override knobs
-(`DD_ACTIVE_PLAN`, `DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) — full tables in
+(`DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) — full tables in
 [`dd-config.md`](dd-config.md#env-vars).
 
 ---
@@ -234,10 +193,8 @@ the suite so logs never touch the real `.claude/.dd-state/`.
 
 ## Reference implementation files (`hooks/`)
 
-- `discipline_nudge.py` — PreToolUse `*` (re-ground counter + plan name + cleanup on fire)
+- `discipline_nudge.py` — PreToolUse `*` (re-ground counter + cleanup on fire)
 - `edit_counter.py` — PostToolUse `Edit|Write` (T0 edit counter + nudge)
-- `edit_block.py` — PreToolUse `Edit|Write` (T0 hard block at 60)
-- `commit_block.py` — PreToolUse `Bash` (T2 hard block at 5 commits)
 - `review_nudge.py` — PostToolUse `Bash` (Gate-3 verify + T1/T2 cadence nudge)
 - `session_reground.py` — SessionStart (re-ground; all sources, source-specific preamble + common body)
 - `pre_pr_review.py` — PreToolUse `Bash` (T3 pre-PR hard gate)
@@ -248,8 +205,7 @@ the suite so logs never touch the real `.claude/.dd-state/`.
 - `lib/cleanup.py` — age + orphaned-branch housekeeping sweep
 - `lib/logging_setup.py` — rolling JSONL logging + `append_review` (reviews.jsonl)
 - `lib/severity.py` — `parse_findings` (finding lines) + `parse_verdict` (declared verdict)
-- `lib/command_match.py` — git-commit / gh-pr-create command matchers
-- `lib/plan.py` — active-plan resolution
+- `lib/command_match.py` — git-commit command matchers
 - `lib/reviewer_runner.py` — external-reviewer subprocess runner; `lib/envelope.py`
   — the exit-0 hook envelope
 - `tests/` — pytest suite for all of the above
