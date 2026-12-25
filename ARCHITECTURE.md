@@ -33,7 +33,7 @@ flowchart TB
     end
     subgraph L2["② Hooks — dumb triggers (Claude Code)"]
         direction LR
-        SOFT["Soft nudges<br/>plan-state · discipline · edit-counter<br/>review · reground"]
+        SOFT["Soft nudges<br/>discipline · edit-counter<br/>review · reground"]
         HARD["Hard gate<br/>pre_pr_review"]
     end
     subgraph L3["③ Machinery — minimal Python"]

@@ -103,7 +103,8 @@ If an unusual spelling gets through, prefer changing the question over growing t
 
 Accepted edges:
 
-- PRs opened outside a Claude Code Bash call, or by a script the command runs, are not seen.
+- PRs opened outside a Claude Code Bash call, or by a script or `make` target the command runs, are not seen.
+  The hook reads only the command text; it guards against forgetting the review, not evading it. Keep merging a human decision as the backstop.
 - A repo the session can't `cd` into and stay in needs `/add-dir`, or the bypass.
 
 Wire the hook as in `examples/settings.hooks.json`, with `"timeout": 900` and `"onFailure": "block"` (Claude Code 2.1.295 or later).

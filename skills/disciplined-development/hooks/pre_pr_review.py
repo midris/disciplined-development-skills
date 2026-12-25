@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """pre_pr_review.py — PreToolUse Bash gate: the only hard block.
 
-No PR is opened from a Claude Code session without an external review:
+Blocks an agent from opening a PR with ``gh`` before an external review:
 
 1. A loose word check picks out commands that might open a PR. It is meant to
    over-match.
@@ -15,6 +15,11 @@ No PR is opened from a Claude Code session without an external review:
 
 The hook does not parse shell. New spellings are the model's problem, not a
 reason to extend the word check.
+
+Accepted limit: it sees only the command text, so a script or ``make`` target
+that opens a PR gets through. Following what a command runs would bring back the
+complexity this hook dropped. It is a guard against forgetting the review, not
+against evading it. Keep merging a human decision as the backstop.
 
 Claude Code blocks a PreToolUse call only on exit 2, so every block returns 2.
 It also lets the call through when a hook times out or fails, unless the hook is
