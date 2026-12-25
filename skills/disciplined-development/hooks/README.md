@@ -23,6 +23,7 @@ police"). The intelligence stays in the model; the hook just marks the moment.
 Five hook scripts (one event entry each) plus two model-callable tools.
 **One hard block, zero kicks** — everything except the pre-PR gate is an
 advisory nudge.
+Nudges repeat at regular intervals and never block, because a capable agent needs the reminder, not a stop in the middle of its work.
 
 | Hook | Event | Matcher | Behavior | Bypass |
 |---|---|---|---|---|
@@ -99,12 +100,11 @@ It does not parse shell; it works in three steps:
 2. A command that starts with `gh pr create` or `gh pr new` gets a review of the session's current directory.
 3. For any other match, Sonnet (`claude -p`, 30 s limit) answers whether it really opens a PR. A clear "NO" passes. "YES", an error or an unclear answer blocks, and the message says to run `gh pr create` on its own from the right checkout.
 
-If an unusual spelling gets through, prefer changing the question over growing the word check.
-
 Accepted edges:
 
-- PRs opened outside a Claude Code Bash call, or by a script or `make` target the command runs, are not seen.
-  The hook reads only the command text; it guards against forgetting the review, not evading it. Keep merging a human decision as the backstop.
+- A PR opened outside a Claude Code Bash call, by a script the command runs, or with a disguised spelling is not seen.
+  The gate is for an agent that forgets the review, not one that evades it, and merging still needs the owner's approval.
+  The comment at `_PR_WORDS` in `pre_pr_review.py` has the full reason and when to extend the check.
 - A repo the session can't `cd` into and stay in needs `/add-dir`, or the bypass.
 
 Wire the hook as in `examples/settings.hooks.json`, with `"timeout": 900` and `"onFailure": "block"` (Claude Code 2.1.295 or later).

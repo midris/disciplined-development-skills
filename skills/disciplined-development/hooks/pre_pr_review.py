@@ -13,13 +13,8 @@ Blocks an agent from opening a PR with ``gh`` before an external review:
    because after a ``cd`` or inside a wrapper this hook can't tell which
    directory to review.
 
-The hook does not parse shell. New spellings are the model's problem, not a
-reason to extend the word check.
-
-Accepted limit: it sees only the command text, so a script or ``make`` target
-that opens a PR gets through. Following what a command runs would bring back the
-complexity this hook dropped. It is a guard against forgetting the review, not
-against evading it. Keep merging a human decision as the backstop.
+The hook reads only the command text and does not parse shell. The comment at
+``_PR_WORDS`` says what that misses and why it is accepted.
 
 Claude Code blocks a PreToolUse call only on exit 2, so every block returns 2.
 It also lets the call through when a hook times out or fails, unless the hook is
@@ -48,6 +43,18 @@ HOOK_NAME = "pre_pr_review"
 
 _PLAIN = re.compile(r"\s*gh\s+pr\s+(?:create|new)\b")
 # Whole words, in this order, anywhere in the command.
+#
+# Accepted limit: a command without these words runs unseen, so a PR opened by a
+# script or `make` target, through curl or GraphQL, or with a disguised spelling
+# (`g\h pr create`) gets no review. Catching those means parsing shell and
+# following what a command runs. The parser this replaced was about 260 lines and
+# still resolved some `cd` forms to the wrong directory
+# (plans/completed/2026-10-28-pre-pr-cwd-resolution.md). The gate is for an agent
+# that forgets the review, not one that evades it: no curl, GraphQL or disguised
+# form appeared in about 13,200 agent commands checked on 2026-12-25. An
+# unreviewed PR also still needs the owner's approval to merge, a rule each
+# project's CLAUDE.md sets (examples/starter.CLAUDE.md has it).
+# Add a form here only once an agent has really used it.
 _PR_WORDS = (("gh", "pr", "create|new"), ("gh", "api", "pulls"))
 
 _CHECK_TIMEOUT_S = 30

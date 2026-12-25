@@ -78,7 +78,8 @@ Phase tracker: {{LINK_TO_ROADMAP.MD_IF_USED}}. Don't duplicate phase status, shi
 - Chunk branch: `feature/phase-<N>-chunk-<M>-<short-name>` from the phase branch
 - PR flow: chunk branch -> phase branch -> `{{MAIN_BRANCH}}`
 - Each chunk PR must pass focused tests before merge.
-- **Never squash-merge.** Use `gh pr merge --merge` (merge-commit). Feature branches are deleted after merge; the merge commit is the only way per-branch commit history survives on `{{MAIN_BRANCH}}`.
+- **The agent may open PRs; only {{PROJECT_OWNER}} approves merging them.** Running `gh pr merge` needs {{PROJECT_OWNER}}'s explicit approval each time. A passing review or a cleared hook is not approval. Keep this rule: the pre-PR gate can miss a PR opened in an unusual way, and this is what stops it from merging unreviewed.
+- **Never squash-merge.** Once a merge is approved, use `gh pr merge --merge` (merge-commit). Feature branches are deleted after merge; the merge commit is the only way per-branch commit history survives on `{{MAIN_BRANCH}}`.
 - When dispatching a code-review agent on a chunk, list the new test functions by name in the prompt — agents grep by contract and miss new tests that overlap with older ones in the same file.
 - **Evaluation subagents run read-only and bounded.** Dispatch test / review / research subagents (findings, not commits) via a no-write-tool agent type (Claude Code: `Explore`) and keep it to a small fixed set of rounds — a "don't edit" instruction is not enough, and open-ended pressure-test/review loops are the failure to avoid.
 
