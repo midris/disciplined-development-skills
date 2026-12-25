@@ -4,8 +4,8 @@
 Usage:
     python3 external_review.py [--cwd <path>]
 
-Runs a whole-repo codex review anchored to the active plan and the adversarial-
-review skill pointer.  Reads the declared ``DD-VERDICT: PASS|BLOCK`` from the
+Runs a whole-repo codex review that follows the adversarial-review skill and is
+anchored to the plan codex finds for the branch.  Reads the declared ``DD-VERDICT: PASS|BLOCK`` from the
 codex last-message file (``-o``), logs every attempt to ``reviews.jsonl``, and
 exits 0 only on PASS.  Fail-closed: every other outcome (BLOCK, no verdict,
 missing binary, timeout, empty output, non-zero/abnormal codex exit) exits
@@ -52,7 +52,6 @@ if str(_BASE_DIR) not in sys.path:
 from hooks.lib import (  # noqa: E402
     config,
     logging_setup,
-    plan,
     review_record,
     reviewer_runner,
     severity,
@@ -121,10 +120,11 @@ def _resolve_timeout() -> float:
 
 
 def _build_prompt(repo: str) -> str:
-    """Build a deterministic, plan-anchored prompt for ``codex exec``.
+    """Build the prompt for ``codex exec``.
 
-    Includes a pointer to the review skill (resolved against ``repo``) and the
-    active-plan path.  Does NOT stuff the skill body — codex reads it itself.
+    Points at the review skill (resolved against ``repo``) and leaves finding
+    the plan to codex, which can read the branch; a path chosen here would be a
+    guess.  Does NOT stuff the skill body — codex reads it itself.
     """
     prompt_path = config.get(
         "review.prompt_path",
@@ -136,22 +136,15 @@ def _build_prompt(repo: str) -> str:
     else:
         skill_pointer = prompt_path
 
-    # Active plan — resolve with cwd anchored to repo so the fallback glob hits
-    # the right plans/ dir.  Env DD_ACTIVE_PLAN wins; otherwise pointer file /
-    # newest mtime in plans/*.md relative to the repo.
-    active_plan_result = plan.resolve_active_plan(cwd=repo)
-    if active_plan_result is not None:
-        plan_path, _ = active_plan_result
-        plan_section = f"Active plan: {plan_path}"
-    else:
-        plan_section = "(no active plan found)"
-
     return (
         f"Review this repository following the review guidelines at: {skill_pointer}\n"
-        f"{plan_section}\n"
-        f"Review the entire repository against the plan above.\n"
+        f"Find the plan or spec this branch implements, starting from the "
+        f"plan files changed on this branch and its commit messages, and name "
+        f"it in your reply.\n"
+        f"Review the entire repository against that plan.\n"
         f"The plan may be phased (chunks/PRs): treat unchecked or explicitly-future "
         f"sections as out of scope — planned work, not missing work.\n"
+        f"If no plan applies, say so and review against the commit messages.\n"
         f"Emit findings as: - [PN] file:line: summary\n"
         f"End with a final line containing only DD-VERDICT: PASS or DD-VERDICT: BLOCK "
         f"(nothing trailing)."

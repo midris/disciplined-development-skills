@@ -18,7 +18,7 @@ Scenarios:
   T5  shim times out (inject tiny timeout via DD_REVIEW_TIMEOUT override) →
         non-zero, ERROR reason=timeout
   T6  empty last-message file → non-zero, ERROR reason=empty_output
-  T7  built prompt contains active-plan path AND skill pointer
+  T7  built prompt points at the skill and asks codex to find the plan
 """
 
 from __future__ import annotations
@@ -33,13 +33,8 @@ GATE = Path(__file__).resolve().parent.parent / "external_review.py"
 _BASE_DIR = Path(__file__).resolve().parents[2]  # dir containing the `hooks` package
 
 # Shipped defaults with the new review.{reviewer,model,effort} keys.
-# test_external_review needs a plan pointer so the gate can build its prompt.
 DEFAULTS = {
     "branch_convention": {"trunk_branches": ["master", "main"]},
-    "plans": {
-        "active_plan_pointer": ".claude/active-plan",
-        "fallback_glob": ["plans/*.md"],
-    },
     "review": {
         "prompt_path": ".claude/skills/adversarial-review/SKILL.md",
         "reviewer": "codex",
@@ -231,7 +226,7 @@ def gate_env(tmp_path):
     skill_dir.mkdir(parents=True)
     (skill_dir / "SKILL.md").write_text("# Adversarial review\nReview the repo.\n")
 
-    # Create an active plan so the prompt builder can include it.
+    # A plan file the prompt must not single out (see T7).
     plans_dir = repo / "plans"
     plans_dir.mkdir()
     plan_file = plans_dir / "2026-06-01-test-plan.md"
@@ -445,41 +440,24 @@ def test_empty_last_message_exits_nonzero_logs_error_empty_output(gate_env, tmp_
 
 
 # ---------------------------------------------------------------------------
-# T7 — prompt contains plan path AND skill pointer
+# T7 — prompt points at the skill and asks codex to find the plan
 # ---------------------------------------------------------------------------
 
 
-def test_built_prompt_contains_plan_path_and_skill_pointer(gate_env, tmp_path):
-    """The argv the shim records must contain the active-plan path and the
-    skill pointer path — proving the gate builds a deterministic, plan-anchored
-    prompt without reading the skill body itself.
-    """
-    env, repo, log_dir = gate_env
+def test_prompt_points_at_the_skill_and_asks_the_reviewer_to_find_the_plan(
+    gate_env, tmp_path
+):
+    """The hook never guesses a plan. gate_env seeds one under plans/, and the
+    prompt must not name it."""
+    env, repo, _log_dir = gate_env
 
-    proc, argv = _argv_log(env, repo, tmp_path)
+    _proc, argv = _argv_log(env, repo, tmp_path)
+    prompt = "\n".join(argv)
 
-    # The gate must have passed a prompt string to codex exec; find it.
-    # The prompt is the final positional argument to `codex exec`.
-    prompt_arg = ""
-    for i, token in enumerate(argv):
-        if token == "--":
-            # Everything after -- is the prompt (unlikely shape but guard it)
-            prompt_arg = " ".join(argv[i + 1:])
-            break
-    # If no --, the prompt is the last non-flag token following exec flags.
-    # We collect the full argv and look for the plan path / skill path anywhere
-    # in a token that is not a flag value.
-    full_argv_text = "\n".join(argv)
-
-    # The skill pointer path must appear somewhere in the argv.
-    assert ".claude/skills/adversarial-review/SKILL.md" in full_argv_text, (
-        f"skill pointer not in argv: {argv}"
-    )
-    # The plan path must appear somewhere in the argv.
-    plan_path_fragment = "plans/"
-    assert plan_path_fragment in full_argv_text, (
-        f"plan path not in argv: {argv}"
-    )
+    assert ".claude/skills/adversarial-review/SKILL.md" in prompt
+    assert "plan files changed on this branch" in prompt
+    assert "If no plan applies" in prompt
+    assert "2026-06-01-test-plan.md" not in prompt
 
 
 # ---------------------------------------------------------------------------

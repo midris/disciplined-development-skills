@@ -26,8 +26,8 @@ advisory nudge.
 
 | Hook | Event | Matcher | Behavior | Bypass |
 |---|---|---|---|---|
-| `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the plan, re-check the skills" nudge (naming the resolved active-plan path) and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
-| `pre_pr_review.py` | PreToolUse | `Bash` (`gh pr create` / `gh pr new`) | **Hard gate.** Detect → resolve cwd → delegate to `external_review.py --cwd`. Any non-zero result maps to exit 2. No base resolution; no `DD_HARD_BLOCK`. A PR-shaped command whose cwd it can't resolve (unparseable chained `cd`, wrapper, mention) logs an ERROR row and blocks rather than letting an unreviewed PR through. | `DD_SKIP_PR_REVIEW` |
+| `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the active plan, re-check the skills" nudge and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
+| `pre_pr_review.py` | PreToolUse | `Bash` (`gh pr create` / `gh pr new`) | **Hard gate.** At the start of a command, runs `external_review.py` on the session's directory and blocks on any non-zero result. Anywhere else in a command, blocks and asks for it as its own command. | `DD_SKIP_PR_REVIEW` |
 | `edit_counter.py` | PostToolUse | `Edit\|Write` | Increment `edits.count`; emit a nudge on each edit once the stored count reaches 30, continuing until a clean review resets the counter via `dd-log`. Advisory only — PostToolUse runs after the edit. | `DD_SKIP_EDIT_COUNTER` |
 | `review_nudge.py` | PostToolUse | `Bash` | On a landed commit: always emit a Gate-3 **verify** reminder; also a nudge when `edits.count` ≥ 30; also a nudge when commits-since-last-deep-review ≥ 3. | `DD_SKIP_REVIEW_NUDGE` |
 | `session_reground.py` | SessionStart | — | On every session (re)start, emit a source-specific preamble + shared re-ground instructions. Fires on all sources (startup/resume/clear/compact); unknown source fires with a generic preamble. | `DD_SKIP_SESSION_REGROUND` |
@@ -77,8 +77,8 @@ stdin — a blank pipe must not log a false PASS or fire the reset). There is no
 
 **`external_review.py` — hook-callable pre-PR gate.** Runs a whole-repo,
 plan-anchored review with an external model (codex). Builds a deterministic
-prompt — a pointer to the review skill + the active-plan path + "review the
-repository against this plan." Reads the declared `DD-VERDICT: PASS|BLOCK`
+prompt — a pointer to the review skill, plus an instruction to find the plan or
+spec the branch implements and review the repository against it. Reads the declared `DD-VERDICT: PASS|BLOCK`
 from codex's last-message output (`-o` file); exits 0 only on PASS.
 Fail-closed: a BLOCK verdict, missing/unparseable verdict, codex binary
 missing, timeout, empty output, or non-zero/abnormal codex exit all exit
@@ -90,15 +90,15 @@ non-zero and log an ERROR row. On PASS, logs a PASS row and stamps state
 python3 external_review.py [--cwd <path>]
 ```
 
-`pre_pr_review.py` is the hook wrapper: it detects `gh pr create` (or its
-alias `gh pr new`), resolves the cwd, and delegates `external_review.py --cwd <cwd>`.
-A command it can't resolve still blocks when one command in it has `gh` (or a
-`$VAR`), then a `pr` token whose first non-flag token is `create` or `new`,
-or can't be known (a substitution such as `gh pr -R "$(cat .repo)" …`).
-So "through the printer … created", `gh pr view 12 && echo created` and
-"pr #42: new" in a `gh issue create` title don't trigger the gate; any mention
-of the whole command does, quoted or not (fail-closed).
-The matcher docstrings in `lib/command_match.py` list the accepted edges.
+`pre_pr_review.py` is the hook wrapper.
+It looks for `gh pr create` (or its alias `gh pr new`) with one pattern and does not parse shell.
+A command that starts with it gets a review of the session's current directory.
+A command that has it anywhere else (after a `cd`, in a wrapper, in a commit message) is blocked without a review, and the message says to run it on its own or reword the mention.
+Accepted edges:
+
+- `gh -R <repo> pr create` doesn't match, so it is not reviewed.
+- A repo the session can't `cd` into and stay in needs `/add-dir`, or the bypass.
+
 Any non-zero result from the delegate maps to exit 2 (Claude Code blocks
 PreToolUse only on exit 2).
 Delegate stdout+stderr are re-emitted so findings reach the model.
@@ -170,7 +170,7 @@ retention/cleanup.
   from `log_review.py` (model-driven rounds). Every attempt is logged including
   failures — `decision` is `PASS`, `BLOCK`, or `ERROR`; an ERROR row carries a
   `reason` field (`cli_missing` / `timeout` / `outage` / `empty_output` /
-  `no_verdict` / `unparseable`). Never aged out. Schema groups: when/correlation
+  `no_verdict`). Never aged out. Schema groups: when/correlation
   (`ts`, best-effort `run_id`/`session_id`/`harness`); lookup keys (`repo`,
   `branch`, `head_sha`, `base`); cadence (`edits_count`,
   `commits_since_checkpoint`, `trigger`); reviewer (`source`, `reviewer`,
@@ -201,7 +201,7 @@ retention/cleanup.
 - **Escape hatches:** `DD_SKIP_<HOOK>=1` env vars (in
   `.claude/settings.local.json`) silence a hook. Env, not config — a human
   escape the model can't set by editing a tracked file. Override knobs
-  (`DD_ACTIVE_PLAN`, `DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) live there too. Full
+  (`DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) live there too. Full
   reference: `dd-config.md`.
 
 ## Companion skills

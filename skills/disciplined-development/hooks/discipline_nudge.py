@@ -42,7 +42,7 @@ _BASE_DIR = _HERE.parent  # the dir containing the `hooks` package
 if str(_BASE_DIR) not in sys.path:
     sys.path.insert(0, str(_BASE_DIR))
 
-from hooks.lib import cleanup, config, logging_setup, plan, state  # noqa: E402
+from hooks.lib import cleanup, config, logging_setup, state  # noqa: E402
 from hooks.lib.envelope import Envelope  # noqa: E402
 
 HOOK_NAME = "discipline_nudge"
@@ -52,8 +52,8 @@ DEFAULT_THRESHOLD = 50
 REGROUND_TEXT = (
     "Discipline check-in — you've accumulated several tool calls without "
     "re-grounding. Before the next one:\n"
-    "  - Re-read CLAUDE.md and the active plan from disk — don't trust "
-    "recall.\n"
+    "  - Re-read CLAUDE.md and the active plan, if there is one, from disk — "
+    "don't trust recall.\n"
     "  - Re-check the governing skills for the work in flight "
     "(disciplined-development + the companion skills its gates name).\n"
     "  - Confirm the current step still matches the plan; if scope moved, "
@@ -83,9 +83,8 @@ def _payload_cwd() -> str:
 
 def _git(cwd: str, *args: str) -> tuple[int, str]:
     try:
-        # timeout matches the sibling plan._git_toplevel: this hook runs on
-        # every PreToolUse, so a stuck git (index.lock from a crashed git,
-        # misbehaving fsmonitor, slow NFS) must not block the tool call.
+        # This hook runs on every PreToolUse, so a stuck git (index.lock from a
+        # crashed git, misbehaving fsmonitor, slow NFS) must not block the call.
         r = subprocess.run(
             ["git", "-C", cwd, *args], capture_output=True, text=True, timeout=5
         )
@@ -136,26 +135,8 @@ def main() -> int:
         logger.emit("pass", count=count, threshold=threshold)
         return 0
 
-    # Resolve the active plan — path only, no checkbox parsing (dumb hook).
-    # Defense-in-depth: wrap in try/except so any unexpected exception from
-    # plan resolution (e.g. config type bugs not yet guarded in plan.py) can
-    # never prevent env.emit() + state.reset() from running — an un-reset
-    # counter crash-loops every subsequent tool call.
-    try:
-        plan_result = plan.resolve_active_plan(cwd=repo)
-    except Exception:
-        plan_result = None
-    if plan_result is not None:
-        plan_path, plan_label = plan_result
-        plan_line = (
-            f"Active plan: {plan_path} (via {plan_label})"
-            " — re-read it from disk before continuing."
-        )
-    else:
-        plan_line = "No active plan pinned — set .claude/active-plan or DD_ACTIVE_PLAN."
-
     env = Envelope("PreToolUse")
-    env.accumulate(REGROUND_TEXT + "\n" + plan_line)
+    env.accumulate(REGROUND_TEXT)
     env.emit()
     state.reset(repo, branch, COUNTER_NAME)
 

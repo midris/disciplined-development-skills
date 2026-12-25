@@ -237,13 +237,12 @@ sequenceDiagram
     participant C as codex
     participant L as log + state
     M->>H: Bash "gh pr create …"
-    H->>H: detect gh pr create/new (cwd only)
-    alt PR-shaped but unparseable
-        H->>L: log ERROR (unparseable)
-        H-->>M: BLOCK — override via DD_SKIP_PR_REVIEW
-    else parseable
+    H->>H: look for gh pr create/new
+    alt inside a longer command
+        H-->>M: BLOCK — run it as its own command
+    else starts the command
         H->>E: external_review.py --cwd
-        E->>C: codex (review skill + plan + repo)
+        E->>C: codex (review skill + repo, finds the plan)
         C-->>E: findings + DD-VERDICT line
         alt verdict PASS
             E->>L: log PASS + reset edits + checkpoint

@@ -5,7 +5,7 @@ Steps for upgrading an **existing** deployment across breaking changes.
 > **Installing fresh? Skip this file** — none of it applies to a new install.
 > It only matters if you already have an older deployment of this bundle.
 
-## Edit and commit blocks removed
+## Simpler hooks: edit and commit blocks removed
 
 `edit_block.py` and `commit_block.py` no longer ship.
 **Edit `.claude/settings.json` before you reinstall.**
@@ -13,10 +13,17 @@ If it still calls a script that is gone, Python exits 2, Claude Code reads that 
 
 1. In `.claude/settings.json`, remove the two `PreToolUse` entries that run `edit_block.py` and `commit_block.py`. Keep `pre_pr_review.py`, which shares the `Bash` matcher.
 2. Rerun `install-skills.sh <project>`.
-3. Optional cleanup: drop `DD_SKIP_EDIT_BLOCK` and `DD_SKIP_COMMIT_BLOCK` from `.claude/settings.local.json`, and `hard_block_threshold` from `.claude/dd-config.json`. Nothing reads them now.
+3. Optional cleanup of settings nothing reads now:
+   - `.claude/settings.local.json`: `DD_SKIP_EDIT_BLOCK`, `DD_SKIP_COMMIT_BLOCK`, `DD_ACTIVE_PLAN`
+   - `.claude/dd-config.json`: `hard_block_threshold`, `plans`
+   - the `.claude/active-plan` file
 
-The edit-count and commit-count nudges are unchanged.
 If you reinstalled first and are locked out, make the step 1 edit outside the agent.
+
+What else changes:
+
+- The pre-PR gate blocks `gh pr create` inside a longer command, such as `cd x && gh pr create`. Run it on its own, from the repo.
+- The reviewer finds the branch's plan itself. The hooks no longer look one up.
 
 ## From symlinks to copies
 

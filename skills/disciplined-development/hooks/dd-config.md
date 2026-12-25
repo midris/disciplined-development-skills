@@ -99,15 +99,6 @@ Observability — comprehensive + on by default; tuned by retention/cleanup.
 
 ---
 
-## `plans`
-
-| Key | Type | Default | Description |
-|---|---|---|---|
-| `active_plan_pointer` | string | `".claude/active-plan"` | File holding the active plan path (one line). |
-| `fallback_glob` | list[string] | `["plans/*.md"]` | mtime-fallback plan discovery (newest match wins). |
-
----
-
 ## `review`
 
 | Key | Type | Default | Description |
@@ -159,7 +150,6 @@ tool-call time — hooks read their inherited environment).
 
 | Env var | Effect |
 |---|---|
-| `DD_ACTIVE_PLAN` | Force the active plan path (highest-priority resolution). |
 | `DD_LOG_DIR` | Override the log directory (highest-priority). |
 | `DD_REVIEW_TIMEOUT` | Override `codex.pr_review_timeout_s`. |
 | `DD_CODEX_BIN` | Path to the `codex` binary the pre-PR gate runs (default `codex` on `PATH`). |
@@ -167,17 +157,4 @@ tool-call time — hooks read their inherited environment).
 **Set in:** the launching shell, `~/.claude/settings.json` `env`, or
 `<project>/.claude/settings.local.json` `env`. (`DD_CONFIG` / `DD_DEFAULTS`
 redirect the config files — for tests only; `CLAUDE_PROJECT_DIR` is harness-set
-and locates `.claude/dd-config.json` (see Overview → Precedence); `DD_HARD_BLOCK`
-is set internally by `pre_pr_review` and is not user-facing.)
-
----
-
-## Active-plan resolution
-
-Priority (used by `discipline_nudge` and `external_review`):
-
-1. `DD_ACTIVE_PLAN` env var (explicit override — returned as-is, even if the
-   path doesn't exist).
-2. `.claude/active-plan` file (first non-empty line; repo-relative).
-3. mtime fallback over `plans.fallback_glob` (newest match; annotated in
-   output as heuristic).
+and locates `.claude/dd-config.json` (see Overview → Precedence).)

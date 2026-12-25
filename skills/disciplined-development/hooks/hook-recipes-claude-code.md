@@ -44,7 +44,7 @@ The wired set (`settings.json`) — **one hard block, zero kicks:**
 Bump a per-branch tool-call counter (`discipline.count`) on every PreToolUse.
 At `counters.discipline_threshold` emit a fixed re-ground nudge (re-read
 CLAUDE.md + the active plan, re-check the governing skills) via the
-PreToolUse `additionalContext` envelope, naming the resolved active-plan path;
+PreToolUse `additionalContext` envelope;
 then run the throttled cleanup sweep and reset. Otherwise silent. The text
 never varies by tool — varying it would rebuild the rejected output-scanner.
 
@@ -54,16 +54,10 @@ never varies by tool — varying it would rebuild the rejected output-scanner.
 
 **Class:** hard gate (T3, the only PR gate). **Bypass:** `DD_SKIP_PR_REVIEW=1`.
 
-Detect `gh pr create` or its alias `gh pr new` (via
-`command_match.find_gh_pr_create`) and extract the chained-`cd` target cwd,
-then delegate to `external_review.py --cwd <cwd>`.
-No base resolution, no `DD_HARD_BLOCK`, no severity scanning — verdict is
-entirely the external gate's responsibility. Any non-zero exit from the
-delegate maps to exit 2 (Claude Code blocks PreToolUse only on exit 2);
-delegate stdout+stderr are re-emitted so findings reach the model. An
-unexpandable chained `cd` (`cd $X && gh pr create`), or any other form only
-`command_match.looks_like_gh_pr_create` recognizes, fails **loud** (block)
-rather than letting an unreviewed PR through.
+A command that starts with `gh pr create` or its alias `gh pr new` runs `external_review.py --cwd <session cwd>`.
+Any non-zero exit maps to exit 2, because Claude Code blocks PreToolUse only on exit 2, and the reviewer's output goes to stderr so findings reach the model.
+A command with those words anywhere else is blocked without a review and told to run it on its own.
+Matching rules and accepted edges: [`README.md`](README.md).
 
 ---
 
@@ -152,7 +146,7 @@ here.
 
 ### `external_review.py` (pre-PR codex gate)
 
-Runs a whole-repo codex review anchored to the active plan. Invoked by
+Runs a whole-repo codex review anchored to the plan codex finds for the branch. Invoked by
 `pre_pr_review.py`; also runnable standalone for development/smoke testing.
 
 ```
@@ -176,7 +170,7 @@ result to exit 2. Do not wire this script directly as a PreToolUse delegate.
 Schema: [`dd-config.md`](dd-config.md). Single override surface
 `.claude/dd-config.json` over `lib/dd-defaults.json`. Per-hook bypass env vars
 (`DD_SKIP_<HOOK>=1`, in `settings.local.json`) and the override knobs
-(`DD_ACTIVE_PLAN`, `DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) — full tables in
+(`DD_LOG_DIR`, `DD_REVIEW_TIMEOUT`) — full tables in
 [`dd-config.md`](dd-config.md#env-vars).
 
 ---
@@ -199,7 +193,7 @@ the suite so logs never touch the real `.claude/.dd-state/`.
 
 ## Reference implementation files (`hooks/`)
 
-- `discipline_nudge.py` — PreToolUse `*` (re-ground counter + plan name + cleanup on fire)
+- `discipline_nudge.py` — PreToolUse `*` (re-ground counter + cleanup on fire)
 - `edit_counter.py` — PostToolUse `Edit|Write` (T0 edit counter + nudge)
 - `review_nudge.py` — PostToolUse `Bash` (Gate-3 verify + T1/T2 cadence nudge)
 - `session_reground.py` — SessionStart (re-ground; all sources, source-specific preamble + common body)
@@ -211,8 +205,7 @@ the suite so logs never touch the real `.claude/.dd-state/`.
 - `lib/cleanup.py` — age + orphaned-branch housekeeping sweep
 - `lib/logging_setup.py` — rolling JSONL logging + `append_review` (reviews.jsonl)
 - `lib/severity.py` — `parse_findings` (finding lines) + `parse_verdict` (declared verdict)
-- `lib/command_match.py` — git-commit / gh-pr-create command matchers
-- `lib/plan.py` — active-plan resolution
+- `lib/command_match.py` — git-commit command matchers
 - `lib/reviewer_runner.py` — external-reviewer subprocess runner; `lib/envelope.py`
   — the exit-0 hook envelope
 - `tests/` — pytest suite for all of the above

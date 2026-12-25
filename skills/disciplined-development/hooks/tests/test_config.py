@@ -62,11 +62,8 @@ def test_defaults_roundtrip_nested_dot_path():
     assert config.get("counters.review_threshold") is None
     assert config.get("review.prompt_path") == ".claude/skills/adversarial-review/SKILL.md"
     assert config.get("branch_convention.trunk_branches") == ["master", "main"]
-    assert config.get("plans.active_plan_pointer") == ".claude/active-plan"
-    assert config.get("plans.fallback_glob") == ["plans/*.md"]
-    # skip_section_headers was consumed only by the deleted inject_plan_state
-    # parser; it must be absent from defaults (not merely undefined).
-    assert config.get("plans.skip_section_headers") is None
+    # No hook looks up a plan, so there is nothing to configure.
+    assert config.get("plans") is None
     assert config.get("codex.pr_review_timeout_s") == 600
     # --- review gate config (new in Sub-task A / Task 2.2) ---
     assert config.get("review.reviewer") == "codex"
