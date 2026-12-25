@@ -50,8 +50,8 @@ The 540-entry run index resolves each repetition to its retained first answer an
 Cases are development scenarios known during authoring, not reserved transfer tests.
 The comparison measures complete-version discovery conditions, not isolated body or description effects.
 The three-repetition scope was explicitly selected by the owner; it is smaller than the methodology's five-repetition default.
-No pure nonfactual negative-trigger task or new no-skill arm was included in this final comparison.
-Earlier controls informed development but are not evidence of a contemporaneous no-skill advantage here.
+The discovery comparison omitted a pure nonfactual negative-trigger task.
+The [historical no-skill baseline](results/no-skill/summary.md) covers the same 20 cases under earlier scoring and cannot establish a contemporaneous advantage.
 The broad trigger and remaining selection misses are accepted limits of this adoption.
 
 ## Assessment

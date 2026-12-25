@@ -10,7 +10,8 @@ It includes 420 new sessions and 120 exact reused 06g sessions, with 1,620 same-
 
 06g was competitive with comprehensive and more frequently read than shipped in this collection, while using substantially less text.
 This is bounded development evidence, not statistical equivalence, held-out validation or proof of benefit over no skill.
-The selected comparison has no no-skill arm.
+The [no-skill comparison by model and case](results/no-skill/summary.md) puts 180 earlier [control scores](results/no-skill/scores.tsv) beside the 180 compact-06g answers.
+The controls use three historical criteria and 06g uses four adjudicated criteria. Keep the two sets separate.
 Known weaknesses include exact dates inferred from notices, applying evidence beyond its established scope, and unsupported technical asides.
 The owner accepted these limits after whole-answer review; no last-minute wording changes were made.
 
@@ -22,7 +23,7 @@ From the checkout root:
 python3 tests/skills/disciplined-research/verify.py
 ```
 
-This checks the adopted bytes, 180 replay configurations and their inputs, 540 results in 180 three-session cells, raw/adjudicated seals, frozen baseline records, and aggregate counts.
+This checks the adopted bytes, 180 replay configurations and their inputs, 540 results in 180 three-session cells, raw/adjudicated seals, 180 historical controls, their comparison table, frozen baseline records and aggregate counts.
 It does not call a model or certify the semantic judgments.
 For authorized private evidence verification:
 
@@ -82,7 +83,7 @@ The [protocol](protocol.md) defines case purposes and scoring; [per-answer score
 
 1. Verify the baseline before changing anything. Keep its skill snapshots, inputs, prompts, settings, scores and seals unchanged.
 2. Put the candidate and its new configurations in a separate study directory. Derive them from the matching model/case configurations here, preserving source paths and varying only the declared experimental factor.
-3. Agree on models, repetitions, affected cases and regression coverage before collection. The retained comparison has three sessions per model/candidate/variation; add a no-skill arm when testing contribution, since this baseline has none.
+3. Agree on models, repetitions, affected cases and regression coverage before collection. The retained comparison has three sessions per model/candidate/variation; add a no-skill arm when testing contribution, because the historical controls used different scoring.
 4. Run fresh sessions through the maintained runner with the frozen decision question and discovery questions where applicable. Record new identities and any model, tool or live-source drift; changed conditions are a new comparison, not exact matches.
 5. Score complete first answers blind under [the rubric](results/rubric.txt) before reading diagnostics. Compare matching cells and individual unresolved facts across all four score axes, with concrete reader consequences. Do not expect identical generated wording or turn incidental defects into decision failures.
 6. Retain new transcripts, inventories, scores and diagnostic findings separately. Apply useful findings to the fixtures, prompts, runner or process; update the accepted baseline only after an explicit decision.

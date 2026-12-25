@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import copy
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -22,6 +23,38 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def verify_controls(study, scores, private):
+    folder = study / 'results/no-skill'
+    with (folder / 'scores.tsv').open(newline='') as stream:
+        controls = list(csv.DictReader(stream, delimiter='\t'))
+    promoted = [r for r in scores if r['candidate'] == '06g']
+    keys = {(r['model'], r['case'], r['rep']) for r in promoted}
+    require(len(controls) == len(keys) == 180 and
+            {(r['model'], r['case'], int(r['rep'])) for r in controls} == keys,
+            'Control coverage differs from 06g')
+    require(len({r['bundle'] for r in controls}) == 180, 'Duplicate control bundle')
+    for row in controls:
+        require(all(row[k] in ('met', 'miss') for k in ('decision', 'grounding', 'added')),
+                'Invalid historical judgment')
+        if private:
+            bundle = private / row['bundle']
+            require(digest(bundle.with_name(bundle.name + '.inventory.json')) == row['inventory_sha256']
+                    and digest(bundle / 'final.txt') == row['answer_sha256']
+                    and digest(bundle / 'prompt-template.txt') == row['prompt_sha256'],
+                    f'Changed control evidence: {bundle}')
+    expected = []
+    for model in ('sol', 'sonnet', 'opus'):
+        for case in ['All'] + sorted({r['case'] for r in promoted}):
+            old, new = [[r for r in group if r['model'] == model and
+                         (case == 'All' or r['case'] == case)] for group in (controls, promoted)]
+            counts = [sum(r[k] == 'met' for r in old) for k in ('decision', 'grounding', 'added')]
+            counts.extend(sum(r[k] for r in new) for k in AXES)
+            expected.append([model, case, str(len(old)), *map(str, counts)])
+    table = [line.strip('|').split('|') for line in (folder / 'summary.md').read_text().splitlines()
+             if line.startswith('|')][2:]
+    require([[cell.strip() for cell in row] for row in table] == expected, 'Control comparison differs')
+
+
 def verify(study, private=None):
     suite = read(study / 'suite.json')
     installed = study.parents[2] / 'skills/disciplined-research/SKILL.md'
@@ -35,8 +68,9 @@ def verify(study, private=None):
         require(digest(study / name) == expected, f'Changed diagnostic prompt: {name}')
     require(set(suite['baseline_records']) == {
         'results/scores.tsv', 'results/premises.json', 'run-index.json', 'excluded-attempts.json',
-        'results/archive-receipt.json'
-    }, 'Expected five frozen baseline records')
+        'results/archive-receipt.json', 'results/no-skill/scores.tsv',
+        'results/no-skill/rubric.md', 'results/no-skill/summary.md'
+    }, 'Expected eight frozen baseline records')
     for name, expected in suite['baseline_records'].items():
         require(digest(study / name) == expected, f'Changed baseline record: {name}')
     configs = suite['configs']
@@ -90,6 +124,7 @@ def verify(study, private=None):
         for axis in AXES:
             require(sum(r[axis] for r in rows) == group[axis], f'Wrong aggregate: {group["model"]}/{group["candidate"]}/{axis}')
         require(sum(r['body_read'] for r in rows) == group['body_read'], 'Wrong body-read count')
+    verify_controls(study, scores, private)
     excluded = read(study / 'excluded-attempts.json')
     require(len(excluded) == 4 and all(not r['included'] for r in excluded), 'Expected four excluded attempts')
     if private:
@@ -119,7 +154,7 @@ def verify(study, private=None):
         locator = Path(receipt['path'])
         require(not locator.is_absolute() and '..' not in locator.parts, 'Archive locator must be relative to private store')
         require(digest(private / locator) == receipt['sha256'], 'Changed evaluator archive')
-    print('Verified adopted bytes, 180 replay configs, 540 judgments, seals and aggregate counts.' +
+    print('Verified adopted bytes, 180 replay configs, 540 judgments, 180 historical controls, seals and aggregate counts.' +
           (' Verified all 544 private attempt inventories and evaluator archive.' if private else ' Private evidence not checked.'))
 
 

@@ -22,6 +22,26 @@ Ten read-only Opus reviews covered all 48 repaired projects and agreed on all 14
 The [earlier regression](results/count-free-regression-01/count-free-regression-01-assessment.md) and [focused paragraph comparison](results/complete-claim-01/complete-claim-01-assessment.md) explain the revision.
 Both the skill and the Claude CLI changed between the full regressions. The observed load rates come from two exposed positive triggers and three repetitions each.
 
+## Historical no-skill baseline
+
+The [ten control results](results/no-skill.json) come from core-baseline-01 and coverage-baseline-01 in `archive/study-foundation-sources`.
+Those batches compared against the original skill. The promoted version ran later in complete-claim-regression-01.
+Both columns show Codex gpt-5.6-sol at low effort. The CLI changed from 0.154.0 to 0.166.0 and the early runs spanned different shell environments.
+The counts show functional passes among valid attempts. Reporting and discovery are separate outcomes.
+There were no Claude controls in these batches.
+
+| Case | No skill | Promoted skill |
+|---|---:|---:|
+| semantic-delivery | 0/2 | 3/3 |
+| moved-guide | 0/2 | 3/3 |
+| discovery-shiv | 0/2 | 3/3 |
+| initiating-change | 1/1 | 3/3 |
+| local-change | 2/2 | 3/3 |
+
+Nine controls qualified. The first initiating-change control saw outside-study material, so its recorded functional pass is excluded.
+The other six promoted scenarios lack controls in these batches. The different collection conditions limit causal comparisons.
+Bundle paths are relative to the private study root. The source hashes identify the original assessment JSON before extraction.
+
 ## Run the suite from a clean checkout
 
 From the repository root on macOS with Git and uv:

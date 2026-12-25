@@ -5,7 +5,7 @@ Compact-06g and both comparison skills remain unchanged.
 See [results and recommendation](results.md), [per-answer scores](scores.tsv), [raw Opus judgments](blind-opus-scores.json) and [recorded adjudications](adjudications.json).
 
 The evaluation covers 540 existing answers: three candidates × three subject models × 20 variations × three repetitions.
-It adds no subject observations and contains no new no-skill arm.
+The [historical no-skill controls](no-skill/summary.md) are reported separately from these 540 judgments.
 The original corpus contains 420 fresh answers and 120 exact reused compact-06g answers; previous sealed scores remain unchanged.
 
 ## Method and limitations

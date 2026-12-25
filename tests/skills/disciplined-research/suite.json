@@ -1971,6 +1971,9 @@
     "results/premises.json": "29a0f8cb5f44957737e6732f1aa675ea7a6062aaf072a1254aee5ef76019c132",
     "run-index.json": "9739d8ea00b8120ee358539ee004875cb514ee47f8802fea047494c47db61c38",
     "excluded-attempts.json": "85e9b4c9f727a28683122a74758c4b465a8d1c44ef13b9861dad0fe15080bdee",
-    "results/archive-receipt.json": "d86f2672e60cea93f91b8a61c78876e1e0165bac0b02148ea7c3c71f9106d266"
+    "results/archive-receipt.json": "d86f2672e60cea93f91b8a61c78876e1e0165bac0b02148ea7c3c71f9106d266",
+    "results/no-skill/rubric.md": "716a3896084c240f621fa52b07e9814e86c32871cc43ad947a3686cf87513e94",
+    "results/no-skill/scores.tsv": "fd1676ffe6dfa35c6c95628b2e0635e7b61ef86f610b377a60bc6bd519b5a316",
+    "results/no-skill/summary.md": "b4133a611d7d0c5a2b81422ec84fd2f553b4c24ac7717d959c90e7c95bc9d643"
   }
 }
