@@ -25,7 +25,7 @@ If you reinstalled first and are locked out, make the step 1 edit outside the ag
 What else changes:
 
 - The pre-PR gate blocks `gh pr create` inside a longer command, such as `cd x && gh pr create`. Run it on its own, from the right checkout.
-- When a command only might open a PR, the gate asks Haiku through the `claude` CLI, which adds a second or two.
+- When a command only might open a PR, the gate asks Sonnet through the `claude` CLI, which adds a second or two.
 - A blocked PR now shows the review's findings.
 - The reviewer finds the branch's plan itself. The hooks no longer look one up.
 

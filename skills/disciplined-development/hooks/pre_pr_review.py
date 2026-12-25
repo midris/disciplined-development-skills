@@ -108,7 +108,7 @@ def _model_rules_it_out(command: str) -> bool:
     """
     try:
         result = subprocess.run(
-            [os.environ.get("DD_CLAUDE_BIN") or "claude", "-p", "--model", "haiku",
+            [os.environ.get("DD_CLAUDE_BIN") or "claude", "-p", "--model", "sonnet",
              "--tools", "", "--setting-sources", "", "--no-session-persistence"],
             input=_QUESTION + command,
             capture_output=True,

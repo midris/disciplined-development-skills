@@ -97,7 +97,7 @@ It does not parse shell; it works in three steps:
 
 1. A loose check looks for the words `gh … pr … create|new` or `gh … api … pulls`, in that order, anywhere in the command. Everything else passes.
 2. A command that starts with `gh pr create` or `gh pr new` gets a review of the session's current directory.
-3. For any other match, Haiku (`claude -p`, 30 s limit) answers whether it really opens a PR. A clear "NO" passes. "YES", an error or an unclear answer blocks, and the message says to run `gh pr create` on its own from the right checkout.
+3. For any other match, Sonnet (`claude -p`, 30 s limit) answers whether it really opens a PR. A clear "NO" passes. "YES", an error or an unclear answer blocks, and the message says to run `gh pr create` on its own from the right checkout.
 
 If an unusual spelling gets through, prefer changing the question over growing the word check.
 

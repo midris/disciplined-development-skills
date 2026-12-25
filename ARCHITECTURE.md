@@ -239,7 +239,7 @@ sequenceDiagram
     M->>H: Bash "gh pr create …"
     H->>H: any PR words in the command?
     alt not plain gh pr create
-        H->>H: ask Haiku: does this open a PR?
+        H->>H: ask Sonnet: does this open a PR?
         H-->>M: "NO" → allow, otherwise BLOCK — run it on its own
     else plain gh pr create
         H->>E: external_review.py --cwd --pr-command
