@@ -1972,8 +1972,11 @@
     "run-index.json": "9739d8ea00b8120ee358539ee004875cb514ee47f8802fea047494c47db61c38",
     "excluded-attempts.json": "85e9b4c9f727a28683122a74758c4b465a8d1c44ef13b9861dad0fe15080bdee",
     "results/archive-receipt.json": "d86f2672e60cea93f91b8a61c78876e1e0165bac0b02148ea7c3c71f9106d266",
-    "results/no-skill/rubric.md": "716a3896084c240f621fa52b07e9814e86c32871cc43ad947a3686cf87513e94",
-    "results/no-skill/scores.tsv": "fd1676ffe6dfa35c6c95628b2e0635e7b61ef86f610b377a60bc6bd519b5a316",
-    "results/no-skill/summary.md": "b4133a611d7d0c5a2b81422ec84fd2f553b4c24ac7717d959c90e7c95bc9d643"
+    "results/no-skill/scores.tsv": "da74cdb28f566bea445ddbabf6a900739ec704684242540936058dc5bd9ac2b7",
+    "results/no-skill/summary.md": "4cbf08d3d863dcca6c27c10062530648c2ef0fc0681c4d986b5a8fa7b7131bf9",
+    "results/no-skill/raw.json": "6a59cf2e563b82ac957c69058ae853e631a0489ad239555672b5b2b2477a929f",
+    "results/no-skill/corrections.json": "54588d675b04b3ea4874703aa12bc195b96b603f5f8e8318135ead6e9ae9fb2d",
+    "results/no-skill/findings.md": "98e79f67b57208565ddcf0af94a2abe8e21fff2116b6b55452687ab715673bf8",
+    "results/no-skill/receipt.json": "228622adc8870e5b18c93b0639c3ab20009a6a4ac03cdb914935d42d84a05b76"
   }
 }

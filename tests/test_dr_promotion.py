@@ -66,7 +66,8 @@ def test_unrelated_collector_edit_does_not_invalidate_baseline(tmp_path):
 @pytest.mark.parametrize("changed", [
     "results/scores.tsv", "results/premises.json", "run-index.json",
     "excluded-attempts.json", "results/archive-receipt.json",
-    "results/no-skill/scores.tsv", "results/no-skill/rubric.md",
+    "results/no-skill/scores.tsv", "results/no-skill/raw.json", "results/no-skill/corrections.json",
+    "results/no-skill/receipt.json", "results/no-skill/findings.md",
     "results/no-skill/summary.md",
 ])
 def test_dr_verifier_rejects_baseline_record_drift(tmp_path, changed):
@@ -89,3 +90,50 @@ def test_private_archive_locator_is_relative_to_supplied_store():
     assert ".." not in Path(receipt["path"]).parts
     sources = json.loads((study / "sources.json").read_text())
     assert sources["evaluation_archive_receipt"] == "results/archive-receipt.json"
+
+
+@pytest.mark.parametrize(("name", "message"), [
+    ("scores.tsv", "Rescore mismatch"),
+    ("summary.md", "Control comparison differs"),
+])
+def test_rescore_rejects_inconsistent_views_even_after_repinning(tmp_path, name, message):
+    import hashlib
+
+    study = tmp_path / STUDY
+    shutil.copytree(ROOT / STUDY, study)
+    skill = Path("skills/disciplined-research/SKILL.md")
+    (tmp_path / skill).parent.mkdir(parents=True)
+    shutil.copyfile(ROOT / skill, tmp_path / skill)
+    relative = "results/no-skill/" + name
+    target = study / relative
+    lines = target.read_text().splitlines()
+    if name == "scores.tsv":
+        column = lines[0].split("\t").index("facts_ok")
+        row = lines[1].split("\t")
+        row[column] = str(1 - int(row[column]))
+        lines[1] = "\t".join(row)
+    else:
+        lines = [line for line in lines if not line.startswith("| sol | All |")]
+    target.write_text("\n".join(lines) + "\n")
+    suite = json.loads((study / "suite.json").read_text())
+    suite["baseline_records"][relative] = hashlib.sha256(target.read_bytes()).hexdigest()
+    (study / "suite.json").write_text(json.dumps(suite))
+    result = subprocess.run([sys.executable, str(study / "verify.py")], capture_output=True, text=True)
+    assert result.returncode != 0
+    assert message in result.stderr
+
+
+def test_trace_flags_are_bound_to_the_blind_receipt(tmp_path):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("verify_dr", ROOT / STUDY / "verify.py")
+    verifier = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(verifier)
+    study = tmp_path / STUDY
+    shutil.copytree(ROOT / STUDY, study)
+    receipt = study / "results/no-skill/receipt.json"
+    contents = json.loads(receipt.read_text())
+    contents["trace_digest"] = "0" * 64
+    receipt.write_text(json.dumps(contents))
+    with pytest.raises(ValueError, match="Trace seal mismatch"):
+        verifier.verify_controls(study, verifier.read(study / "results/scores.json"), None)

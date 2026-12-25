@@ -1,7 +1,8 @@
 # Baseline verification
 
 The package verifies the adopted skill, 180 replay configurations, 540 judgments, score seals, diagnostic prompts, frozen baseline records and aggregate counts without model calls.
-The private check additionally verifies all 544 attempt inventories and the evaluator archive.
+The retrospective check replays corrections for 360 judgments, matches the 06g subjects and recomputes the comparison table.
+The private check verifies the 544 original attempt inventories, 180 control inventories and both evaluator archives.
 Automated checks cover the real checkout, changed diagnostic inputs and baseline records, and portable evidence locators.
 A separate test compares the output of `StudyDiagnostics(...).stages()` byte-for-byte with all three frozen prompts; unrelated collector edits do not invalidate the baseline.
 CI runs these checks for baseline and runner changes.
