@@ -47,6 +47,7 @@ The [Disciplined Research adoption record](skills/disciplined-research/README.md
 The final result set must include the no-skill baseline and the results for the exact promoted version, with any differences in model, effort, cases or scoring stated.
 If there is no no-skill baseline, say so in the adoption record.
 Leave out intermediate experiments.
+Keep only the most recent complete result set for each comparison arm.
 
 Use one PR per adopted skill. Put its protocol, runnable cases, assessment rules and adoption results under `tests/skills/<skill>/` and install the exact tested bytes under `skills/<skill>/`.
 Use the existing manifest, attempt index and assessment to identify the candidate digest, case set, runner revision, provider settings, results and evidence inventories.
