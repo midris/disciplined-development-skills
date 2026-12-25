@@ -44,10 +44,15 @@ The [Disciplined Research adoption record](skills/disciplined-research/README.md
 
 ## Promoting a skill
 
-The final result set must include the no-skill baseline and the results for the exact promoted version, with any differences in model, effort, cases or scoring stated.
-If there is no no-skill baseline, say so in the adoption record.
-Leave out intermediate experiments.
-Keep only the most recent complete result set for each comparison arm.
+Before promotion, verify that the no-skill baseline and the exact candidate (body and description) cover the agreed comparison cases, models, effort settings and repetitions.
+Score both sets of first answers under the same frozen criteria and record the rubric version.
+Check the task inputs, diagnostic prompts, exclusions and scoring procedure for differences that affect comparison.
+If the rubric changes during development, rescore both sets consistently from retained evidence or collect the missing evidence before promotion.
+If a comparable baseline is missing or incomplete, pause promotion unless the owner explicitly accepts the gap.
+Record any exception, affected cases and limits in the adoption record. Keep incompatible results separate.
+
+Publish the latest complete comparison available at promotion, with no-skill and promoted results side by side. Leave out intermediate experiments.
+Preserve that record when models or methods change later. Report later evaluations separately.
 
 Use one PR per adopted skill. Put its protocol, runnable cases, assessment rules and adoption results under `tests/skills/<skill>/` and install the exact tested bytes under `skills/<skill>/`.
 Use the existing manifest, attempt index and assessment to identify the candidate digest, case set, runner revision, provider settings, results and evidence inventories.
