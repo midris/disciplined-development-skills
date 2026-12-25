@@ -162,8 +162,6 @@ stateDiagram-v2
     Nudging --> Fresh: clean review
 ```
 
-See the Boundary note under the hook table for the PreToolUse/PostToolUse off-by-one.
-
 ## Observability
 
 Every hook emits structured traces — comprehensive, on by default, tuned by
