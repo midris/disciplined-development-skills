@@ -63,7 +63,12 @@ def test_unrelated_collector_edit_does_not_invalidate_baseline(tmp_path):
     assert result.returncode == 0, result.stderr
 
 
-@pytest.mark.parametrize("changed", ["results/scores.tsv", "results/premises.json", "run-index.json", "excluded-attempts.json", "results/archive-receipt.json"])
+@pytest.mark.parametrize("changed", [
+    "results/scores.tsv", "results/premises.json", "run-index.json",
+    "excluded-attempts.json", "results/archive-receipt.json",
+    "results/no-skill/scores.tsv", "results/no-skill/rubric.md",
+    "results/no-skill/summary.md",
+])
 def test_dr_verifier_rejects_baseline_record_drift(tmp_path, changed):
     shutil.copytree(ROOT / STUDY, tmp_path / STUDY)
     for relative in ("skills/disciplined-research/SKILL.md", "tests/runner/src/skilltest/follow_up.py"):

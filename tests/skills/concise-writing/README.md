@@ -18,6 +18,21 @@ On the numeric-only task, Claude gave the required literal-only reply in 5/5 run
 The reports distinguish the active assessment, Opus first passes and changes after exposure to prior scores.
 Native discovery of the exact adopted description/body pair across the prepared suite remains unmeasured.
 
+## No-skill comparison
+
+The [focused assessment](results/revised-body-discovery-01/evaluation/assessment.md#body-results-and-qualitative-differences) compared no CW with the original body under its old description.
+The promoted version kept that body and changed the description. Its [handoff](results/final-comparison-01/handoff-02/evaluation/assessment.md) and [comment](results/final-comparison-01/screen-02/evaluation/assessment.md) results come from separate explicit-loading trials.
+Each cell shows active-assessor passes on Codex gpt-5.6-sol and Claude Sonnet 5, respectively, both at low effort.
+
+| Task | No skill (Codex / Claude) | Original (Codex / Claude) | Promoted (Codex / Claude) |
+|---|---:|---:|---:|
+| Long handoff | 5/5 · 5/5 | 5/5 · 5/5 | 5/5 · 5/5 |
+| Document addition | 5/5 · 5/5 | 5/5 · 5/5 | No matching trial |
+| Explicit comments | 5/5 · 5/5 | 5/5 · 5/5 | 5/5 · 5/5 |
+
+Opus scored the Codex document-addition controls 4/5. The [disputed fifth answer](results/revised-body-discovery-01/evaluation/assessment.md#disputed-control-sequence) remained unresolved after reconciliation.
+These explicit-loading results do not measure native selection.
+
 ## Run the suite offline
 
 From the checkout root, run:

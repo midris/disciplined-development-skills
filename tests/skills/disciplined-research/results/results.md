@@ -27,7 +27,7 @@ Columns count answers meeting each criterion after adjudication; the criteria ov
 These are discoverable-condition results, including skill skips.
 Body-read counts are observational and cannot isolate the body's causal effect.
 In particular, Sonnet read shipped in only 15/60 answers versus 40/60 for comprehensive and 46/60 for 06g.
-This review cannot establish improvement over no skill because no no-skill answers were included.
+The [historical no-skill comparison](no-skill/summary.md) uses different scoring and cannot establish improvement over no skill.
 
 ## Where the same unresolved fact was handled differently
 

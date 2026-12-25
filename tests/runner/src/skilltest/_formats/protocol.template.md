@@ -74,4 +74,5 @@ Remaining forecast by selected work category, including tooling: <estimates/unce
 ## Results and decision
 
 Batch assessments: <links or not yet collected>
+Promotion comparison: <no-skill and exact candidate results, candidate digest, shared frozen rubric version, coverage by model/effort/case/repetition, input and diagnostic differences, exclusions, gaps and owner acceptance of any exception>
 Owner rewrite/adoption decision and evidence basis: <citation or pending; reference assessment conclusions>

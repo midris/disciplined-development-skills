@@ -387,6 +387,7 @@ Record which cases influenced authoring and which remained unexposed.
 If the suite changes after a new failure is found, version it and apply the new expectations consistently to the original and rewrite.
 Do not select a favorable isolated run or conceal consequential regressions inside an average score.
 
+Before recommending adoption, apply the [promotion comparison requirements](../README.md#promoting-a-skill) to the no-skill controls and the exact selected skill.
 Recommend retaining the original, adopting the rewrite, revising it further or gathering specifically missing evidence.
 The owner makes the adoption decision from that comparison and may defer it while further studies proceed.
 A study can close with its findings, limitations and deferred adoption recorded; choosing a version is required before rollout, not before studying another skill.

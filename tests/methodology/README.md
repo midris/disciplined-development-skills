@@ -19,4 +19,5 @@ Use these milestones in the active plan as each skill is selected. Keep study-sp
 
 The [runner guide](../runner/README.md#study-documents) gives the exact commands and freeze order. The [format contracts](formats/README.md) define the six generated documents, including which records are created before collection and which require observed results. Keep raw evidence in the protocol’s external store.
 
+Before recommending adoption, [check the no-skill baseline against the exact candidate](../README.md#promoting-a-skill) and record any gaps in the protocol.
 At promotion, follow the [testing-change handoff](../README.md#preserve-testing-changes-at-promotion), including diagnostic findings and an explicit runner capability check.
