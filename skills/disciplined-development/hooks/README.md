@@ -176,7 +176,7 @@ retention/cleanup.
   record per review attempt, written by `logging_setup.append_review` (the
   single writer). **Multi-source:** `source: external-gate` rows from
   `external_review.py` (the pre-PR codex path) and `source: model-review` rows
-  from `log_review.py` (model-driven rounds). Every attempt is logged including
+  from `log_review.py` (model-driven rounds). Every review attempt is logged including
   failures — `decision` is `PASS`, `BLOCK`, or `ERROR`; an ERROR row carries a
   `reason` field (`cli_missing` / `timeout` / `outage` / `empty_output` /
   `no_verdict`). Never aged out. Schema groups: when/correlation

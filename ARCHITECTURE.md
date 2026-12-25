@@ -289,8 +289,9 @@ flowchart LR
     class R sink
 ```
 
-Every attempt — model-driven or gate; clean, blocked, or failed — appends one row
-to `reviews.jsonl` through a single writer (`logging_setup.append_review`).
+Every review attempt — model-driven or gate; clean, blocked, or failed — appends one
+row to `reviews.jsonl` through a single writer (`logging_setup.append_review`).
+A command the gate blocks without starting a review leaves only a rolling-log entry.
 Durable (never aged out), append-only, sparse by source; the field groups are in
 [`hooks/README.md` § Observability](skills/disciplined-development/hooks/README.md#observability).
 
