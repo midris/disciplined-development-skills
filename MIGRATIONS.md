@@ -11,7 +11,9 @@ Steps for upgrading an **existing** deployment across breaking changes.
 **Edit `.claude/settings.json` before you reinstall.**
 If it still calls a script that is gone, Python exits 2, Claude Code reads that as a block, and every edit and Bash call is denied.
 
-1. In `.claude/settings.json`, remove the two `PreToolUse` entries that run `edit_block.py` and `commit_block.py`. Keep `pre_pr_review.py`, which shares the `Bash` matcher.
+1. In `.claude/settings.json`, remove the two `PreToolUse` entries that run `edit_block.py` and `commit_block.py`.
+   Keep the `pre_pr_review.py` entry and add `"timeout": 900` and `"onFailure": "block"` to it, as in `examples/settings.hooks.json` (needs Claude Code 2.1.295 or later).
+   Without them, a review that hits the hook's time limit lets the PR through.
 2. Rerun `install-skills.sh <project>`.
 3. Optional cleanup of settings nothing reads now:
    - `.claude/settings.local.json`: `DD_SKIP_EDIT_BLOCK`, `DD_SKIP_COMMIT_BLOCK`, `DD_ACTIVE_PLAN`
@@ -22,7 +24,9 @@ If you reinstalled first and are locked out, make the step 1 edit outside the ag
 
 What else changes:
 
-- The pre-PR gate blocks `gh pr create` inside a longer command, such as `cd x && gh pr create`. Run it on its own, from the repo.
+- The pre-PR gate blocks `gh pr create` inside a longer command, such as `cd x && gh pr create`. Run it on its own, from the right checkout.
+- When a command only might open a PR, the gate asks Haiku through the `claude` CLI, which adds a second or two.
+- A blocked PR now shows the review's findings.
 - The reviewer finds the branch's plan itself. The hooks no longer look one up.
 
 ## From symlinks to copies

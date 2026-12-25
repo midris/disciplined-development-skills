@@ -15,7 +15,9 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/disciplined-development/hooks/pre_pr_review.py\""
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/disciplined-development/hooks/pre_pr_review.py\"",
+            "timeout": 900,
+            "onFailure": "block"
           }
         ]
       }

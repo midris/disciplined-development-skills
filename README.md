@@ -101,6 +101,8 @@ Hooks run from the installed copies, so changing branches in the DD source check
     report shape.
 - **Python 3** — for the hook stack.
 - **git** — the hooks key behavior off branch / commit / fork-base state.
+- **Claude Code 2.1.295 or later — only for the pre-PR review gate.** Its wiring
+  uses `"onFailure": "block"`, so a review that times out can't let a PR through.
 - **`codex` — only for the pre-PR review gate.** The gate (`external_review.py`)
   runs `codex` against the repo (point `DD_CODEX_BIN` at it if it isn't on
   `PATH`). Without `codex` the gate fails closed — skip it with

@@ -54,10 +54,10 @@ never varies by tool — varying it would rebuild the rejected output-scanner.
 
 **Class:** hard gate (T3, the only PR gate). **Bypass:** `DD_SKIP_PR_REVIEW=1`.
 
-A command that starts with `gh pr create` or its alias `gh pr new` runs `external_review.py --cwd <session cwd>`.
+A command that starts with `gh pr create` or its alias `gh pr new` runs `external_review.py` on the session's directory.
 Any non-zero exit maps to exit 2, because Claude Code blocks PreToolUse only on exit 2, and the reviewer's output goes to stderr so findings reach the model.
-A command with those words anywhere else is blocked without a review and told to run it on its own.
-Matching rules and accepted edges: [`README.md`](README.md).
+Any other command that might open a PR goes to a small model first, and is blocked unless the model says it doesn't.
+Steps, accepted edges and the required `timeout` / `onFailure` wiring: [`README.md`](README.md).
 
 ---
 
@@ -150,7 +150,7 @@ Runs a whole-repo codex review anchored to the plan codex finds for the branch. 
 `pre_pr_review.py`; also runnable standalone for development/smoke testing.
 
 ```
-python3 external_review.py [--cwd <path>]
+python3 external_review.py [--cwd <path>] [--pr-command <command>]
 ```
 
 Verdict-driven and fail-closed: reads the declared `DD-VERDICT: PASS|BLOCK`

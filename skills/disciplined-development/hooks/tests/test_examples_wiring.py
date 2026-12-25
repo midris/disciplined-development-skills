@@ -115,3 +115,15 @@ def test_pr_gate_is_the_only_wired_pretooluse_hook_that_can_block():
         for hook in group["hooks"]
     }
     assert wired == {"discipline_nudge.py", "pre_pr_review.py"}
+
+
+def test_pr_gate_blocks_when_it_times_out_or_fails():
+    """Claude Code runs the tool call when a hook times out or fails, unless
+    onFailure says otherwise. The hook must also outlast the reviewer, so a slow
+    review ends with the reviewer's own message and log row."""
+    pre = json.loads(_EXAMPLES_SETTINGS.read_text())["hooks"]["PreToolUse"]
+    (gate,) = [h for g in pre for h in g["hooks"] if "pre_pr_review" in h["command"]]
+    defaults = json.loads((_HOOKS_DIR / "lib" / "dd-defaults.json").read_text())
+
+    assert gate["onFailure"] == "block"
+    assert gate["timeout"] >= defaults["codex"]["pr_review_timeout_s"] + 60

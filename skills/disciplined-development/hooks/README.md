@@ -27,7 +27,7 @@ advisory nudge.
 | Hook | Event | Matcher | Behavior | Bypass |
 |---|---|---|---|---|
 | `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the active plan, re-check the skills" nudge and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
-| `pre_pr_review.py` | PreToolUse | `Bash` (`gh pr create` / `gh pr new`) | **Hard gate.** At the start of a command, runs `external_review.py` on the session's directory and blocks on any non-zero result. Anywhere else in a command, blocks and asks for it as its own command. | `DD_SKIP_PR_REVIEW` |
+| `pre_pr_review.py` | PreToolUse | `Bash` | **Hard gate.** Plain `gh pr create`: runs `external_review.py` on the session's directory and blocks on any non-zero result. Any other command that might open a PR: a small model decides, and unless it says no, blocks and asks for `gh pr create` on its own. | `DD_SKIP_PR_REVIEW` |
 | `edit_counter.py` | PostToolUse | `Edit\|Write` | Increment `edits.count`; emit a nudge on each edit once the stored count reaches 30, continuing until a clean review resets the counter via `dd-log`. Advisory only — PostToolUse runs after the edit. | `DD_SKIP_EDIT_COUNTER` |
 | `review_nudge.py` | PostToolUse | `Bash` | On a landed commit: always emit a Gate-3 **verify** reminder; also a nudge when `edits.count` ≥ 30; also a nudge when commits-since-last-deep-review ≥ 3. | `DD_SKIP_REVIEW_NUDGE` |
 | `session_reground.py` | SessionStart | — | On every session (re)start, emit a source-specific preamble + shared re-ground instructions. Fires on all sources (startup/resume/clear/compact); unknown source fires with a generic preamble. | `DD_SKIP_SESSION_REGROUND` |
@@ -87,17 +87,27 @@ non-zero and log an ERROR row. On PASS, logs a PASS row and stamps state
 `DD_HARD_BLOCK`.
 
 ```
-python3 external_review.py [--cwd <path>]
+python3 external_review.py [--cwd <path>] [--pr-command <command>]
 ```
 
+`--pr-command` shows codex the command that opens the PR, so it can block when `--head` or `--repo` points at other code than the checkout.
+
 `pre_pr_review.py` is the hook wrapper.
-It looks for `gh pr create` (or its alias `gh pr new`) with one pattern and does not parse shell.
-A command that starts with it gets a review of the session's current directory.
-A command that has it anywhere else (after a `cd`, in a wrapper, in a commit message) is blocked without a review, and the message says to run it on its own or reword the mention.
+It does not parse shell; it works in three steps:
+
+1. A loose check looks for the words `gh … pr … create|new` or `gh … api … pulls`, in that order, anywhere in the command. Everything else passes.
+2. A command that starts with `gh pr create` or `gh pr new` gets a review of the session's current directory.
+3. For any other match, Haiku (`claude -p`, 30 s limit) answers whether it really opens a PR. A clear "NO" passes. "YES", an error or an unclear answer blocks, and the message says to run `gh pr create` on its own from the right checkout.
+
+If an unusual spelling gets through, prefer changing the question over growing the word check.
+
 Accepted edges:
 
-- `gh -R <repo> pr create` doesn't match, so it is not reviewed.
+- PRs opened outside a Claude Code Bash call, or by a script the command runs, are not seen.
 - A repo the session can't `cd` into and stay in needs `/add-dir`, or the bypass.
+
+Wire the hook as in `examples/settings.hooks.json`, with `"timeout": 900` and `"onFailure": "block"` (Claude Code 2.1.295 or later).
+Without them Claude Code runs the command anyway when the hook times out or crashes, and its default limit (600 s) is no longer than the reviewer's own.
 
 Any non-zero result from the delegate maps to exit 2 (Claude Code blocks
 PreToolUse only on exit 2).

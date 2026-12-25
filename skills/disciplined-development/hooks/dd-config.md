@@ -126,7 +126,7 @@ if `codex` is absent. To skip the gate instead, set `DD_SKIP_PR_REVIEW`.
 
 | Key | Type | Default | Description |
 |---|---|---|---|
-| `pr_review_timeout_s` | int | `600` | Wall-clock timeout for the codex reviewer in `external_review.py`. Env: `DD_REVIEW_TIMEOUT`. |
+| `pr_review_timeout_s` | int | `600` | Wall-clock timeout for the codex reviewer in `external_review.py`. Env: `DD_REVIEW_TIMEOUT`. Keep it below the `timeout` on the `pre_pr_review.py` hook in `settings.json` (900 in the example), or the hook is cut off before the review ends. |
 
 ---
 
@@ -152,6 +152,7 @@ tool-call time — hooks read their inherited environment).
 |---|---|
 | `DD_LOG_DIR` | Override the log directory (highest-priority). |
 | `DD_REVIEW_TIMEOUT` | Override `codex.pr_review_timeout_s`. |
+| `DD_CLAUDE_BIN` | Path to the `claude` binary the pre-PR gate asks whether a command opens a PR (default `claude` on `PATH`). |
 | `DD_CODEX_BIN` | Path to the `codex` binary the pre-PR gate runs (default `codex` on `PATH`). |
 
 **Set in:** the launching shell, `~/.claude/settings.json` `env`, or

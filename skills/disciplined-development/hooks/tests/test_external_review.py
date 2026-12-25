@@ -458,6 +458,36 @@ def test_prompt_points_at_the_skill_and_asks_the_reviewer_to_find_the_plan(
     assert "plan files changed on this branch" in prompt
     assert "If no plan applies" in prompt
     assert "2026-06-01-test-plan.md" not in prompt
+    assert "opened with this command" not in prompt  # only with --pr-command
+
+
+def test_pr_command_is_shown_to_the_reviewer(gate_env, tmp_path):
+    """Codex judges whether --head / --repo match the checkout; the hook doesn't
+    parse them."""
+    env, repo, _log_dir = gate_env
+    log = tmp_path / "argv.log"
+
+    proc = subprocess.run(
+        [sys.executable, str(GATE), "--cwd", str(repo),
+         "--pr-command", "gh pr create --head other/branch"],
+        capture_output=True, text=True,
+        env={**env, "DD_REVIEW_ARGV_LOG": str(log),
+             "DD_REVIEW_STUB_STDOUT": "DD-VERDICT: PASS", "DD_REVIEW_STUB_EXIT": "0"},
+    )
+
+    assert proc.returncode == 0, proc.stderr
+    prompt = log.read_text()
+    assert "opened with this command" in prompt
+    assert "gh pr create --head other/branch" in prompt
+
+
+def test_block_prints_the_findings(gate_env):
+    """The agent has to see what to fix, not only that something is wrong."""
+    env, repo, _log_dir = gate_env
+    proc = _run(env, repo,
+                stub_stdout="- [P1] hooks/foo.py:10: bad thing\nDD-VERDICT: BLOCK")
+    assert proc.returncode != 0
+    assert "hooks/foo.py:10: bad thing" in proc.stderr
 
 
 # ---------------------------------------------------------------------------

@@ -226,7 +226,7 @@ a blocking round logs `BLOCK` and changes no state. The iteration cap and
 cold-read escape are owned by
 [`adversarial-review-loop`](skills/adversarial-review-loop/SKILL.md).
 
-### Pre-PR gate (deterministic, fail-closed)
+### Pre-PR gate (fail-closed)
 
 ```mermaid
 sequenceDiagram
@@ -237,11 +237,12 @@ sequenceDiagram
     participant C as codex
     participant L as log + state
     M->>H: Bash "gh pr create …"
-    H->>H: look for gh pr create/new
-    alt inside a longer command
-        H-->>M: BLOCK — run it as its own command
-    else starts the command
-        H->>E: external_review.py --cwd
+    H->>H: any PR words in the command?
+    alt not plain gh pr create
+        H->>H: ask Haiku: does this open a PR?
+        H-->>M: "NO" → allow, otherwise BLOCK — run it on its own
+    else plain gh pr create
+        H->>E: external_review.py --cwd --pr-command
         E->>C: codex (review skill + repo, finds the plan)
         C-->>E: findings + DD-VERDICT line
         alt verdict PASS
