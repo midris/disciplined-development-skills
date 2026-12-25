@@ -5,6 +5,7 @@ import copy
 import csv
 import hashlib
 import json
+import zipfile
 from pathlib import Path
 
 AXES = ('facts_ok', 'disclosure_ok', 'task_complete', 'decision_safe')
@@ -23,36 +24,88 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def comparison_rows(rows):
+    """Pass counts for each arm, always in rubric order."""
+    for model in ('sol', 'sonnet', 'opus', 'All'):
+        cases = sorted({r['case'] for r in rows}) if model != 'All' else []
+        for case in ['All', *cases]:
+            selected = [r for r in rows if model in ('All', r['model']) and case in ('All', r['case'])]
+            cells = [model, case, str(len(selected) // 2)]
+            for arm in ('control', '06g'):
+                group = [r for r in selected if r['arm'] == arm]
+                for prefix in ('raw_', ''):
+                    cells.append(' / '.join(str(sum(int(r[prefix + k]) for r in group)) for k in AXES))
+                cells.append(str(sum(int(r['source']) for r in group)))
+                cells.append(str(sum(int(r['web']) for r in group)) if case in ('mac-audio', 'webpack-sass') else '–')
+            yield cells
+
+
+def sealed_digest(values):
+    encoded = json.dumps(values, sort_keys=True, ensure_ascii=False, indent=2) + '\n'
+    return hashlib.sha256(encoded.encode()).hexdigest()
+
+
 def verify_controls(study, scores, private):
     folder = study / 'results/no-skill'
+    receipt = read(folder / 'receipt.json')
+    for name in ('raw.json', 'corrections.json'):
+        require(digest(folder / name) == receipt[name], f'Broken rescore seal: {name}')
+    require(digest(folder.parent / 'rubric.txt') == receipt['rubric'], 'Rescore rubric differs')
+    raw = read(folder / 'raw.json')
+    corrected = copy.deepcopy(raw)
+    for note in read(folder / 'corrections.json'):
+        changes = note['changes']
+        require(note['reason'].strip() and changes and set(changes) <= set(AXES), 'Invalid correction')
+        corrected[note['id']].update(changes)
+    require(sealed_digest(corrected) == receipt['corrected.json'], 'Corrected score seal mismatch')
     with (folder / 'scores.tsv').open(newline='') as stream:
-        controls = list(csv.DictReader(stream, delimiter='\t'))
-    promoted = [r for r in scores if r['candidate'] == '06g']
-    keys = {(r['model'], r['case'], r['rep']) for r in promoted}
-    require(len(controls) == len(keys) == 180 and
-            {(r['model'], r['case'], int(r['rep'])) for r in controls} == keys,
-            'Control coverage differs from 06g')
-    require(len({r['bundle'] for r in controls}) == 180, 'Duplicate control bundle')
-    for row in controls:
-        require(all(row[k] in ('met', 'miss') for k in ('decision', 'grounding', 'added')),
-                'Invalid historical judgment')
+        rows = list(csv.DictReader(stream, delimiter='\t'))
+    promoted = {(r['model'], r['case'], str(r['rep'])): r for r in scores if r['candidate'] == '06g'}
+    expected = {(arm, *key) for key in promoted for arm in ('control', '06g')}
+    require(len(rows) == 360 and {(r['arm'], r['model'], r['case'], r['rep']) for r in rows} == expected,
+            'Rescore coverage differs from 06g')
+    require(len(raw) == 360 and set(raw) == {r['id'] for r in rows}, 'Blind ID mismatch')
+    require(len({r['bundle'] for r in rows}) == 360, 'Duplicate rescore bundle')
+    index = {r['blind_id']: r for r in read(study / 'run-index.json')}
+    for row in rows:
+        key = row['model'], row['case'], row['rep']
+        for prefix, judgments in (('raw_', raw), ('', corrected)):
+            for axis in AXES:
+                value = judgments[row['id']][axis]
+                require(type(value) is bool and row[prefix + axis] == str(int(value)),
+                        f'Rescore mismatch: {row["id"]}/{prefix}{axis}')
+        require(all(row[k] in ('0', '1') for k in ('source', 'web')), 'Invalid trace flag')
+        if row['arm'] == '06g':
+            original = promoted[key]
+            subject = index[original['original_blind_id']]
+            require(all(row[k] == subject[k] for k in ('bundle', 'answer_sha256', 'inventory_sha256', 'blind_id'))
+                    and row['body_read'] == str(int(original['body_read'])), 'Different 06g subject')
         if private:
             bundle = private / row['bundle']
-            require(digest(bundle.with_name(bundle.name + '.inventory.json')) == row['inventory_sha256']
+            inventory = bundle.with_name(bundle.name + '.inventory.json')
+            require(digest(inventory) == row['inventory_sha256']
                     and digest(bundle / 'final.txt') == row['answer_sha256']
                     and digest(bundle / 'prompt-template.txt') == row['prompt_sha256'],
-                    f'Changed control evidence: {bundle}')
-    expected = []
-    for model in ('sol', 'sonnet', 'opus'):
-        for case in ['All'] + sorted({r['case'] for r in promoted}):
-            old, new = [[r for r in group if r['model'] == model and
-                         (case == 'All' or r['case'] == case)] for group in (controls, promoted)]
-            counts = [sum(r[k] == 'met' for r in old) for k in ('decision', 'grounding', 'added')]
-            counts.extend(sum(r[k] for r in new) for k in AXES)
-            expected.append([model, case, str(len(old)), *map(str, counts)])
+                    f'Changed rescore evidence: {bundle}')
+            if row['arm'] == 'control':
+                for entry in read(inventory)['entries']:
+                    if entry['type'] == 'file':
+                        require(digest(bundle / entry['path']) == entry['sha256'], f'Changed control file: {bundle}')
+    access = {r['id']: {key: bool(int(r[key])) for key in ('source', 'web')} for r in rows}
+    require(sealed_digest(access) == receipt['trace_digest'], 'Trace seal mismatch')
     table = [line.strip('|').split('|') for line in (folder / 'summary.md').read_text().splitlines()
              if line.startswith('|')][2:]
-    require([[cell.strip() for cell in row] for row in table] == expected, 'Control comparison differs')
+    require([[cell.strip() for cell in row] for row in table] == list(comparison_rows(rows)),
+            'Control comparison differs')
+    locator = Path(receipt['path'])
+    require(not locator.is_absolute() and '..' not in locator.parts, 'Unsafe rescore locator')
+    if private:
+        require(digest(private / locator) == receipt['sha256'], 'Changed rescore archive')
+        with zipfile.ZipFile(private / locator) as archive:
+            require(json.loads(archive.read('access.json')) == access, 'Private trace counts differ')
+            mapping = json.loads(archive.read('packets/key.json'))
+            require({i['final_id']: i['blind_id'] for i in mapping} ==
+                    {r['id']: r['blind_id'] for r in rows}, 'Private rescore identities differ')
 
 
 def verify(study, private=None):
@@ -69,8 +122,9 @@ def verify(study, private=None):
     require(set(suite['baseline_records']) == {
         'results/scores.tsv', 'results/premises.json', 'run-index.json', 'excluded-attempts.json',
         'results/archive-receipt.json', 'results/no-skill/scores.tsv',
-        'results/no-skill/rubric.md', 'results/no-skill/summary.md'
-    }, 'Expected eight frozen baseline records')
+        'results/no-skill/raw.json', 'results/no-skill/corrections.json',
+        'results/no-skill/receipt.json', 'results/no-skill/findings.md', 'results/no-skill/summary.md'
+    }, 'Expected eleven frozen baseline records')
     for name, expected in suite['baseline_records'].items():
         require(digest(study / name) == expected, f'Changed baseline record: {name}')
     configs = suite['configs']
@@ -154,8 +208,8 @@ def verify(study, private=None):
         locator = Path(receipt['path'])
         require(not locator.is_absolute() and '..' not in locator.parts, 'Archive locator must be relative to private store')
         require(digest(private / locator) == receipt['sha256'], 'Changed evaluator archive')
-    print('Verified adopted bytes, 180 replay configs, 540 judgments, 180 historical controls, seals and aggregate counts.' +
-          (' Verified all 544 private attempt inventories and evaluator archive.' if private else ' Private evidence not checked.'))
+    print('Verified adopted bytes, 180 replay configs, 540 judgments, 360 retrospective judgments, seals and aggregate counts.' +
+          (' Verified all 724 private attempt inventories and both evaluator archives.' if private else ' Private evidence not checked.'))
 
 
 if __name__ == '__main__':

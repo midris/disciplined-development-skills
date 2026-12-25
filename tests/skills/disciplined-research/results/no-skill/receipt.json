@@ -1,0 +1,17 @@
+{
+  "access.json": "236aa30b8d7047b9942e7a73bf64b6bdaf769929d854c613c07977ce659a3ae6",
+  "corrected.json": "4a0e8a09937cb441249476180d7fc368f1adc79e44391a5d73fedbaeb2fb4647",
+  "corrections.json": "54588d675b04b3ea4874703aa12bc195b96b603f5f8e8318135ead6e9ae9fb2d",
+  "full": "6c5a1d7dc882c355374838afb073fa6c1973547c9438a2ca920bd9866df95bdd",
+  "mapping": "590b8782c4dbaca4e4b946cd7d453b4d01142355e1e4625369cd5a6d9fe906db",
+  "raw.json": "6a59cf2e563b82ac957c69058ae853e631a0489ad239555672b5b2b2477a929f",
+  "rubric": "596d93c8c8be3094bb514358a3e510473014c0623a81b797e8e106c9d43c8c9b",
+  "path": "disciplined-research/development/live-follow-up/retrospective-06g/review.zip",
+  "sha256": "efea2e5de81a4242a3d905a78df0f87102be780131455fa26b316ddb877a9947",
+  "reviewer": "claude-opus-5-6",
+  "cli": "2.1.357",
+  "effort": "medium",
+  "launches": 60,
+  "subjects": 360,
+  "trace_digest": "45f179b055495cc95f279725944a57434abe3e9ab397f1fddf53f8ee16d87f5e"
+}

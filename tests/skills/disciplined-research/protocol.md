@@ -51,7 +51,7 @@ Cases are development scenarios known during authoring, not reserved transfer te
 The comparison measures complete-version discovery conditions, not isolated body or description effects.
 The three-repetition scope was explicitly selected by the owner; it is smaller than the methodology's five-repetition default.
 The discovery comparison omitted a pure nonfactual negative-trigger task.
-The [historical no-skill baseline](results/no-skill/summary.md) covers the same 20 cases under earlier scoring and cannot establish a contemporaneous advantage.
+The [retrospective comparison](results/no-skill/summary.md) applies the same rubric to 180 historical controls and 180 retained compact-06g answers. Collection dates differ.
 The broad trigger and remaining selection misses are accepted limits of this adoption.
 
 ## Assessment
@@ -67,6 +67,14 @@ The active assessor applied the reconciled whole-answer rules and recorded every
 This is not a second independent blind scoring pass.
 The [report](results/results.md) preserves reviewer mistakes, uncertain reader-consequence cases and the sensitivity of the strict decision-safe counts.
 An unsupported aside may fail factual support while leaving the whole recommendation sound.
+
+## Retrospective assessment
+
+For the no-skill comparison, mix three answers per condition within each model and case under fresh random IDs.
+Give Opus the original request, artifacts, references and ordered technical receipts inline. Withhold prior scores, diagnostic turns and condition information.
+Seal the raw judgments, resolve inconsistencies by blind ID, then seal corrections before joining the subject key.
+Compare the new compact-06g judgments with the adoption scores to measure scoring drift. Use only the new judgments for differences between conditions.
+The [comparison method](results/no-skill/summary.md) explains the trace measures and limits.
 
 ## Collection and accounting
 
