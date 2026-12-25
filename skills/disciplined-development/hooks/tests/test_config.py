@@ -42,7 +42,6 @@ def test_defaults_roundtrip_nested_dot_path():
     """A nested dot-path returns the shipped default value."""
     # --- review_tiers.fast (new tier) ---
     assert config.get("review_tiers.fast.nudge_threshold") == 30
-    assert config.get("review_tiers.fast.hard_block_threshold") == 60
     # --- review_tiers.regular: commit_edit_floor only; reviewer/model/effort gone ---
     assert config.get("review_tiers.regular.commit_edit_floor") == 30
     assert config.get("review_tiers.regular.reviewer") is None
@@ -50,7 +49,6 @@ def test_defaults_roundtrip_nested_dot_path():
     assert config.get("review_tiers.regular.default_effort") is None
     # --- review_tiers.cold_read_escalation: thresholds only; reviewer/model/effort gone ---
     assert config.get("review_tiers.cold_read_escalation.nudge_threshold") == 3
-    assert config.get("review_tiers.cold_read_escalation.hard_block_threshold") == 5
     assert config.get("review_tiers.cold_read_escalation.reviewer") is None
     assert config.get("review_tiers.cold_read_escalation.model") is None
     assert config.get("review_tiers.cold_read_escalation.default_effort") is None
@@ -96,15 +94,16 @@ def test_user_override_of_logging_keys_takes_effect(tmp_path, monkeypatch):
 
 
 def test_user_override_of_fast_tier_threshold_takes_effect(tmp_path, monkeypatch):
-    """A user override of a fast-tier threshold wins; sibling key survives (deep merge)."""
+    """A user override of a fast-tier threshold wins; sibling tiers survive (deep merge)."""
     _write_user_config(
         tmp_path,
         monkeypatch,
         {"review_tiers": {"fast": {"nudge_threshold": 15}}},
     )
     assert config.get("review_tiers.fast.nudge_threshold") == 15
-    # Deep merge keeps the untouched sibling leaf from defaults.
-    assert config.get("review_tiers.fast.hard_block_threshold") == 60
+    # Deep merge keeps the untouched sibling tiers from defaults.
+    assert config.get("review_tiers.regular.commit_edit_floor") == 30
+    assert config.get("review_tiers.cold_read_escalation.nudge_threshold") == 3
 
 
 def test_user_override_of_review_reviewer_takes_effect(tmp_path, monkeypatch):
@@ -148,10 +147,9 @@ def test_unknown_dot_path_returns_none():
 
 # --- C1: new-tier threshold keys ---
 
-def test_fast_tier_thresholds_defaults():
-    """review_tiers.fast exposes nudge and hard-block thresholds at their defaults."""
-    assert config.get("review_tiers.fast.nudge_threshold") == 30
-    assert config.get("review_tiers.fast.hard_block_threshold") == 60
+def test_fast_tier_exposes_only_the_nudge_threshold():
+    """review_tiers.fast has a nudge threshold and no blocking threshold."""
+    assert config.get("review_tiers.fast") == {"nudge_threshold": 30}
 
 
 def test_regular_tier_commit_edit_floor_default():
@@ -160,11 +158,9 @@ def test_regular_tier_commit_edit_floor_default():
     assert config.get("review_tiers.regular.reviewer") is None
 
 
-def test_cold_read_escalation_thresholds_defaults():
-    """review_tiers.cold_read_escalation exposes nudge and hard-block thresholds."""
-    assert config.get("review_tiers.cold_read_escalation.nudge_threshold") == 3
-    assert config.get("review_tiers.cold_read_escalation.hard_block_threshold") == 5
-    assert config.get("review_tiers.cold_read_escalation.reviewer") is None
+def test_cold_read_escalation_exposes_only_the_nudge_threshold():
+    """review_tiers.cold_read_escalation has a nudge threshold and no blocking one."""
+    assert config.get("review_tiers.cold_read_escalation") == {"nudge_threshold": 3}
 
 
 def test_counters_review_threshold_absent():

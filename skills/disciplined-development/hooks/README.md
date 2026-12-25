@@ -20,15 +20,13 @@ police"). The intelligence stays in the model; the hook just marks the moment.
 
 ## Hook table
 
-Seven hook scripts (one event entry each) plus two model-callable tools.
-**Three hard blocks, zero kicks** — everything except the edit-count ceiling,
-the commit ceiling, and the pre-PR gate is an advisory nudge.
+Five hook scripts (one event entry each) plus two model-callable tools.
+**One hard block, zero kicks** — everything except the pre-PR gate is an
+advisory nudge.
 
 | Hook | Event | Matcher | Behavior | Bypass |
 |---|---|---|---|---|
 | `discipline_nudge.py` | PreToolUse | `*` (all) | Count tool-calls since the last re-ground; at the threshold emit a "re-read CLAUDE.md + the plan, re-check the skills" nudge (naming the resolved active-plan path) and reset; run throttled cleanup. | `DD_SKIP_DISCIPLINE_NUDGE` |
-| `edit_block.py` | PreToolUse | `Edit\|Write` | **Hard block.** Deny when stored `edits.count` ≥ 60 (i.e. the 61st edit). Reads only; never increments. | `DD_SKIP_EDIT_BLOCK` |
-| `commit_block.py` | PreToolUse | `Bash` (`is_git_commit`) | **Hard block.** Deny a `git commit` (incl. `--amend`) when commits-since-last-deep-review ≥ 5 — allows 5, denies the 6th. | `DD_SKIP_COMMIT_BLOCK` |
 | `pre_pr_review.py` | PreToolUse | `Bash` (`gh pr create` / `gh pr new`) | **Hard gate.** Detect → resolve cwd → delegate to `external_review.py --cwd`. Any non-zero result maps to exit 2. No base resolution; no `DD_HARD_BLOCK`. A PR-shaped command whose cwd it can't resolve (unparseable chained `cd`, wrapper, mention) logs an ERROR row and blocks rather than letting an unreviewed PR through. | `DD_SKIP_PR_REVIEW` |
 | `edit_counter.py` | PostToolUse | `Edit\|Write` | Increment `edits.count`; emit a nudge on each edit once the stored count reaches 30, continuing until a clean review resets the counter via `dd-log`. Advisory only — PostToolUse runs after the edit. | `DD_SKIP_EDIT_COUNTER` |
 | `review_nudge.py` | PostToolUse | `Bash` | On a landed commit: always emit a Gate-3 **verify** reminder; also a nudge when `edits.count` ≥ 30; also a nudge when commits-since-last-deep-review ≥ 3. | `DD_SKIP_REVIEW_NUDGE` |
@@ -38,12 +36,6 @@ Gate 3 (verify before "done") rides the **post-commit verify nudge**, not a
 Stop kick: the commit is where an edit becomes an assertion that owes
 verification, and PostToolUse reaches the model without a Stop hook's
 block-or-be-silent constraint.
-
-**Boundary note (PreToolUse reads / PostToolUse writes).** `edit_counter.py`
-increments `edits.count` after each edit (PostToolUse). `edit_block.py` reads
-the stored value before the next edit (PreToolUse). A stored count of 60 means
-60 edits have already landed — the block fires on the next (61st) edit attempt.
-Thresholds are stated against the **stored** count to avoid this off-by-one.
 
 ## One deep review mode
 
@@ -119,12 +111,12 @@ Two per-branch files under `<repo>/.claude/.dd-state/<branch-slug>/`
 The layer is advisory — a read or write failure degrades to a safe default.
 
 - **`edits.count`** — unreviewed edits on this branch. Incremented by
-  `edit_counter.py` (PostToolUse). Read by `edit_block.py` (PreToolUse) and
-  `review_nudge.py`. Reset to zero on a clean review (PASS) via `log_review.py`
+  `edit_counter.py` (PostToolUse). Read by `review_nudge.py`.
+  Reset to zero on a clean review (PASS) via `log_review.py`
   or `external_review.py`.
 
 - **`review.checkpoint`** — SHA of HEAD at the last clean review. Read by
-  `commit_block.py` and `review_nudge.py` (commits-since; fall back to
+  `review_nudge.py` (commits-since; fall back to
   fork-base when absent or stale). Set on any clean review (PASS) via
   `log_review.py` or `external_review.py`.
 
@@ -142,11 +134,8 @@ stateDiagram-v2
     Accumulating --> Accumulating: edit
     Accumulating --> Nudging: reaches 30
     Nudging --> Nudging: edit · re-nudge
-    Nudging --> Blocked: reaches 60 · deny 61st
-    Blocked --> Blocked: edit denied
     Accumulating --> Clean: clean review
     Nudging --> Clean: clean review
-    Blocked --> Clean: clean review · unblock
 ```
 
 ### Commit cadence (`review.checkpoint`)
@@ -158,11 +147,8 @@ stateDiagram-v2
     Fresh --> Behind: commit
     Behind --> Nudging: 3 since checkpoint
     Nudging --> Nudging: commit · re-nudge
-    Nudging --> Blocked: 6th commit · deny
-    Blocked --> Blocked: commit denied
     Behind --> Fresh: clean review
     Nudging --> Fresh: clean review
-    Blocked --> Fresh: clean review · unblock
 ```
 
 See the Boundary note under the hook table for the PreToolUse/PostToolUse off-by-one.
@@ -201,11 +187,10 @@ retention/cleanup.
 - **Single override surface:** `.claude/dd-config.json` — all behavior
   tunables. Edit a value to override; delete a key to fall back to the default.
 - **Cadence thresholds** (`review_tiers.*`): `review_tiers.fast.nudge_threshold`
-  (default 30) and `review_tiers.fast.hard_block_threshold` (default 60) for the
-  edit counter; `review_tiers.regular.commit_edit_floor` (default 30) for the
-  post-commit edit nudge; `review_tiers.cold_read_escalation.nudge_threshold`
-  (default 3) and `review_tiers.cold_read_escalation.hard_block_threshold`
-  (default 5) for the commit cadence. All call for the same one deep review.
+  (default 30) for the edit counter; `review_tiers.regular.commit_edit_floor`
+  (default 30) for the post-commit edit nudge;
+  `review_tiers.cold_read_escalation.nudge_threshold` (default 3) for the commit
+  cadence. All call for the same one deep review.
 - **Review config** (`review.*`): `review.prompt_path` (path to the
   adversarial-review skill, resolved in the repo under review),
   `review.reviewer`, `review.model`, `review.effort` — consumed by

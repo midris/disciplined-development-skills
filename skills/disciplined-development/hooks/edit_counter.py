@@ -123,8 +123,7 @@ def main() -> int:
 
     # count >= threshold: emit nudge. Repeated nudging from threshold upward
     # is intentional — discipline pressure until the model runs a deep review
-    # and resets the counter via dd-log. The hard block at hard_block_threshold
-    # (60) is H2's job (edit_block.py, PreToolUse).
+    # and resets the counter via dd-log. Nothing blocks at any count.
     env = Envelope("PostToolUse")
     env.accumulate(
         f"Edit counter: you have {count} unreviewed edits on this branch. "

@@ -34,8 +34,7 @@ defaults stand.
 
 `dd-config.json` has no hook enable/disable map. The only way to silence a hook
 is its `DD_SKIP_*` env var — a human escape the model can't set by editing a
-tracked file. The hard gates (`edit_block`, `commit_block`, `pre_pr_review`)
-must not be model-disableable.
+tracked file. The hard gate (`pre_pr_review`) must not be model-disableable.
 
 ---
 
@@ -59,11 +58,6 @@ lives in `review.*` (see below), not in the tiers.
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `nudge_threshold` | int | `30` | Stored `edits.count` at which `edit_counter.py` emits the T0 nudge (and keeps nudging). |
-| `hard_block_threshold` | int | `60` | Stored `edits.count` at which `edit_block.py` denies the next edit. |
-
-**Threshold invariant:** `hard_block_threshold` must exceed `nudge_threshold`
-(60 > 30 by default). A mis-ordered override (block ≤ nudge) yields incoherent
-cadence — documented expectation, not runtime-validated.
 
 ### `review_tiers.regular` — T1 commit-floor cadence
 
@@ -76,14 +70,10 @@ cadence — documented expectation, not runtime-validated.
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `nudge_threshold` | int | `3` | Commits since the last clean review at which `review_nudge.py` emits the T2 nudge. |
-| `hard_block_threshold` | int | `5` | Commits since the last clean review at which `commit_block.py` denies the next `git commit`. |
-
-**Threshold invariant:** `hard_block_threshold` must exceed `nudge_threshold`
-(5 > 3 by default). Same expectation as T0 — not runtime-validated.
 
 Commits since the last clean review use `review.checkpoint` (stamped by any
 clean deep review — `log_review.py` or `external_review.py`) when present; fall
-back to fork-base when absent (fresh branch) — so the T2 block fires even on a
+back to fork-base when absent (fresh branch) — so the T2 nudge fires even on a
 branch that has never been reviewed.
 
 ---
@@ -161,8 +151,6 @@ tool-call time — hooks read their inherited environment).
 |---|---|
 | `DD_SKIP_DISCIPLINE_NUDGE` | `discipline_nudge.py` |
 | `DD_SKIP_EDIT_COUNTER` | `edit_counter.py` (T0 counter + nudge) |
-| `DD_SKIP_EDIT_BLOCK` | `edit_block.py` (T0 hard block) |
-| `DD_SKIP_COMMIT_BLOCK` | `commit_block.py` (T2 hard block) |
 | `DD_SKIP_REVIEW_NUDGE` | `review_nudge.py` (Gate-3 verify + T1/T2 nudges) |
 | `DD_SKIP_SESSION_REGROUND` | `session_reground.py` |
 | `DD_SKIP_PR_REVIEW` | `pre_pr_review.py` (T3 hard gate) |

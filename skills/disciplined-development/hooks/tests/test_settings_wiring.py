@@ -63,10 +63,7 @@ def test_expected_hook_set_wired():
         "pre_pr_review.py",
         "review_nudge.py",
         "session_reground.py",
-        # Three new hooks added in W1 (tiered-review-system):
         "edit_counter.py",   # PostToolUse Edit|Write — T0 nudge counter
-        "edit_block.py",     # PreToolUse  Edit|Write — T0 hard block
-        "commit_block.py",   # PreToolUse  Bash       — T2 commit gate
     ):
         assert expected in joined, f"{expected} not wired"
     # The Stop evidence-scanner is intentionally gone (folded into review_nudge).

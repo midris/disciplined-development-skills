@@ -17,21 +17,20 @@ Overview: [`README.md`](README.md). Config schema: [`dd-config.md`](dd-config.md
   or `.claude/settings.local.json`'s `env` block) silences a hook for the
   session. The model can't set these per-command — the hook reads its own
   inherited environment, not the tool's. That asymmetry is the load-bearing
-  design of the hard gates.
+  design of the hard gate.
 - **No config-driven disable.** There is no enable/disable map in the config;
-  the hard gates must not be model-disableable.
+  the hard gate must not be model-disableable.
 
 Live source: the Python files in this directory (what `settings.json` invokes).
 Each script's header docstring shows its event + channel. Run the pytest suite
 (see Testing) after changes.
 
-The wired set (`settings.json`) — **three hard blocks, zero kicks:**
+The wired set (`settings.json`) — **one hard block, zero kicks:**
 
 | Event | Matcher | Hook |
 |---|---|---|
 | PreToolUse | `*` (all) | `discipline_nudge.py` |
-| PreToolUse | `Edit\|Write` | `edit_block.py` |
-| PreToolUse | `Bash` | `pre_pr_review.py`, `commit_block.py` |
+| PreToolUse | `Bash` | `pre_pr_review.py` |
 | PostToolUse | `Edit\|Write` | `edit_counter.py` |
 | PostToolUse | `Bash` | `review_nudge.py` |
 | SessionStart | — | `session_reground.py` |
@@ -48,40 +47,6 @@ CLAUDE.md + the active plan, re-check the governing skills) via the
 PreToolUse `additionalContext` envelope, naming the resolved active-plan path;
 then run the throttled cleanup sweep and reset. Otherwise silent. The text
 never varies by tool — varying it would rebuild the rejected output-scanner.
-
----
-
-## `PreToolUse` — matcher `Edit|Write` — `edit_block.py`
-
-**Class:** hard block (T0 ceiling). **Bypass:** `DD_SKIP_EDIT_BLOCK=1`.
-
-Reads the stored `edits.count` before each Edit or Write. If the count is ≥
-`review_tiers.fast.hard_block_threshold` (default **60**), deny the tool call
-(exit 2) with a message to run a deep review. Never increments —
-that is `edit_counter.py`'s job (PostToolUse).
-
-**Stored-count semantics.** See the Boundary note in [`README.md`](README.md) for the PreToolUse/PostToolUse off-by-one. Clear a blocked counter by running a deep review per the adversarial-review skill and logging it via `dd-log`; for the remediation cycle itself, set `DD_SKIP_EDIT_BLOCK=1` in the launching shell.
-
----
-
-## `PreToolUse` — matcher `Bash` — `commit_block.py`
-
-**Class:** hard block (T2 ceiling). **Bypass:** `DD_SKIP_COMMIT_BLOCK=1`.
-
-Fires only when the Bash command is `git commit` (including `--amend`, via
-`command_match.is_git_commit`). If commits-since-last-deep-review ≥
-`review_tiers.cold_read_escalation.hard_block_threshold` (default **5**), deny
-the commit (exit 2) with a message to run a deep review.
-
-Commit count selection: checkpoint exists → `state.commits_since_checkpoint`;
-no checkpoint (fresh branch or none recorded) → `state.commits_since_fork_base`.
-No fork base → degrade silent (allow). A stored count of 5 means 5 commits have
-landed since the last clean review; this hook denies the 6th.
-
-**Note on `--amend`.** Amend is gated the same as a new commit — the gate is a
-coarse "you owe a deep review" signal, not amend-specific logic. Clear it by
-running a deep review per the adversarial-review skill and logging it via `dd-log`,
-or set `DD_SKIP_COMMIT_BLOCK=1` for the remediation cycle.
 
 ---
 
@@ -130,7 +95,7 @@ segments via the PostToolUse `additionalContext` envelope:
    skill and logging it via `dd-log` to reset the counter.
 3. **T2 nudge:** fires when commits-since-last-deep-review ≥
    `review_tiers.cold_read_escalation.nudge_threshold` (default **3**).
-   Checkpoint-or-fork-base selection mirrors `commit_block.py`. Suggests
+   Counts from the review checkpoint, or the fork base when there is none. Suggests
    running a deep review per the adversarial-review skill and logging it via
    `dd-log` to reset the checkpoint.
 
@@ -236,8 +201,6 @@ the suite so logs never touch the real `.claude/.dd-state/`.
 
 - `discipline_nudge.py` — PreToolUse `*` (re-ground counter + plan name + cleanup on fire)
 - `edit_counter.py` — PostToolUse `Edit|Write` (T0 edit counter + nudge)
-- `edit_block.py` — PreToolUse `Edit|Write` (T0 hard block at 60)
-- `commit_block.py` — PreToolUse `Bash` (T2 hard block at 5 commits)
 - `review_nudge.py` — PostToolUse `Bash` (Gate-3 verify + T1/T2 cadence nudge)
 - `session_reground.py` — SessionStart (re-ground; all sources, source-specific preamble + common body)
 - `pre_pr_review.py` — PreToolUse `Bash` (T3 pre-PR hard gate)

@@ -1,6 +1,6 @@
 """Tests for hooks/review_nudge.py — PostToolUse 3-segment nudge (rewritten for H4).
 
-Subprocess-driven (matches test_commit_block, test_edit_block style).
+Subprocess-driven.
 A synthetic PostToolUse Bash payload drives the hook. The commit count is
 produced by real git commits in a hermetic repo; the edits counter is seeded
 directly via state.bump so the T1 condition can be exercised independently of
@@ -14,7 +14,7 @@ New contract (three segments on one envelope):
 3. T2 nudge — fires when commits-since-checkpoint (fork-base fallback when
    absent) >= review_tiers.cold_read_escalation.nudge_threshold (default 3).
 
-Fixture style (mirrors test_commit_block):
+Fixture style:
 - ``_init`` creates a hermetic trunk repo + feature branch so fork-base exists.
 - ``_commit`` adds N commits on the current branch.
 - ``_seed_edits`` writes the edits counter by calling state.bump N times.
